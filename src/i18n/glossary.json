@@ -3,13 +3,13 @@
   "terms": [
     { "ru": "существительное (имя)", "uz": "ot", "en": "noun" },
     { "ru": "прилагательное", "uz": "sifat", "en": "adjective" },
-    { "ru": "изафа", "uz": "izofa", "en": "iḍāfa (construct state)" },
+    { "ru": "изафа", "uz": "izofa", "en": "idafa (construct state)" },
     { "ru": "личное местоимение", "uz": "kishilik olmoshi", "en": "personal pronoun" },
     { "ru": "местоимение", "uz": "olmosh", "en": "pronoun" },
     { "ru": "единственное число", "uz": "birlik", "en": "singular" },
     { "ru": "множественное число", "uz": "koʻplik", "en": "plural" },
     { "ru": "падеж", "uz": "kelishik", "en": "case" },
-    { "ru": "огласовки (харакаты)", "uz": "harakatlar", "en": "vowel marks (ḥarakāt)" },
+    { "ru": "огласовки (харакаты)", "uz": "harakatlar", "en": "vowel marks (harakat)" },
     { "ru": "нисба", "uz": "nisba", "en": "nisba" }
   ]
 }
