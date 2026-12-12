@@ -337,6 +337,11 @@ export const en: Dict = {
     noscript: 'The quiz needs JavaScript to be enabled.',
     contentRu: 'Questions and explanations are in Russian for now.',
   },
+  quizLang: {
+    label: 'Question language',
+    uz: 'Oʻzbekcha',
+    ar: 'العربية',
+  },
   mock: {
     meta: '{q} · {m}',
     questions: { one: '{n} question', other: '{n} questions' },

@@ -33,6 +33,8 @@ const quizzes = defineCollection({
       ...base,
       // quiz — викторина, test — тест (раздел «Тесты»), mock — пробный экзамен (раздел «Пробные экзамены», /mock/<key>/)
       kind: z.enum(['quiz', 'test', 'mock']).default('quiz'),
+      // язык основных полей вопросов (q, o, e): ru — по-русски (переводы в q_uz…), uz — по-узбекски, без пометок «(rus tilida)» (D42)
+      lang: z.enum(['ru', 'uz']).default('ru'),
       // только для mock: время на весь экзамен, сколько выходов из окна допускается (null — не ограничено), названия тем
       duration_min: z.number().int().positive().max(240).optional(),
       max_exits: z.number().int().positive().nullable().default(null),
@@ -62,6 +64,8 @@ const quizzes = defineCollection({
         topic: z.number().int().positive().optional(), // номер темы (у mock — номер мабхаса), название — в topic_names
         // переводы вопроса, вариантов (в том же порядке, первый — правильный) и пояснения
         q_uz: opt, q_en: opt, o_uz: z.array(z.string()).optional(), o_en: z.array(z.string()).optional(), e_uz: opt, e_en: opt,
+        // арабская формулировка вопроса: на странице переключатель «Oʻzbekcha / العربية», ссылка ?q=ar (D42)
+        q_ar: opt,
       })),
     })
     .superRefine((q, ctx) => {

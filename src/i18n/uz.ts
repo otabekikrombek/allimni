@@ -340,6 +340,11 @@ export const uz: Dict = {
     noscript: 'Viktorina uchun JavaScript yoqilgan boʻlishi kerak.',
     contentRu: 'Savollar va izohlar hozircha rus tilida.',
   },
+  quizLang: {
+    label: 'Savollar tili',
+    uz: 'Oʻzbekcha',
+    ar: 'العربية',
+  },
   mock: {
     meta: '{q} · {m}',
     questions: { other: '{n} ta savol' },
