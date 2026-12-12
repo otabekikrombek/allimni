@@ -15,14 +15,17 @@ const { locale, t, l } = useI18n(Astro.url);
 const N = q.plan.reduce((a, [, n]) => a + n, 0);
 const back = q.kind === 'test' ? ['tests/', t.nav.tests] : ['quizzes/', t.nav.quizzes];
 const L = localizeQuiz(q, locale);
+// переключатель языка вопроса «Oʻzbekcha / العربية» — только если хотя бы у одного вопроса есть q_ar (D42)
+const hasAr = L.pool.some(p => p.qa);
 const data = {
   quiz: { key: q.key, title: L.title.text, title_ar: q.title_ar, kind: q.kind, plan: q.plan, sections: L.sections, ins: L.ins, text_in: q.text_in,
     para: q.para, lis: q.lis, audio: q.audio ? u(q.audio) : undefined, levels: L.levels, pool: L.pool },
-  t: t.quiz, mark: t.meta.inRussian, login: l('login/') + '#class', list: l(back[0]),
+  // lang: 'uz' — пометки «(rus tilida)» не нужны (D42): строки пометок в данные страницы не кладутся
+  ...(q.lang === 'uz' ? { t: { ...t.quiz, contentRu: '' }, mark: '' } : { t: t.quiz, mark: t.meta.inRussian }), login: l('login/') + '#class', list: l(back[0]),
 };
 // Разметка для поисковиков: что это за задание (без вопросов и ответов)
 const ld = {
-  '@context': 'https://schema.org', '@type': 'Quiz', name: L.title.text, description: L.description.text, inLanguage: ['ar', 'ru'],
+  '@context': 'https://schema.org', '@type': 'Quiz', name: L.title.text, description: L.description.text, inLanguage: ['ar', q.lang === 'uz' ? 'uz' : 'ru'],
   educationalLevel: q.level, about: q.topics, numberOfQuestions: N, isAccessibleForFree: true,
   url: new URL(l(`quizzes/${q.key}/`), Astro.site).href,
 };
@@ -47,6 +50,13 @@ const nq = fmt(t.quiz.questions, { n: N });
             <div class={`part p${s}`}><span set:html={secName(L.sections[s])} /><small>{n}</small></div>
           ))}
         </div>
+        {hasAr && (
+          <div class="qlang" id="qlang" role="group" aria-label={t.quizLang.label} data-pagefind-ignore>
+            <span>{t.quizLang.label}:</span>
+            <button class="pill" type="button" data-ql="uz" lang="uz" aria-pressed="true">{t.quizLang.uz}</button>
+            <button class="pill" type="button" data-ql="ar" lang="ar" dir="rtl" aria-pressed="false">{t.quizLang.ar}</button>
+          </div>
+        )}
         <p class="who" id="who" aria-live="polite" data-pagefind-ignore></p>
         <button class="go" id="start" type="button" data-pagefind-ignore>{t.quiz.start}</button>
       </div>
@@ -121,6 +131,20 @@ const nq = fmt(t.quiz.questions, { n: N });
     const show = (...ids: string[]) => SCREENS.forEach(s => ($(s).hidden = !ids.includes(s)));
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // ---------- язык вопроса (D42): выбор на первом экране, действует всю попытку; ?q=ar / ?q=uz ----------
+    // Только показ: в ответы, очки и базу идёт q (узбекский), как и без переключателя.
+    const QA: Record<number, string> = {}; Q.pool.forEach(p => { if (p.qa) QA[p.id] = p.qa; });
+    let qPick: 'uz' | 'ar' = 'uz', qMode: 'uz' | 'ar' = 'uz';
+    const qlBox = document.getElementById('qlang');
+    if (qlBox) {
+      const btns = [...qlBox.querySelectorAll<HTMLButtonElement>('[data-ql]')];
+      const setQl = (m: 'uz' | 'ar') => { qPick = m; btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.ql === m))); };
+      const p = new URLSearchParams(location.search).get('q');
+      if (p === 'ar' || p === 'uz') setQl(p);
+      btns.forEach(b => b.addEventListener('click', () => setQl(b.dataset.ql as 'uz' | 'ar')));
+    }
+    const qText = (id: number, q: string) => (qMode === 'ar' && QA[id] ? QA[id] : q);
+
     // ---------- кто проходит ----------
     const who = getWho();
     function whoLine() {
@@ -190,7 +214,7 @@ const nq = fmt(t.quiz.questions, { n: N });
     let qs: Question[] = [], qi = 0, points = 0, correct = 0, t0 = 0, startedAt = 0, qStart = 0, timer = 0, locked = false, log: Answer[] = [];
     const SH = ['▲', '◆', '●', '■'];
     $('start').addEventListener('click', () => {
-      ctx(); qs = buildQuestions(Q); qi = 0; points = 0; correct = 0; log = []; plays = 0; startedAt = Date.now();
+      ctx(); qMode = qPick; qs = buildQuestions(Q); qi = 0; points = 0; correct = 0; log = []; plays = 0; startedAt = Date.now();
       show('sCount'); let n = 3; $('cnt').textContent = String(n); sGo();
       const iv = setInterval(() => { n--; if (n > 0) { $('cnt').textContent = String(n); sGo(); } else { clearInterval(iv); t0 = Date.now(); next(); } }, reduced ? 400 : 900);
     });
@@ -214,7 +238,7 @@ const nq = fmt(t.quiz.questions, { n: N });
       $('qChip').innerHTML = secName(S); $('qChip').style.background = secColor(q.s);
       $('txtBtn').hidden = !textHere(q.s);
       $('qn').textContent = `${qi + 1} / ${N}`; $('pts').textContent = f(T.points, { n: points });
-      $('qt').innerHTML = ruText(wrapAr(q.q), q.qr, D.mark); $('fb').textContent = ''; $('ex').textContent = '';
+      $('qt').innerHTML = ruText(wrapAr(qText(q.id, q.q)), q.qr, D.mark); $('fb').textContent = ''; $('ex').textContent = '';
       const box = $('tiles'); box.innerHTML = '';
       q.o.forEach((o, i) => {
         const b = document.createElement('button'); b.type = 'button'; b.className = `tile t${i % 4}`; b.dataset.v = o;
@@ -263,7 +287,7 @@ const nq = fmt(t.quiz.questions, { n: N });
       if (who?.kind === 'pin') { $('sBoard').hidden = false; loadBoard(); }
     }
     $('myAns').addEventListener('click', () => openModal(T.reviewTitle, `<p>${esc($('eLvl').textContent)}</p>` +
-      (Q.plan.length > 1 ? secBars(Q.sections, bySection(Q, log)) : '') + reviewHTML(log, Q.sections, RV, explain)));
+      (Q.plan.length > 1 ? secBars(Q.sections, bySection(Q, log)) : '') + reviewHTML(log.map(x => ({ ...x, q: qText(x.id, x.q) })), Q.sections, RV, explain)));
     $('again').addEventListener('click', () => { $('who').innerHTML = whoLine(); show('sStart'); scrollTo(0, 0); });
 
     // ---------- рейтинг класса (лучший результат каждого, только псевдонимы) ----------
@@ -313,6 +337,9 @@ const nq = fmt(t.quiz.questions, { n: N });
   .part :global([lang='ar']) { font-family: var(--ar); font-size: calc(1.15rem * var(--ar-scale)); }
   .part small { display: block; font-weight: 400; }
   .pF, .pR, .pQ { background: var(--sec-F); } .pV { background: var(--sec-V); } .pG { background: var(--sec-G); } .pE, .pL { background: var(--sec-E); }
+  .qlang { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; font-weight: 600; }
+  .qlang [aria-pressed='true'] { background: var(--sun); color: var(--on-sun); border-color: var(--sun); }
+  .qlang [lang='ar'] { font-family: var(--ar); font-size: calc(1.05rem * var(--ar-scale)); }
   .who { margin: 14px 0 0; color: var(--study-muted); }
   .who :global(a) { color: var(--study-link); }
   .go { margin-top: 16px; width: 100%; border: 0; border-radius: 16px; min-height: 56px; font: 800 1.3rem var(--sans); color: var(--on-sun); background: var(--sun); box-shadow: 0 6px 0 color-mix(in srgb, var(--sun) 70%, #000); cursor: pointer; }

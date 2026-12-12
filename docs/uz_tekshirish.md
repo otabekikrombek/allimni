@@ -1,6 +1,6 @@
 # Oʻzbekcha satrlarni tekshirish · Проверка узбекских строк
 
-Здесь собраны **все строки интерфейса на узбекском** (латиница) рядом с русскими — 739 строк.
+Здесь собраны **все строки интерфейса на узбекском** (латиница) рядом с русскими — 742 строк.
 Файл создаётся автоматически из `src/i18n/uz.ts` командой `npm run uz-review`, поэтому правки вносите **не сюда, а в `src/i18n/uz.ts`**
 (или пришлите список исправлений: номер строки и правильный вариант).
 
@@ -437,448 +437,456 @@
 | 322 | `quiz.noscript` | Для викторины нужен включённый JavaScript. | Viktorina uchun JavaScript yoqilgan boʻlishi kerak. |
 | 323 | `quiz.contentRu` | — | Savollar va izohlar hozircha rus tilida. |
 
+## Язык вопроса в викторине
+
+| № | Ключ | Русский | Oʻzbekcha |
+|---|---|---|---|
+| 324 | `quizLang.label` | Язык вопросов | Savollar tili |
+| 325 | `quizLang.uz` | Oʻzbekcha | Oʻzbekcha |
+| 326 | `quizLang.ar` | العربية | العربية |
+
 ## Пробные экзамены
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 324 | `mock.meta` | {q} · {m} | {q} · {m} |
-| 325 | `mock.questions` | {n} вопроса | {n} ta savol |
-| 326 | `mock.minutes` | {n} минуты | {n} daqiqa |
-| 327 | `mock.bookH` | Источник вопросов | Savollar manbasi |
-| 328 | `mock.bookAuthor` | Автор: {list} | Muallif: {list} |
-| 329 | `mock.bookAuthors` | Авторы: {list} | Mualliflar: {list} |
-| 330 | `mock.bookPublisher` | Издатель: {x} | Nashriyot: {x} |
-| 331 | `mock.bookEdition` | Издание {x} | {x} yilgi nashr |
-| 332 | `mock.bookDeposit` | Номер депозита Национальной библиотеки Иордании: {x} | Iordaniya Milliy kutubxonasidagi depozit raqami: {x} |
-| 333 | `mock.bookPart` | Вопросы — из части {part} (мабхасы {ch}). | Savollar {part} qismidan olingan ({ch}-mabhaslar). |
-| 334 | `mock.bookRights` | Вопросы составлены по этой книге. Права на книгу принадлежат её правообладателям. | Savollar shu kitob asosida tuzilgan. Kitobga boʻlgan huquqlar uning huquq egalariga tegishli. |
-| 335 | `mock.rulesH` | Правила | Qoidalar |
-| 336 | `mock.ruleTimer` | Один общий таймер на весь экзамен — {m}. В 0:00 экзамен сдаётся автоматически; за 5 минут и за 1 минуту до конца появится предупреждение. | Butun imtihonga bitta umumiy taymer — {m}. 0:00 da imtihon avtomatik topshiriladi; tugashiga 5 daqiqa va 1 daqiqa qolganda ogohlantirish chiqadi. |
-| 337 | `mock.ruleNav` | Вопросы можно листать в любом порядке, менять ответ и отмечать, чтобы вернуться к ним. Клавиши: 1–4 — вариант ответа, ← и → — предыдущий и следующий вопрос. | Savollarni istalgan tartibda varaqlash, javobni oʻzgartirish va keyin qaytish uchun belgilab qoʻyish mumkin. Tugmalar: 1–4 — javob varianti, ← va → — oldingi va keyingi savol. |
-| 338 | `mock.ruleFocus` | Во время экзамена скрыты меню, поиск и подвал сайта, страница открывается во весь экран (где браузер это позволяет). Выделять, копировать и печатать текст нельзя. | Imtihon vaqtida sayt menyusi, qidiruv va pastki qismi yashiriladi, sahifa toʻliq ekranda ochiladi (brauzer imkon bergan joyda). Matnni belgilash, nusxalash va chop etish mumkin emas. |
-| 339 | `mock.ruleExit` | Выход из окна экзамена — другая вкладка или приложение, сворачивание, выход из полноэкранного режима — засчитывается. Число выходов видно в результате и преподавателю. | Imtihon oynasidan chiqish — boshqa varaq yoki ilovaga oʻtish, oynani yigʻish, toʻliq ekran rejimidan chiqish — hisobga olinadi. Chiqishlar soni natijada va oʻqituvchiga koʻrinadi. |
-| 340 | `mock.ruleExitMax` | Выйти из окна можно не больше {n} раза: при следующем выходе экзамен сдаётся автоматически. | Oynadan koʻpi bilan {n} marta chiqish mumkin: keyingi chiqishda imtihon avtomatik topshiriladi. |
-| 341 | `mock.ruleReload` | Если страница случайно закроется или перезагрузится, откройте её снова: экзамен продолжится с того же места. Время при этом не останавливается, а закрытие страницы считается выходом из окна. | Sahifa tasodifan yopilsa yoki qayta yuklansa, uni yana oching: imtihon oʻsha joydan davom etadi. Vaqt toʻxtamaydi, sahifani yopish esa oynadan chiqish hisoblanadi. |
-| 342 | `mock.ruleHonest` | Честно о пределах: браузер не может полностью запретить другую вкладку, второй телефон или ИИ. Эти правила сдерживают и ведут учёт, но это не наблюдение за экзаменом. | Cheklovlar haqida rostini aytsak: brauzer boshqa varaqni, ikkinchi telefonni yoki sunʼiy intellektni toʻliq taqiqlay olmaydi. Bu qoidalar tiyib turadi va hisob yuritadi, lekin bu imtihonni kuzatish emas. |
-| 343 | `mock.whoGuest` | Вы проходите как гость: результат сохранится только на этом устройстве. | Siz mehmon sifatida topshiryapsiz: natija faqat shu qurilmada saqlanadi. |
-| 344 | `mock.start` | Начать экзамен | Imtihonni boshlash |
-| 345 | `mock.resumeH` | Экзамен идёт | Imtihon davom etyapti |
-| 346 | `mock.resumeText` | Осталось времени: {t}. Время не останавливается. | Qolgan vaqt: {t}. Vaqt toʻxtamaydi. |
-| 347 | `mock.resume` | Продолжить экзамен | Imtihonni davom ettirish |
-| 348 | `mock.timeLeft` | Осталось времени | Qolgan vaqt |
-| 349 | `mock.qOf` | Вопрос {i} из {n} | Savol {i}/{n} |
-| 350 | `mock.answered` | Отвечено: {a} из {n} | Javob berildi: {a}/{n} |
-| 351 | `mock.prev` | Назад | Orqaga |
-| 352 | `mock.next` | Далее | Keyingi |
-| 353 | `mock.mark` | Отметить | Belgilash |
-| 354 | `mock.finish` | Завершить | Yakunlash |
-| 355 | `mock.options` | Варианты ответа | Javob variantlari |
-| 356 | `mock.palette` | Все вопросы | Barcha savollar |
-| 357 | `mock.legendAnswered` | есть ответ | javob bor |
-| 358 | `mock.legendEmpty` | без ответа | javobsiz |
-| 359 | `mock.legendMarked` | отмечен | belgilangan |
-| 360 | `mock.qState` | Вопрос {n}: {s} | {n}-savol: {s} |
-| 361 | `mock.warn5` | Осталось 5 минут. | 5 daqiqa qoldi. |
-| 362 | `mock.warn1` | Осталась 1 минута. | 1 daqiqa qoldi. |
-| 363 | `mock.confirmH` | Завершить экзамен? | Imtihonni yakunlaysizmi? |
-| 364 | `mock.confirmEmpty` | Без ответа: {n} вопроса. | Javobsiz savollar: {n} ta. |
-| 365 | `mock.confirmAll` | Ответы есть на все вопросы. | Barcha savollarga javob berilgan. |
-| 366 | `mock.confirmNote` | После сдачи ответы изменить нельзя. | Topshirgandan keyin javoblarni oʻzgartirib boʻlmaydi. |
-| 367 | `mock.confirmYes` | Сдать экзамен | Imtihonni topshirish |
-| 368 | `mock.confirmNo` | Вернуться к вопросам | Savollarga qaytish |
-| 369 | `mock.exitH` | Вы вышли из окна экзамена | Siz imtihon oynasidan chiqdingiz |
-| 370 | `mock.exitText` | Выходов из окна: {n}. Это записывается в результат и видно преподавателю. | Oynadan chiqishlar: {n}. Bu natijaga yoziladi va oʻqituvchiga koʻrinadi. |
-| 371 | `mock.exitLimit` | Предел — {max}. При превышении экзамен сдаётся автоматически. | Chegara — {max}. Undan oshsa, imtihon avtomatik topshiriladi. |
-| 372 | `mock.exitBack` | Вернуться к экзамену | Imtihonga qaytish |
-| 373 | `mock.noPrint` | Печать во время экзамена недоступна. | Imtihon vaqtida chop etish mumkin emas. |
-| 374 | `mock.resultH` | Результат | Natija |
-| 375 | `mock.doneTime` | Время вышло — экзамен сдан автоматически. | Vaqt tugadi — imtihon avtomatik topshirildi. |
-| 376 | `mock.doneExits` | Слишком много выходов из окна — экзамен сдан автоматически. | Oynadan juda koʻp chiqildi — imtihon avtomatik topshirildi. |
-| 377 | `mock.sumAnswered` | Отвечено | Javob berilgan |
-| 378 | `mock.sumCorrect` | Верных ответов | Toʻgʻri javoblar |
-| 379 | `mock.sumTime` | Затрачено времени | Sarflangan vaqt |
-| 380 | `mock.sumExits` | Выходов из окна | Oynadan chiqishlar |
-| 381 | `mock.ofN` | {a} из {n} | {a}/{n} |
-| 382 | `mock.tableH` | Ответы | Javoblar |
-| 383 | `mock.cols.n` | № | № |
-| 384 | `mock.cols.q` | Вопрос | Savol |
-| 385 | `mock.cols.yours` | Ваш ответ | Javobingiz |
-| 386 | `mock.cols.right` | Правильный ответ | Toʻgʻri javob |
-| 387 | `mock.cols.topic` | Тема | Mavzu |
-| 388 | `mock.noAnswer` | нет ответа | javob yoʻq |
-| 389 | `mock.isOk` | верно | toʻgʻri |
-| 390 | `mock.isBad` | неверно | notoʻgʻri |
-| 391 | `mock.topic` | тема {n} | {n}-mavzu |
-| 392 | `mock.topicsH` | По темам | Mavzular boʻyicha |
-| 393 | `mock.topicCols.topic` | Тема | Mavzu |
-| 394 | `mock.topicCols.n` | Вопросов | Savollar |
-| 395 | `mock.topicCols.ok` | Верных | Toʻgʻri |
-| 396 | `mock.detailH` | Все вопросы | Barcha savollar |
-| 397 | `mock.yourMark` | ваш ответ | javobingiz |
-| 398 | `mock.rightMark` | правильный ответ | toʻgʻri javob |
-| 399 | `mock.print` | Печать / PDF | Chop etish / PDF |
-| 400 | `mock.again` | Новый экзамен | Yangi imtihon |
-| 401 | `mock.newConfirm` | Начать новый экзамен? Разбор этого экзамена исчезнет с экрана (если вы вошли, он сохранён в «Моём прогрессе»). | Yangi imtihon boshlansinmi? Bu imtihon tahlili ekrandan yoʻqoladi (agar kirgan boʻlsangiz, u «Mening natijalarim»da saqlangan). |
-| 402 | `mock.toList` | К списку экзаменов | Imtihonlar roʻyxatiga |
-| 403 | `mock.printDate` | Дата: {d} | Sana: {d} |
-| 404 | `mock.guestSaved` | Результат сохранён только на этом устройстве: вы не вошли. | Natija faqat shu qurilmada saqlandi: siz kirmagansiz. |
-| 405 | `mock.noscript` | Для экзамена нужен включённый JavaScript. | Imtihon uchun JavaScript yoqilgan boʻlishi kerak. |
+| 327 | `mock.meta` | {q} · {m} | {q} · {m} |
+| 328 | `mock.questions` | {n} вопроса | {n} ta savol |
+| 329 | `mock.minutes` | {n} минуты | {n} daqiqa |
+| 330 | `mock.bookH` | Источник вопросов | Savollar manbasi |
+| 331 | `mock.bookAuthor` | Автор: {list} | Muallif: {list} |
+| 332 | `mock.bookAuthors` | Авторы: {list} | Mualliflar: {list} |
+| 333 | `mock.bookPublisher` | Издатель: {x} | Nashriyot: {x} |
+| 334 | `mock.bookEdition` | Издание {x} | {x} yilgi nashr |
+| 335 | `mock.bookDeposit` | Номер депозита Национальной библиотеки Иордании: {x} | Iordaniya Milliy kutubxonasidagi depozit raqami: {x} |
+| 336 | `mock.bookPart` | Вопросы — из части {part} (мабхасы {ch}). | Savollar {part} qismidan olingan ({ch}-mabhaslar). |
+| 337 | `mock.bookRights` | Вопросы составлены по этой книге. Права на книгу принадлежат её правообладателям. | Savollar shu kitob asosida tuzilgan. Kitobga boʻlgan huquqlar uning huquq egalariga tegishli. |
+| 338 | `mock.rulesH` | Правила | Qoidalar |
+| 339 | `mock.ruleTimer` | Один общий таймер на весь экзамен — {m}. В 0:00 экзамен сдаётся автоматически; за 5 минут и за 1 минуту до конца появится предупреждение. | Butun imtihonga bitta umumiy taymer — {m}. 0:00 da imtihon avtomatik topshiriladi; tugashiga 5 daqiqa va 1 daqiqa qolganda ogohlantirish chiqadi. |
+| 340 | `mock.ruleNav` | Вопросы можно листать в любом порядке, менять ответ и отмечать, чтобы вернуться к ним. Клавиши: 1–4 — вариант ответа, ← и → — предыдущий и следующий вопрос. | Savollarni istalgan tartibda varaqlash, javobni oʻzgartirish va keyin qaytish uchun belgilab qoʻyish mumkin. Tugmalar: 1–4 — javob varianti, ← va → — oldingi va keyingi savol. |
+| 341 | `mock.ruleFocus` | Во время экзамена скрыты меню, поиск и подвал сайта, страница открывается во весь экран (где браузер это позволяет). Выделять, копировать и печатать текст нельзя. | Imtihon vaqtida sayt menyusi, qidiruv va pastki qismi yashiriladi, sahifa toʻliq ekranda ochiladi (brauzer imkon bergan joyda). Matnni belgilash, nusxalash va chop etish mumkin emas. |
+| 342 | `mock.ruleExit` | Выход из окна экзамена — другая вкладка или приложение, сворачивание, выход из полноэкранного режима — засчитывается. Число выходов видно в результате и преподавателю. | Imtihon oynasidan chiqish — boshqa varaq yoki ilovaga oʻtish, oynani yigʻish, toʻliq ekran rejimidan chiqish — hisobga olinadi. Chiqishlar soni natijada va oʻqituvchiga koʻrinadi. |
+| 343 | `mock.ruleExitMax` | Выйти из окна можно не больше {n} раза: при следующем выходе экзамен сдаётся автоматически. | Oynadan koʻpi bilan {n} marta chiqish mumkin: keyingi chiqishda imtihon avtomatik topshiriladi. |
+| 344 | `mock.ruleReload` | Если страница случайно закроется или перезагрузится, откройте её снова: экзамен продолжится с того же места. Время при этом не останавливается, а закрытие страницы считается выходом из окна. | Sahifa tasodifan yopilsa yoki qayta yuklansa, uni yana oching: imtihon oʻsha joydan davom etadi. Vaqt toʻxtamaydi, sahifani yopish esa oynadan chiqish hisoblanadi. |
+| 345 | `mock.ruleHonest` | Честно о пределах: браузер не может полностью запретить другую вкладку, второй телефон или ИИ. Эти правила сдерживают и ведут учёт, но это не наблюдение за экзаменом. | Cheklovlar haqida rostini aytsak: brauzer boshqa varaqni, ikkinchi telefonni yoki sunʼiy intellektni toʻliq taqiqlay olmaydi. Bu qoidalar tiyib turadi va hisob yuritadi, lekin bu imtihonni kuzatish emas. |
+| 346 | `mock.whoGuest` | Вы проходите как гость: результат сохранится только на этом устройстве. | Siz mehmon sifatida topshiryapsiz: natija faqat shu qurilmada saqlanadi. |
+| 347 | `mock.start` | Начать экзамен | Imtihonni boshlash |
+| 348 | `mock.resumeH` | Экзамен идёт | Imtihon davom etyapti |
+| 349 | `mock.resumeText` | Осталось времени: {t}. Время не останавливается. | Qolgan vaqt: {t}. Vaqt toʻxtamaydi. |
+| 350 | `mock.resume` | Продолжить экзамен | Imtihonni davom ettirish |
+| 351 | `mock.timeLeft` | Осталось времени | Qolgan vaqt |
+| 352 | `mock.qOf` | Вопрос {i} из {n} | Savol {i}/{n} |
+| 353 | `mock.answered` | Отвечено: {a} из {n} | Javob berildi: {a}/{n} |
+| 354 | `mock.prev` | Назад | Orqaga |
+| 355 | `mock.next` | Далее | Keyingi |
+| 356 | `mock.mark` | Отметить | Belgilash |
+| 357 | `mock.finish` | Завершить | Yakunlash |
+| 358 | `mock.options` | Варианты ответа | Javob variantlari |
+| 359 | `mock.palette` | Все вопросы | Barcha savollar |
+| 360 | `mock.legendAnswered` | есть ответ | javob bor |
+| 361 | `mock.legendEmpty` | без ответа | javobsiz |
+| 362 | `mock.legendMarked` | отмечен | belgilangan |
+| 363 | `mock.qState` | Вопрос {n}: {s} | {n}-savol: {s} |
+| 364 | `mock.warn5` | Осталось 5 минут. | 5 daqiqa qoldi. |
+| 365 | `mock.warn1` | Осталась 1 минута. | 1 daqiqa qoldi. |
+| 366 | `mock.confirmH` | Завершить экзамен? | Imtihonni yakunlaysizmi? |
+| 367 | `mock.confirmEmpty` | Без ответа: {n} вопроса. | Javobsiz savollar: {n} ta. |
+| 368 | `mock.confirmAll` | Ответы есть на все вопросы. | Barcha savollarga javob berilgan. |
+| 369 | `mock.confirmNote` | После сдачи ответы изменить нельзя. | Topshirgandan keyin javoblarni oʻzgartirib boʻlmaydi. |
+| 370 | `mock.confirmYes` | Сдать экзамен | Imtihonni topshirish |
+| 371 | `mock.confirmNo` | Вернуться к вопросам | Savollarga qaytish |
+| 372 | `mock.exitH` | Вы вышли из окна экзамена | Siz imtihon oynasidan chiqdingiz |
+| 373 | `mock.exitText` | Выходов из окна: {n}. Это записывается в результат и видно преподавателю. | Oynadan chiqishlar: {n}. Bu natijaga yoziladi va oʻqituvchiga koʻrinadi. |
+| 374 | `mock.exitLimit` | Предел — {max}. При превышении экзамен сдаётся автоматически. | Chegara — {max}. Undan oshsa, imtihon avtomatik topshiriladi. |
+| 375 | `mock.exitBack` | Вернуться к экзамену | Imtihonga qaytish |
+| 376 | `mock.noPrint` | Печать во время экзамена недоступна. | Imtihon vaqtida chop etish mumkin emas. |
+| 377 | `mock.resultH` | Результат | Natija |
+| 378 | `mock.doneTime` | Время вышло — экзамен сдан автоматически. | Vaqt tugadi — imtihon avtomatik topshirildi. |
+| 379 | `mock.doneExits` | Слишком много выходов из окна — экзамен сдан автоматически. | Oynadan juda koʻp chiqildi — imtihon avtomatik topshirildi. |
+| 380 | `mock.sumAnswered` | Отвечено | Javob berilgan |
+| 381 | `mock.sumCorrect` | Верных ответов | Toʻgʻri javoblar |
+| 382 | `mock.sumTime` | Затрачено времени | Sarflangan vaqt |
+| 383 | `mock.sumExits` | Выходов из окна | Oynadan chiqishlar |
+| 384 | `mock.ofN` | {a} из {n} | {a}/{n} |
+| 385 | `mock.tableH` | Ответы | Javoblar |
+| 386 | `mock.cols.n` | № | № |
+| 387 | `mock.cols.q` | Вопрос | Savol |
+| 388 | `mock.cols.yours` | Ваш ответ | Javobingiz |
+| 389 | `mock.cols.right` | Правильный ответ | Toʻgʻri javob |
+| 390 | `mock.cols.topic` | Тема | Mavzu |
+| 391 | `mock.noAnswer` | нет ответа | javob yoʻq |
+| 392 | `mock.isOk` | верно | toʻgʻri |
+| 393 | `mock.isBad` | неверно | notoʻgʻri |
+| 394 | `mock.topic` | тема {n} | {n}-mavzu |
+| 395 | `mock.topicsH` | По темам | Mavzular boʻyicha |
+| 396 | `mock.topicCols.topic` | Тема | Mavzu |
+| 397 | `mock.topicCols.n` | Вопросов | Savollar |
+| 398 | `mock.topicCols.ok` | Верных | Toʻgʻri |
+| 399 | `mock.detailH` | Все вопросы | Barcha savollar |
+| 400 | `mock.yourMark` | ваш ответ | javobingiz |
+| 401 | `mock.rightMark` | правильный ответ | toʻgʻri javob |
+| 402 | `mock.print` | Печать / PDF | Chop etish / PDF |
+| 403 | `mock.again` | Новый экзамен | Yangi imtihon |
+| 404 | `mock.newConfirm` | Начать новый экзамен? Разбор этого экзамена исчезнет с экрана (если вы вошли, он сохранён в «Моём прогрессе»). | Yangi imtihon boshlansinmi? Bu imtihon tahlili ekrandan yoʻqoladi (agar kirgan boʻlsangiz, u «Mening natijalarim»da saqlangan). |
+| 405 | `mock.toList` | К списку экзаменов | Imtihonlar roʻyxatiga |
+| 406 | `mock.printDate` | Дата: {d} | Sana: {d} |
+| 407 | `mock.guestSaved` | Результат сохранён только на этом устройстве: вы не вошли. | Natija faqat shu qurilmada saqlandi: siz kirmagansiz. |
+| 408 | `mock.noscript` | Для экзамена нужен включённый JavaScript. | Imtihon uchun JavaScript yoqilgan boʻlishi kerak. |
 
 ## Табло для проектора
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 406 | `board.title` | Табло | Tablo |
-| 407 | `board.classCode` | Код класса | Sinf kodi |
-| 408 | `board.show` | Показать | Koʻrsatish |
-| 409 | `board.hours` | за последние {n} ч. | oxirgi {n} soatda |
-| 410 | `board.empty` | Пока нет результатов. Табло обновляется само. | Hozircha natijalar yoʻq. Tablo oʻzi yangilanadi. |
-| 411 | `board.noClass` | Класс с таким кодом не найден. | Bunday kodli sinf topilmadi. |
-| 412 | `board.offline` | Нет связи — пробую снова… | Aloqa yoʻq — qayta urinilmoqda… |
-| 413 | `board.updated` | обновлено {t} | yangilandi: {t} |
+| 409 | `board.title` | Табло | Tablo |
+| 410 | `board.classCode` | Код класса | Sinf kodi |
+| 411 | `board.show` | Показать | Koʻrsatish |
+| 412 | `board.hours` | за последние {n} ч. | oxirgi {n} soatda |
+| 413 | `board.empty` | Пока нет результатов. Табло обновляется само. | Hozircha natijalar yoʻq. Tablo oʻzi yangilanadi. |
+| 414 | `board.noClass` | Класс с таким кодом не найден. | Bunday kodli sinf topilmadi. |
+| 415 | `board.offline` | Нет связи — пробую снова… | Aloqa yoʻq — qayta urinilmoqda… |
+| 416 | `board.updated` | обновлено {t} | yangilandi: {t} |
 
 ## Страница-переадресация
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 414 | `moved.title` | Страница переехала | Sahifa koʻchirildi |
-| 415 | `moved.text` | Эта страница теперь находится по новому адресу: | Bu sahifa endi yangi manzilda: |
+| 417 | `moved.title` | Страница переехала | Sahifa koʻchirildi |
+| 418 | `moved.text` | Эта страница теперь находится по новому адресу: | Bu sahifa endi yangi manzilda: |
 
 ## Спряжение глаголов
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 416 | `conj.title` | Спряжение глаголов | Feʼllar tuslanishi |
-| 417 | `conj.description` | Таблицы спряжения арабских глаголов: прошедшее и настоящее-будущее время, наклонения, повелительная форма, страдательный залог. С огласовками. | Arab feʼllarining tuslanish jadvallari: oʻtgan va hozirgi-kelasi zamon, mayllar, buyruq shakli, majhul nisbat. Harakatlari bilan. |
-| 418 | `conj.lead` | Таблицы спряжения {n} употребительных глаголов I породы — с огласовками, по всем 13 лицам. Любой другой глагол можно проспрягать ниже. | Keng qoʻllaniladigan {n} ta I bob feʼlining tuslanish jadvallari — harakatlari bilan, barcha 13 shaxs boʻyicha. Boshqa istalgan feʼlni quyida tuslash mumkin. |
-| 419 | `conj.count` | {n} глагола | {n} ta feʼl |
-| 420 | `conj.searchLabel` | Найти глагол | Feʼlni topish |
-| 421 | `conj.searchPh` | например: писать, كتب, يكتب | masalan: كتب, يكتب |
-| 422 | `conj.found` | Найдено: {n} | Topildi: {n} |
-| 423 | `conj.notFound` | Такого глагола в списке нет. Попробуйте режим «Любой глагол» ниже. | Roʻyxatda bunday feʼl yoʻq. Quyidagi «Istalgan feʼl» rejimini sinab koʻring. |
-| 424 | `conj.allTypes` | Все | Hammasi |
-| 425 | `conj.types.sound` | правильные | salim |
-| 426 | `conj.types.hamzated` | хамзованные | mahmuz |
-| 427 | `conj.types.assimilated` | подобные правильным | misol |
-| 428 | `conj.types.hollow` | пустые | ajvaf |
-| 429 | `conj.types.defective` | недостаточные | noqis |
-| 430 | `conj.types.doubled` | удвоенные | muzoaf |
-| 431 | `conj.types.lafif` | дважды слабые | lafif |
-| 432 | `conj.typesOne.sound` | правильный | salim |
-| 433 | `conj.typesOne.hamzated` | хамзованный | mahmuz |
-| 434 | `conj.typesOne.assimilated` | подобный правильному | misol |
-| 435 | `conj.typesOne.hollow` | пустой | ajvaf |
-| 436 | `conj.typesOne.defective` | недостаточный | noqis |
-| 437 | `conj.typesOne.doubled` | удвоенный | muzoaf |
-| 438 | `conj.typesOne.lafif` | дважды слабый | lafif |
-| 439 | `conj.bab.فتحة` | фатха | fatha |
-| 440 | `conj.bab.ضمة` | дамма | zamma |
-| 441 | `conj.bab.كسرة` | кясра | kasra |
-| 442 | `conj.babLabel` | Огласовка в настоящем-будущем | Hozirgi-kelasi zamondagi harakat |
-| 443 | `conj.root` | Корень | Oʻzak |
-| 444 | `conj.type` | Тип | Turi |
-| 445 | `conj.form1` | I порода | I bob |
-| 446 | `conj.transitive` | переходный | oʻtimli |
-| 447 | `conj.intransitive` | непереходный | oʻtimsiz |
-| 448 | `conj.print` | Печать | Chop etish |
-| 449 | `conj.allVerbs` | Все глаголы | Barcha feʼllar |
-| 450 | `conj.prev` | Предыдущий | Oldingi |
-| 451 | `conj.next` | Следующий | Keyingi |
-| 452 | `conj.auto` | Таблица построена автоматически (Qutrub). | Jadval avtomatik tuzilgan (Qutrub). |
-| 453 | `conj.unchecked` | Формы ещё не проверены преподавателем. | Shakllar hali oʻqituvchi tomonidan tekshirilmagan. |
-| 454 | `conj.checked` | Формы проверены преподавателем. | Shakllar oʻqituvchi tomonidan tekshirilgan. |
-| 455 | `conj.doubtTitle` | Для преподавателя: что проверить | Oʻqituvchi uchun: nimani tekshirish kerak |
-| 456 | `conj.report` | Заметили ошибку? Напишите нам: | Xato koʻrdingizmi? Bizga yozing: |
-| 457 | `conj.pageTitle` | {verb} – {present}: спряжение глаголов | {verb} – {present}: feʼl tuslanishi |
-| 458 | `conj.pageDesc` | Спряжение глагола {verb} ({present}){gloss}: прошедшее и настоящее-будущее время, наклонения, повелительная форма, страдательный залог. Все 13 лиц, с огласовками. | {verb} ({present}){gloss} feʼlining tuslanishi: oʻtgan va hozirgi-kelasi zamon, mayllar, buyruq shakli, majhul nisbat. Barcha 13 shaxs, harakatlari bilan. |
-| 459 | `conj.active` | Действительный залог | Maʼlum nisbat |
-| 460 | `conj.passive` | Страдательный залог | Majhul nisbat |
-| 461 | `conj.person` | Лицо | Shaxs |
-| 462 | `conj.past` | Прошедшее время | Oʻtgan zamon |
-| 463 | `conj.present` | Настоящее-будущее время | Hozirgi-kelasi zamon |
-| 464 | `conj.moods.present` | изъявительное | marfuʼ |
-| 465 | `conj.moods.subjunctive` | сослагательное | mansub |
-| 466 | `conj.moods.jussive` | повелительное (усечённое) | majzum |
-| 467 | `conj.moodsLead` | Наклонения настоящего-будущего времени | Hozirgi-kelasi zamon mayllari |
-| 468 | `conj.short.past` | Прош. | Oʻtgan |
-| 469 | `conj.short.present` | Изъяв. | Marfuʼ |
-| 470 | `conj.short.subjunctive` | Сослаг. | Mansub |
-| 471 | `conj.short.jussive` | Усеч. | Majzum |
-| 472 | `conj.short.passive_past` | Прош. | Oʻtgan |
-| 473 | `conj.short.passive_present` | Наст.-буд. | Hoz.-kel. |
-| 474 | `conj.showCol` | Показать колонку | Ustunni koʻrsatish |
-| 475 | `conj.imperative` | Повелительная форма | Buyruq shakli |
-| 476 | `conj.impersonal` | Непереходный глагол: в страдательном залоге только безличная форма (3-е лицо ед. ч. м. р., обычно с предлогом): | Oʻtimsiz feʼl: majhul nisbatda faqat shaxssiz shakl bor (III shaxs, birlik, muzakkar; odatda jar harfi bilan): |
-| 477 | `conj.noForm` | нет формы | shakl yoʻq |
-| 478 | `conj.persons` | я · ты м. · ты ж. · он · она · вы двое · они двое м. · они двое ж. · мы · вы м. · вы ж. · они м. · они ж. | men · sen (muz.) · sen (muan.) · u (muz.) · u (muan.) · siz ikkovingiz · ular ikkovi (muz.) · ular ikkovi (muan.) · biz · sizlar (muz.) · sizlar (muan.) · ular (muz.) · ular (muan.) |
-| 479 | `conj.any` | Любой глагол | Istalgan feʼl |
-| 480 | `conj.anyLead` | Проспрягать глагол, которого нет в списке: Qutrub запускается прямо в браузере. | Roʻyxatda yoʻq feʼlni tuslash: Qutrub toʻgʻridan-toʻgʻri brauzerda ishlaydi. |
-| 481 | `conj.anyLoad` | Загрузить движок спряжения | Tuslash dasturini yuklash |
-| 482 | `conj.anySize` | Загрузка около 7 МБ (Pyodide с cdn.jsdelivr.net и пакеты Qutrub с pypi.org), один раз — потом из кэша браузера. | Taxminan 7 MB yuklanadi (Pyodide — cdn.jsdelivr.net saytidan, Qutrub paketlari — pypi.org saytidan), bir marta — keyin brauzer keshidan olinadi. |
-| 483 | `conj.anyLoading` | Загружаю Python и Qutrub… | Python va Qutrub yuklanmoqda… |
-| 484 | `conj.anySteps` | Загружаю Python (Pyodide)… · Ставлю пакеты Qutrub… · Готово. | Python (Pyodide) yuklanmoqda… · Qutrub paketlari oʻrnatilmoqda… · Tayyor. |
-| 485 | `conj.anyFail` | Не удалось загрузить движок. Проверьте интернет и попробуйте ещё раз. | Dasturni yuklab boʻlmadi. Internetni tekshirib, qaytadan urinib koʻring. |
-| 486 | `conj.anyVerb` | Глагол в прошедшем времени, 3-е лицо ед. ч. м. р., с огласовками | Oʻtgan zamondagi feʼl (III shaxs, birlik, muzakkar), harakatlari bilan |
-| 487 | `conj.anyVerbPh` | например: نَصَرَ | masalan: نَصَرَ |
-| 488 | `conj.anyBab` | Огласовка второго корневого в настоящем-будущем (для глаголов I породы) | Hozirgi-kelasi zamonda ikkinchi oʻzak harfining harakati (I bob feʼllari uchun) |
-| 489 | `conj.transBoth` | переходный и непереходный | oʻtimli va oʻtimsiz |
-| 490 | `conj.anyTrans` | Переходность | Oʻtimlilik |
-| 491 | `conj.anyGo` | Проспрягать | Tuslash |
-| 492 | `conj.anyHint` | Глаголы II–X пород (например, عَلَّمَ، اِسْتَخْرَجَ) тоже можно; огласовка для них не важна. | II–X bob feʼllarini ham (masalan, عَلَّمَ، اِسْتَخْرَجَ) tuslash mumkin; ular uchun harakat muhim emas. |
-| 493 | `conj.anyDict` | В словаре Qutrub есть: | Qutrub lugʻatida bor: |
-| 494 | `conj.anyNoDict` | В словаре Qutrub такого глагола I породы нет — проверьте огласовку. | Qutrub lugʻatida bunday I bob feʼli yoʻq — harakatlarni tekshiring. |
-| 495 | `conj.anyBad` | Qutrub не смог проспрягать этот глагол. Проверьте, что он в прошедшем времени (3-е л. ед. ч. м. р.) и с огласовками. | Qutrub bu feʼlni tuslay olmadi. Feʼl oʻtgan zamonda (III shaxs, birlik, muzakkar) va harakatlari bilan yozilganini tekshiring. |
-| 496 | `conj.anyNeedAr` | Введите глагол арабскими буквами. | Feʼlni arab harflarida kiriting. |
-| 497 | `conj.anyNeedBab` | Выберите огласовку настоящего-будущего времени. | Hozirgi-kelasi zamon harakatini tanlang. |
-| 498 | `conj.anyNeedVowels` | Поставьте огласовки: у трёхбуквенного глагола они нужны (например, نَصَرَ, а не نصر). | Harakatlarni qoʻying: uch harfli feʼlda ular kerak (masalan, نَصَرَ, نصر emas). |
-| 499 | `conj.anyNote` | Результат не проверен преподавателем. Для глаголов из списка выше лучше открыть их страницу. | Natija oʻqituvchi tomonidan tekshirilmagan. Yuqoridagi roʻyxatdagi feʼllar uchun ularning sahifasini ochgan maʼqul. |
-| 500 | `conj.inList` | Этот глагол есть в списке: | Bu feʼl roʻyxatda bor: |
-| 501 | `conj.creditQutrub` | Спряжение: Qutrub © Taha Zerrouki, GPL | Tuslash: Qutrub © Taha Zerrouki, GPL |
-| 502 | `conj.creditArramooz` | Огласовка настоящего времени и переходность: словарь Arramooz © Taha Zerrouki, GPL | Hozirgi zamon harakati va oʻtimlilik: Arramooz lugʻati © Taha Zerrouki, GPL |
-| 503 | `conj.creditCode` | исходный код | manba kodi |
-| 504 | `conj.creditPyodide` | Python в браузере: Pyodide (MPL-2.0) | Brauzerda Python: Pyodide (MPL-2.0) |
-| 505 | `conj.homeLabel` | Спряжение глагола | Feʼl tuslanishi |
-| 506 | `conj.homePh` | введите глагол: كتب или «писать» | feʼlni kiriting: كتب |
-| 507 | `conj.homeGo` | Показать | Koʻrsatish |
-| 508 | `conj.dictLink` | спряжение | tuslanish |
+| 419 | `conj.title` | Спряжение глаголов | Feʼllar tuslanishi |
+| 420 | `conj.description` | Таблицы спряжения арабских глаголов: прошедшее и настоящее-будущее время, наклонения, повелительная форма, страдательный залог. С огласовками. | Arab feʼllarining tuslanish jadvallari: oʻtgan va hozirgi-kelasi zamon, mayllar, buyruq shakli, majhul nisbat. Harakatlari bilan. |
+| 421 | `conj.lead` | Таблицы спряжения {n} употребительных глаголов I породы — с огласовками, по всем 13 лицам. Любой другой глагол можно проспрягать ниже. | Keng qoʻllaniladigan {n} ta I bob feʼlining tuslanish jadvallari — harakatlari bilan, barcha 13 shaxs boʻyicha. Boshqa istalgan feʼlni quyida tuslash mumkin. |
+| 422 | `conj.count` | {n} глагола | {n} ta feʼl |
+| 423 | `conj.searchLabel` | Найти глагол | Feʼlni topish |
+| 424 | `conj.searchPh` | например: писать, كتب, يكتب | masalan: كتب, يكتب |
+| 425 | `conj.found` | Найдено: {n} | Topildi: {n} |
+| 426 | `conj.notFound` | Такого глагола в списке нет. Попробуйте режим «Любой глагол» ниже. | Roʻyxatda bunday feʼl yoʻq. Quyidagi «Istalgan feʼl» rejimini sinab koʻring. |
+| 427 | `conj.allTypes` | Все | Hammasi |
+| 428 | `conj.types.sound` | правильные | salim |
+| 429 | `conj.types.hamzated` | хамзованные | mahmuz |
+| 430 | `conj.types.assimilated` | подобные правильным | misol |
+| 431 | `conj.types.hollow` | пустые | ajvaf |
+| 432 | `conj.types.defective` | недостаточные | noqis |
+| 433 | `conj.types.doubled` | удвоенные | muzoaf |
+| 434 | `conj.types.lafif` | дважды слабые | lafif |
+| 435 | `conj.typesOne.sound` | правильный | salim |
+| 436 | `conj.typesOne.hamzated` | хамзованный | mahmuz |
+| 437 | `conj.typesOne.assimilated` | подобный правильному | misol |
+| 438 | `conj.typesOne.hollow` | пустой | ajvaf |
+| 439 | `conj.typesOne.defective` | недостаточный | noqis |
+| 440 | `conj.typesOne.doubled` | удвоенный | muzoaf |
+| 441 | `conj.typesOne.lafif` | дважды слабый | lafif |
+| 442 | `conj.bab.فتحة` | фатха | fatha |
+| 443 | `conj.bab.ضمة` | дамма | zamma |
+| 444 | `conj.bab.كسرة` | кясра | kasra |
+| 445 | `conj.babLabel` | Огласовка в настоящем-будущем | Hozirgi-kelasi zamondagi harakat |
+| 446 | `conj.root` | Корень | Oʻzak |
+| 447 | `conj.type` | Тип | Turi |
+| 448 | `conj.form1` | I порода | I bob |
+| 449 | `conj.transitive` | переходный | oʻtimli |
+| 450 | `conj.intransitive` | непереходный | oʻtimsiz |
+| 451 | `conj.print` | Печать | Chop etish |
+| 452 | `conj.allVerbs` | Все глаголы | Barcha feʼllar |
+| 453 | `conj.prev` | Предыдущий | Oldingi |
+| 454 | `conj.next` | Следующий | Keyingi |
+| 455 | `conj.auto` | Таблица построена автоматически (Qutrub). | Jadval avtomatik tuzilgan (Qutrub). |
+| 456 | `conj.unchecked` | Формы ещё не проверены преподавателем. | Shakllar hali oʻqituvchi tomonidan tekshirilmagan. |
+| 457 | `conj.checked` | Формы проверены преподавателем. | Shakllar oʻqituvchi tomonidan tekshirilgan. |
+| 458 | `conj.doubtTitle` | Для преподавателя: что проверить | Oʻqituvchi uchun: nimani tekshirish kerak |
+| 459 | `conj.report` | Заметили ошибку? Напишите нам: | Xato koʻrdingizmi? Bizga yozing: |
+| 460 | `conj.pageTitle` | {verb} – {present}: спряжение глаголов | {verb} – {present}: feʼl tuslanishi |
+| 461 | `conj.pageDesc` | Спряжение глагола {verb} ({present}){gloss}: прошедшее и настоящее-будущее время, наклонения, повелительная форма, страдательный залог. Все 13 лиц, с огласовками. | {verb} ({present}){gloss} feʼlining tuslanishi: oʻtgan va hozirgi-kelasi zamon, mayllar, buyruq shakli, majhul nisbat. Barcha 13 shaxs, harakatlari bilan. |
+| 462 | `conj.active` | Действительный залог | Maʼlum nisbat |
+| 463 | `conj.passive` | Страдательный залог | Majhul nisbat |
+| 464 | `conj.person` | Лицо | Shaxs |
+| 465 | `conj.past` | Прошедшее время | Oʻtgan zamon |
+| 466 | `conj.present` | Настоящее-будущее время | Hozirgi-kelasi zamon |
+| 467 | `conj.moods.present` | изъявительное | marfuʼ |
+| 468 | `conj.moods.subjunctive` | сослагательное | mansub |
+| 469 | `conj.moods.jussive` | повелительное (усечённое) | majzum |
+| 470 | `conj.moodsLead` | Наклонения настоящего-будущего времени | Hozirgi-kelasi zamon mayllari |
+| 471 | `conj.short.past` | Прош. | Oʻtgan |
+| 472 | `conj.short.present` | Изъяв. | Marfuʼ |
+| 473 | `conj.short.subjunctive` | Сослаг. | Mansub |
+| 474 | `conj.short.jussive` | Усеч. | Majzum |
+| 475 | `conj.short.passive_past` | Прош. | Oʻtgan |
+| 476 | `conj.short.passive_present` | Наст.-буд. | Hoz.-kel. |
+| 477 | `conj.showCol` | Показать колонку | Ustunni koʻrsatish |
+| 478 | `conj.imperative` | Повелительная форма | Buyruq shakli |
+| 479 | `conj.impersonal` | Непереходный глагол: в страдательном залоге только безличная форма (3-е лицо ед. ч. м. р., обычно с предлогом): | Oʻtimsiz feʼl: majhul nisbatda faqat shaxssiz shakl bor (III shaxs, birlik, muzakkar; odatda jar harfi bilan): |
+| 480 | `conj.noForm` | нет формы | shakl yoʻq |
+| 481 | `conj.persons` | я · ты м. · ты ж. · он · она · вы двое · они двое м. · они двое ж. · мы · вы м. · вы ж. · они м. · они ж. | men · sen (muz.) · sen (muan.) · u (muz.) · u (muan.) · siz ikkovingiz · ular ikkovi (muz.) · ular ikkovi (muan.) · biz · sizlar (muz.) · sizlar (muan.) · ular (muz.) · ular (muan.) |
+| 482 | `conj.any` | Любой глагол | Istalgan feʼl |
+| 483 | `conj.anyLead` | Проспрягать глагол, которого нет в списке: Qutrub запускается прямо в браузере. | Roʻyxatda yoʻq feʼlni tuslash: Qutrub toʻgʻridan-toʻgʻri brauzerda ishlaydi. |
+| 484 | `conj.anyLoad` | Загрузить движок спряжения | Tuslash dasturini yuklash |
+| 485 | `conj.anySize` | Загрузка около 7 МБ (Pyodide с cdn.jsdelivr.net и пакеты Qutrub с pypi.org), один раз — потом из кэша браузера. | Taxminan 7 MB yuklanadi (Pyodide — cdn.jsdelivr.net saytidan, Qutrub paketlari — pypi.org saytidan), bir marta — keyin brauzer keshidan olinadi. |
+| 486 | `conj.anyLoading` | Загружаю Python и Qutrub… | Python va Qutrub yuklanmoqda… |
+| 487 | `conj.anySteps` | Загружаю Python (Pyodide)… · Ставлю пакеты Qutrub… · Готово. | Python (Pyodide) yuklanmoqda… · Qutrub paketlari oʻrnatilmoqda… · Tayyor. |
+| 488 | `conj.anyFail` | Не удалось загрузить движок. Проверьте интернет и попробуйте ещё раз. | Dasturni yuklab boʻlmadi. Internetni tekshirib, qaytadan urinib koʻring. |
+| 489 | `conj.anyVerb` | Глагол в прошедшем времени, 3-е лицо ед. ч. м. р., с огласовками | Oʻtgan zamondagi feʼl (III shaxs, birlik, muzakkar), harakatlari bilan |
+| 490 | `conj.anyVerbPh` | например: نَصَرَ | masalan: نَصَرَ |
+| 491 | `conj.anyBab` | Огласовка второго корневого в настоящем-будущем (для глаголов I породы) | Hozirgi-kelasi zamonda ikkinchi oʻzak harfining harakati (I bob feʼllari uchun) |
+| 492 | `conj.transBoth` | переходный и непереходный | oʻtimli va oʻtimsiz |
+| 493 | `conj.anyTrans` | Переходность | Oʻtimlilik |
+| 494 | `conj.anyGo` | Проспрягать | Tuslash |
+| 495 | `conj.anyHint` | Глаголы II–X пород (например, عَلَّمَ، اِسْتَخْرَجَ) тоже можно; огласовка для них не важна. | II–X bob feʼllarini ham (masalan, عَلَّمَ، اِسْتَخْرَجَ) tuslash mumkin; ular uchun harakat muhim emas. |
+| 496 | `conj.anyDict` | В словаре Qutrub есть: | Qutrub lugʻatida bor: |
+| 497 | `conj.anyNoDict` | В словаре Qutrub такого глагола I породы нет — проверьте огласовку. | Qutrub lugʻatida bunday I bob feʼli yoʻq — harakatlarni tekshiring. |
+| 498 | `conj.anyBad` | Qutrub не смог проспрягать этот глагол. Проверьте, что он в прошедшем времени (3-е л. ед. ч. м. р.) и с огласовками. | Qutrub bu feʼlni tuslay olmadi. Feʼl oʻtgan zamonda (III shaxs, birlik, muzakkar) va harakatlari bilan yozilganini tekshiring. |
+| 499 | `conj.anyNeedAr` | Введите глагол арабскими буквами. | Feʼlni arab harflarida kiriting. |
+| 500 | `conj.anyNeedBab` | Выберите огласовку настоящего-будущего времени. | Hozirgi-kelasi zamon harakatini tanlang. |
+| 501 | `conj.anyNeedVowels` | Поставьте огласовки: у трёхбуквенного глагола они нужны (например, نَصَرَ, а не نصر). | Harakatlarni qoʻying: uch harfli feʼlda ular kerak (masalan, نَصَرَ, نصر emas). |
+| 502 | `conj.anyNote` | Результат не проверен преподавателем. Для глаголов из списка выше лучше открыть их страницу. | Natija oʻqituvchi tomonidan tekshirilmagan. Yuqoridagi roʻyxatdagi feʼllar uchun ularning sahifasini ochgan maʼqul. |
+| 503 | `conj.inList` | Этот глагол есть в списке: | Bu feʼl roʻyxatda bor: |
+| 504 | `conj.creditQutrub` | Спряжение: Qutrub © Taha Zerrouki, GPL | Tuslash: Qutrub © Taha Zerrouki, GPL |
+| 505 | `conj.creditArramooz` | Огласовка настоящего времени и переходность: словарь Arramooz © Taha Zerrouki, GPL | Hozirgi zamon harakati va oʻtimlilik: Arramooz lugʻati © Taha Zerrouki, GPL |
+| 506 | `conj.creditCode` | исходный код | manba kodi |
+| 507 | `conj.creditPyodide` | Python в браузере: Pyodide (MPL-2.0) | Brauzerda Python: Pyodide (MPL-2.0) |
+| 508 | `conj.homeLabel` | Спряжение глагола | Feʼl tuslanishi |
+| 509 | `conj.homePh` | введите глагол: كتب или «писать» | feʼlni kiriting: كتب |
+| 510 | `conj.homeGo` | Показать | Koʻrsatish |
+| 511 | `conj.dictLink` | спряжение | tuslanish |
 
 ## Панель учителя
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 509 | `teacher.title` | Панель учителя | Oʻqituvchi paneli |
-| 510 | `teacher.logout` | Выйти | Chiqish |
-| 511 | `teacher.classLabel` | Класс | Sinf |
-| 512 | `teacher.newClassBtn` | + Новый класс | + Yangi sinf |
-| 513 | `teacher.newClass` | Новый класс | Yangi sinf |
-| 514 | `teacher.ncName` | Название | Nomi |
-| 515 | `teacher.ncNamePh` | 2 курс ТГУВ, группа 1 | TDShU 2-kurs, 1-guruh |
-| 516 | `teacher.ncYear` | Учебный год | Oʻquv yili |
-| 517 | `teacher.ncYearPh` | 2026–2027 | 2026–2027 |
-| 518 | `teacher.ncCount` | Сколько учеников | Oʻquvchilar soni |
-| 519 | `teacher.ncNote` | Ученикам будут выданы коды 01, 02, … и случайные ПИН. ПИН показываются &lt;b&gt;один раз&lt;/b&gt; — сразу распечатайте лист с ПИН. | Oʻquvchilarga 01, 02, … kodlari va tasodifiy PIN beriladi. PIN &lt;b&gt;bir marta&lt;/b&gt; koʻrsatiladi — PIN varaqasini darhol chop eting. |
-| 520 | `teacher.ncCreate` | Создать класс | Sinf yaratish |
-| 521 | `teacher.tabs.stats` | Статистика | Statistika |
-| 522 | `teacher.tabs.quizzes` | Викторины | Viktorinalar |
-| 523 | `teacher.tabs.people` | Ученики и ПИН | Oʻquvchilar va PIN |
-| 524 | `teacher.tabs.admin` | Администратор | Administrator |
-| 525 | `teacher.period` | Период | Davr |
-| 526 | `teacher.periods.d7` | Последние 7 дней | Oxirgi 7 kun |
-| 527 | `teacher.periods.d30` | Последние 30 дней | Oxirgi 30 kun |
-| 528 | `teacher.periods.sem` | С 1 сентября | 1-sentabrdan |
-| 529 | `teacher.periods.all` | Всё время | Butun vaqt |
-| 530 | `teacher.reload` | Обновить | Yangilash |
-| 531 | `teacher.csv` | Скачать таблицу (CSV) | Jadvalni yuklab olish (CSV) |
-| 532 | `teacher.print` | Печать | Chop etish |
-| 533 | `teacher.pickClass` | Выберите класс. | Sinfni tanlang. |
-| 534 | `teacher.quiz` | Викторина | Viktorina |
-| 535 | `teacher.boardLink` | Табло для проектора ↗ | Proyektor uchun tablo ↗ |
-| 536 | `teacher.allAnswersCsv` | Все ответы (CSV) | Barcha javoblar (CSV) |
-| 537 | `teacher.quizNote` | Период — тот же, что во вкладке «Статистика». Табло показывает только псевдонимы и лучший результат каждого за 3 часа; откройте его на компьютере у проектора. | Davr «Statistika» boʻlimidagi bilan bir xil. Tabloda faqat taxalluslar va har kimning 3 soatdagi eng yaxshi natijasi koʻrsatiladi; uni proyektorga ulangan kompyuterda oching. |
-| 538 | `teacher.addN` | Сколько добавить | Nechta qoʻshish |
-| 539 | `teacher.addBtn` | Добавить учеников | Oʻquvchi qoʻshish |
-| 540 | `teacher.resetSel` | Новый ПИН отмеченным | Belgilanganlarga yangi PIN |
-| 541 | `teacher.namesBtn` | Настоящие имена… | Haqiqiy ismlar… |
-| 542 | `teacher.namesNote` | Настоящие имена хранятся только в этом браузере, не на сервере. Чтобы видеть их на другом компьютере или в другом браузере, сохраните их в файл и загрузите там. | Haqiqiy ismlar serverda emas, faqat shu brauzerda saqlanadi. Ularni boshqa kompyuter yoki brauzerda koʻrish uchun faylga saqlang va u yerda yuklang. |
-| 543 | `teacher.expBtn` | Сохранить имена в файл | Ismlarni faylga saqlash |
-| 544 | `teacher.impBtn` | Загрузить имена из файла | Ismlarni fayldan yuklash |
-| 545 | `teacher.expNone` | В этом браузере пока нет сохранённых имён. | Bu brauzerda hali saqlangan ismlar yoʻq. |
-| 546 | `teacher.impReadFail` | Не удалось прочитать файл. Нужен файл, сохранённый кнопкой «Сохранить имена в файл». | Faylni oʻqib boʻlmadi. «Ismlarni faylga saqlash» tugmasi bilan saqlangan fayl kerak. |
-| 547 | `teacher.impNoNames` | В файле нет имён учеников. | Faylda oʻquvchilar ismlari yoʻq. |
-| 548 | `teacher.impConfirm` | Загрузить имена: классов — {c}, учеников — {n}? | Ismlar yuklansinmi: sinflar — {c}, oʻquvchilar — {n}? |
-| 549 | `teacher.impClash` | Внимание: для классов ({n}) в этом браузере уже есть другие имена. Они будут заменены именами из файла. | Diqqat: {n} ta sinf uchun bu brauzerda boshqa ismlar bor. Ular fayldagi ismlar bilan almashtiriladi. |
-| 550 | `teacher.impStoreFail` | Браузер не дал сохранить данные. | Brauzer maʼlumotlarni saqlashga ruxsat bermadi. |
-| 551 | `teacher.impDone` | Готово: имена загружены. | Tayyor: ismlar yuklandi. |
-| 552 | `teacher.namesTitle` | Настоящие имена (только на этом компьютере) | Haqiqiy ismlar (faqat shu kompyuterda) |
-| 553 | `teacher.namesHelp` | По одной строке: код; имя и фамилия. Например: &lt;code&gt;07; Азиза Каримова&lt;/code&gt; | Har bir qatorda: kod; ism va familiya. Masalan: &lt;code&gt;07; Aziza Karimova&lt;/code&gt; |
-| 554 | `teacher.save` | Сохранить | Saqlash |
-| 555 | `teacher.roleTitle` | Сделать пользователя учителем | Foydalanuvchini oʻqituvchi qilish |
-| 556 | `teacher.roleNote` | Пользователь сначала должен быть создан в Supabase → Authentication → Users. | Avval foydalanuvchi Supabase → Authentication → Users boʻlimida yaratilishi kerak. |
-| 557 | `teacher.email` | Email | Email |
-| 558 | `teacher.role` | Роль | Rol |
-| 559 | `teacher.roles.teacher` | учитель | oʻqituvchi |
-| 560 | `teacher.roles.user` | обычный пользователь | oddiy foydalanuvchi |
-| 561 | `teacher.roles.admin` | администратор | administrator |
-| 562 | `teacher.close` | Закрыть | Yopish |
-| 563 | `teacher.pinsTitle` | ПИН учеников | Oʻquvchilarning PIN kodlari |
-| 564 | `teacher.pinsWarn` | &lt;b&gt;Распечатайте или перепишите сейчас:&lt;/b&gt; после закрытия окна ПИН больше не будет видно (в базе хранится только зашифрованный вариант). Если потеряете — выдайте новый ПИН. | &lt;b&gt;Hozir chop eting yoki koʻchirib oling:&lt;/b&gt; oyna yopilgach PIN boshqa koʻrinmaydi (bazada faqat shifrlangan varianti saqlanadi). Yoʻqotsangiz — yangi PIN bering. |
-| 565 | `teacher.pinsPrint` | Печать листа с ПИН | PIN varaqasini chop etish |
-| 566 | `teacher.gateLogin` | Войдите по email учителя. | Oʻqituvchi emaili orqali kiring. |
-| 567 | `teacher.login` | Войти | Kirish |
-| 568 | `teacher.noRights` | У аккаунта {email} нет прав учителя. Обратитесь к администратору сайта. | {email} hisobida oʻqituvchi huquqlari yoʻq. Sayt administratoriga murojaat qiling. |
-| 569 | `teacher.stale` | Вход устарел или нет связи. | Kirish muddati tugagan yoki aloqa yoʻq. |
-| 570 | `teacher.loginAgain` | Войти снова | Qaytadan kirish |
-| 571 | `teacher.archived` |  (архив) |  (arxiv) |
-| 572 | `teacher.noClasses` | — классов пока нет — | — hozircha sinflar yoʻq — |
-| 573 | `teacher.createFail` | Не удалось создать класс | Sinf yaratib boʻlmadi |
-| 574 | `teacher.joinInfo` | Код класса для учеников: &lt;b class="join"&gt;{join}&lt;/b&gt; · вход: &lt;a href="{url}"&gt;{url}&lt;/a&gt; | Oʻquvchilar uchun sinf kodi: &lt;b class="join"&gt;{join}&lt;/b&gt; · kirish: &lt;a href="{url}"&gt;{url}&lt;/a&gt; |
-| 575 | `teacher.th.all` | Отметить всех | Hammasini belgilash |
-| 576 | `teacher.th.code` | Код | Kod |
-| 577 | `teacher.th.nameLocal` | Имя (только у вас) | Ism (faqat sizda) |
-| 578 | `teacher.th.nick` | Псевдоним (видят другие) | Taxallus (boshqalar koʻradi) |
-| 579 | `teacher.th.sex` | Пол | Jins |
-| 580 | `teacher.th.active` | Активен | Faol |
-| 581 | `teacher.th.name` | Имя | Ism |
-| 582 | `teacher.th.pin` | ПИН | PIN |
-| 583 | `teacher.markOne` | Отметить {code} | Belgilash: {code} |
-| 584 | `teacher.nickOf` | Псевдоним {code} | Taxallus: {code} |
-| 585 | `teacher.sexOf` | Пол {code} | Jins: {code} |
-| 586 | `teacher.activeOf` | Активен {code} | Faol: {code} |
-| 587 | `teacher.sex.m` | м | yigit |
-| 588 | `teacher.sex.f` | ж | qiz |
-| 589 | `teacher.saved` | Сохранено ✓ | Saqlandi ✓ |
-| 590 | `teacher.error` | Ошибка | Xato |
-| 591 | `teacher.markFirst` | Отметьте учеников галочкой. | Oʻquvchilarni belgilang. |
-| 592 | `teacher.resetConfirm` | Выдать новый ПИН {n} ученикам? Старые ПИН перестанут работать. | {n} ta oʻquvchiga yangi PIN berilsinmi? Eski PIN kodlar ishlamay qoladi. |
-| 593 | `teacher.strip.classCode` | Код класса | Sinf kodi |
-| 594 | `teacher.strip.myCode` | Мой код | Mening kodim |
-| 595 | `teacher.strip.pin` | ПИН | PIN |
-| 596 | `teacher.closePinsConfirm` | Вы распечатали или записали ПИН? После закрытия их не будет видно. | PIN kodlarni chop etdingizmi yoki yozib oldingizmi? Oyna yopilgach ular koʻrinmaydi. |
-| 597 | `teacher.printTitle` | ПИН учеников — {name} | Oʻquvchilarning PIN kodlari — {name} |
-| 598 | `teacher.printHint` | Если печать не открылась сама — нажмите Ctrl+P (на телефоне: «Поделиться» → «Печать» или «Сохранить в Файлы»). | Chop etish oʻzi ochilmasa — Ctrl+P ni bosing (telefonda: «Ulashish» → «Chop etish» yoki «Fayllarga saqlash»). |
-| 599 | `teacher.popupBlocked` | Браузер заблокировал новое окно. Разрешите всплывающие окна для этого сайта и нажмите кнопку ещё раз. | Brauzer yangi oynani blokladi. Bu sayt uchun qalqib chiquvchi oynalarga ruxsat bering va tugmani yana bosing. |
-| 600 | `teacher.createClass` | Создайте класс. | Sinf yarating. |
-| 601 | `teacher.reportFail` | Не удалось загрузить отчёт. Проверьте интернет. | Hisobotni yuklab boʻlmadi. Internetni tekshiring. |
-| 602 | `teacher.cols.name` | Имя | Ism |
-| 603 | `teacher.cols.sex` | Пол | Jins |
-| 604 | `teacher.cols.sessions` | Входов | Kirishlar |
-| 605 | `teacher.cols.minutes` | Минут | Daqiqa |
-| 606 | `teacher.cols.days` | Дней | Kunlar |
-| 607 | `teacher.cols.known` | Знает слов | Biladigan soʻzlari |
-| 608 | `teacher.cols.answers` | Ответов | Javoblar |
-| 609 | `teacher.cols.acc` | Верно % | Toʻgʻri % |
-| 610 | `teacher.cols.bad` | Ошибок | Xatolar |
-| 611 | `teacher.cols.ct` | Тесты % | Testlar % |
-| 612 | `teacher.cols.qz` | Викторины % | Viktorinalar % |
-| 613 | `teacher.cols.qn` | Попыток викторин | Viktorina urinishlari |
-| 614 | `teacher.cols.last` | Последний вход | Oxirgi kirish |
-| 615 | `teacher.colTitle` | {l}: {v} мин. | {l}: {v} daq. |
-| 616 | `teacher.noData` | пока нет данных | hozircha maʼlumot yoʻq |
-| 617 | `teacher.units.min` | мин. | daq. |
-| 618 | `teacher.units.words` | сл. | soʻz |
-| 619 | `teacher.units.days` | дн. | kun |
-| 620 | `teacher.units.times` | раз | marta |
-| 621 | `teacher.units.errPct` | % ошибок | % xato |
-| 622 | `teacher.units.people` | чел. | kishi |
-| 623 | `teacher.noms.time` | ⏱ Больше всех времени | ⏱ Eng koʻp vaqt sarflagan |
-| 624 | `teacher.noms.words` | 📚 Выучил больше слов | 📚 Eng koʻp soʻz oʻrgangan |
-| 625 | `teacher.noms.acc` | 🎯 Самый точный (от 50 ответов) | 🎯 Eng aniq (50 ta javobdan) |
-| 626 | `teacher.noms.days` | 📅 Больше всех дней занятий | 📅 Eng koʻp kun shugʻullangan |
-| 627 | `teacher.noms.sessions` | 🔁 Чаще всех заходил | 🔁 Eng koʻp kirgan |
-| 628 | `teacher.noms.ct` | 🧪 Лучший в тестах по словам | 🧪 Soʻzlar testlarida eng yaxshi |
-| 629 | `teacher.noms.qz` | 🏆 Лучший в викторинах (средний %) | 🏆 Viktorinalarda eng yaxshi (oʻrtacha %) |
-| 630 | `teacher.noms.help` | ⚠ Нужна помощь: низкая точность | ⚠ Yordam kerak: aniqlik past |
-| 631 | `teacher.noms.idle` | 💤 Не занимались | 💤 Shugʻullanmaganlar |
-| 632 | `teacher.allActive` | все занимались | hamma shugʻullangan |
-| 633 | `teacher.kpi.active` | занимались | shugʻullangan |
-| 634 | `teacher.kpi.minutes` | минут всего | jami daqiqa |
-| 635 | `teacher.kpi.perLearner` | минут на ученика | bir oʻquvchiga daqiqa |
-| 636 | `teacher.kpi.answers` | ответов | javob |
-| 637 | `teacher.kpi.correct` | верных ответов | toʻgʻri javoblar |
-| 638 | `teacher.kpi.sessions` | входов | kirish |
-| 639 | `teacher.ofN` | {a} из {b} | {a}/{b} |
-| 640 | `teacher.nominations` | Номинации | Nominatsiyalar |
-| 641 | `teacher.nomsNote` | «Нужна помощь» и «Не занимались» видите только вы. Ученикам показываются только положительные номинации. | «Yordam kerak» va «Shugʻullanmaganlar»ni faqat siz koʻrasiz. Oʻquvchilarga faqat ijobiy nominatsiyalar koʻrsatiladi. |
-| 642 | `teacher.learners` | Ученики | Oʻquvchilar |
-| 643 | `teacher.learnersNote` | Нажмите на заголовок столбца, чтобы отсортировать, или на строку — чтобы открыть подробности. | Saralash uchun ustun sarlavhasini, batafsil maʼlumot uchun qatorni bosing. |
-| 644 | `teacher.hardWords` | Трудные слова класса | Sinf uchun qiyin soʻzlar |
-| 645 | `teacher.themes` | Темы: доля ошибок | Mavzular: xatolar ulushi |
-| 646 | `teacher.when` | Когда занимаются | Qachon shugʻullanishadi |
-| 647 | `teacher.byWeekday` | По дням недели, минуты | Hafta kunlari boʻyicha, daqiqa |
-| 648 | `teacher.weekdays` | пн · вт · ср · чт · пт · сб · вс | du · se · ch · pa · ju · sh · ya |
-| 649 | `teacher.byHour` | По часам, минуты | Soatlar boʻyicha, daqiqa |
-| 650 | `teacher.last30` | Последние 30 дней, минуты | Oxirgi 30 kun, daqiqa |
-| 651 | `teacher.sexTitle` | Юноши и девушки | Yigitlar va qizlar |
-| 652 | `teacher.sexCols.group` | Группа | Guruh |
-| 653 | `teacher.sexCols.n` | Чел. | Kishi |
-| 654 | `teacher.sexCols.minutes` | Минут | Daqiqa |
-| 655 | `teacher.sexCols.known` | Знает слов | Biladigan soʻzlari |
-| 656 | `teacher.sexCols.acc` | Точность % | Aniqlik % |
-| 657 | `teacher.sexCols.ct` | Тесты % | Testlar % |
-| 658 | `teacher.boys` | Юноши | Yigitlar |
-| 659 | `teacher.girls` | Девушки | Qizlar |
-| 660 | `teacher.sexMissing` | Не у всех указан пол: заполните его во вкладке «Ученики и ПИН». | Hammaning jinsi koʻrsatilmagan: uni «Oʻquvchilar va PIN» boʻlimida toʻldiring. |
-| 661 | `teacher.sexNote` | Группа небольшая (n = {n}), поэтому разница даже в 10–15% может быть случайной. Это описание группы, а не вывод о юношах и девушках. | Guruh kichik (n = {n}), shuning uchun hatto 10–15% farq ham tasodifiy boʻlishi mumkin. Bu guruhning tavsifi, yigitlar va qizlar haqidagi xulosa emas. |
-| 662 | `teacher.reportAt` | Отчёт на {t}. Подробно о викторинах — во вкладке «Викторины». | Hisobot vaqti: {t}. Viktorinalar haqida batafsil — «Viktorinalar» boʻlimida. |
-| 663 | `teacher.wcols.word` | Слово | Soʻz |
-| 664 | `teacher.wcols.tr` | Перевод | Tarjima |
-| 665 | `teacher.wcols.studs` | Ошиблись | Xato qilganlar |
-| 666 | `teacher.wcols.pct` | Ошибок % | Xato % |
-| 667 | `teacher.noErrors` | Пока ошибок нет. | Hozircha xatolar yoʻq. |
-| 668 | `teacher.noDataYet` | Пока нет данных. | Hozircha maʼlumot yoʻq. |
-| 669 | `teacher.detail.head` | {name} · код {code} | {name} · kod {code} |
-| 670 | `teacher.detail.boy` | юноша ·  | yigit ·  |
-| 671 | `teacher.detail.girl` | девушка ·  | qiz ·  |
-| 672 | `teacher.detail.line` | псевдоним «{nick}» · входов: &lt;b&gt;{s}&lt;/b&gt; · минут: &lt;b&gt;{m}&lt;/b&gt; · дней: &lt;b&gt;{d}&lt;/b&gt; · ответов: &lt;b&gt;{a}&lt;/b&gt; (верно {acc}%) · последний вход: {last} | taxallus «{nick}» · kirishlar: &lt;b&gt;{s}&lt;/b&gt; · daqiqa: &lt;b&gt;{m}&lt;/b&gt; · kunlar: &lt;b&gt;{d}&lt;/b&gt; · javoblar: &lt;b&gt;{a}&lt;/b&gt; (toʻgʻri {acc}%) · oxirgi kirish: {last} |
-| 673 | `teacher.detail.decks` | Слова по наборам | Toʻplamlar boʻyicha soʻzlar |
-| 674 | `teacher.detail.deckCols.deck` | Набор | Toʻplam |
-| 675 | `teacher.detail.deckCols.seen` | Видел | Koʻrgan |
-| 676 | `teacher.detail.deckCols.learn` | Учит | Oʻrganmoqda |
-| 677 | `teacher.detail.deckCols.good` | Знает | Biladi |
-| 678 | `teacher.detail.deckCols.done` | Выучил | Oʻrgangan |
-| 679 | `teacher.detail.tests` | Тесты по словам | Soʻzlar testlari |
-| 680 | `teacher.detail.testsLine` | {n} · средний {avg}% · лучший {best}% | {n} · oʻrtacha {avg}% · eng yaxshisi {best}% |
-| 681 | `teacher.detail.noTests` | Тестов нет. | Testlar yoʻq. |
-| 682 | `teacher.detail.themes` | Темы: доля ошибок | Mavzular: xatolar ulushi |
-| 683 | `teacher.detail.pctOf` | {p}% из {n} | {p}% ({n} tadan) |
-| 684 | `teacher.detail.noAnswers` | Нет ответов. | Javoblar yoʻq. |
-| 685 | `teacher.detail.hard` | Самые трудные слова | Eng qiyin soʻzlar |
-| 686 | `teacher.detail.errors` | ошибок: {n} | xatolar: {n} |
-| 687 | `teacher.detail.noErr` | Ошибок нет. | Xatolar yoʻq. |
-| 688 | `teacher.detail.daily` | Минуты по дням | Kunlar boʻyicha daqiqa |
-| 689 | `teacher.detail.noDays` | Нет занятий. | Mashgʻulotlar yoʻq. |
-| 690 | `teacher.detail.quizzes` | Викторины | Viktorinalar |
-| 691 | `teacher.att.none` | Попыток нет. | Urinishlar yoʻq. |
-| 692 | `teacher.att.when` | Когда | Qachon |
-| 693 | `teacher.att.learner` | Ученик | Oʻquvchi |
-| 694 | `teacher.att.quiz` | Викторина | Viktorina |
-| 695 | `teacher.att.correct` | Верно | Toʻgʻri |
-| 696 | `teacher.att.points` | Очки | Ball |
-| 697 | `teacher.att.time` | Время | Vaqt |
-| 698 | `teacher.att.level` | Уровень | Daraja |
-| 699 | `teacher.att.exits` | Выходы | Chiqishlar |
-| 700 | `teacher.att.review` | Разбор | Tahlil |
-| 701 | `teacher.att.reviewBest` | Разбор лучшей | Eng yaxshisi tahlili |
-| 702 | `teacher.reviewLine` | {at} · верно &lt;b&gt;{c} из {t}&lt;/b&gt; ({pct}%) · {p} очков · {time} · {lvl} | {at} · toʻgʻri: &lt;b&gt;{c}/{t}&lt;/b&gt; ({pct}%) · {p} ball · {time} · {lvl} |
-| 703 | `teacher.reviewLineMock` | {at} · верно &lt;b&gt;{c} из {t}&lt;/b&gt; ({pct}%) · {time} · выходов из окна: {x} | {at} · toʻgʻri: &lt;b&gt;{c}/{t}&lt;/b&gt; ({pct}%) · {time} · oynadan chiqishlar: {x} |
-| 704 | `teacher.reviewFail` | Не удалось загрузить разбор. | Tahlilni yuklab boʻlmadi. |
-| 705 | `teacher.noQData` | Нет данных. | Maʼlumot yoʻq. |
-| 706 | `teacher.testMark` |  (тест) |  (test) |
-| 707 | `teacher.mockMark` |  (пробный экзамен) |  (mock imtihon) |
-| 708 | `teacher.attemptsN` | {title}{test} — попыток: {n} | {title}{test} — urinishlar: {n} |
-| 709 | `teacher.qkpi.done` | прошли | topshirgan |
-| 710 | `teacher.qkpi.attempts` | попыток | urinish |
-| 711 | `teacher.qkpi.avgBest` | средний лучший результат | oʻrtacha eng yaxshi natija |
-| 712 | `teacher.qcols.name` | Имя | Ism |
-| 713 | `teacher.qcols.n` | Попыток | Urinishlar |
-| 714 | `teacher.qcols.best` | Лучший | Eng yaxshisi |
-| 715 | `teacher.qcols.points` | Очки | Ball |
-| 716 | `teacher.qcols.exits` | Выходы из окна | Oynadan chiqishlar |
-| 717 | `teacher.qcols.last` | Последняя | Oxirgisi |
-| 718 | `teacher.qParts` | Части викторины: доля верных | Viktorina qismlari: toʻgʻri javoblar ulushi |
-| 719 | `teacher.noAnswersYet` | Пока нет ответов. | Hozircha javoblar yoʻq. |
-| 720 | `teacher.allAttempts` | Все попытки | Barcha urinishlar |
-| 721 | `teacher.hardQ` | Трудные вопросы | Qiyin savollar |
-| 722 | `teacher.hardQNote` | Сверху — вопросы, в которых ошиблось больше всего учеников. | Yuqorida — eng koʻp oʻquvchi xato qilgan savollar. |
-| 723 | `teacher.hq.q` | Вопрос | Savol |
-| 724 | `teacher.hq.c` | Правильный ответ | Toʻgʻri javob |
-| 725 | `teacher.hq.studs` | Ошиблись | Xato qilganlar |
-| 726 | `teacher.hq.pct` | Ошибок % | Xato % |
-| 727 | `teacher.exportFail` | Не удалось выгрузить. | Yuklab boʻlmadi. |
-| 728 | `teacher.csvQ` | Код · Имя · Когда · Попытка · № · Часть · Вопрос · Ответ · Правильный · Верно · Секунд | Kod · Ism · Qachon · Urinish · № · Qism · Savol · Javob · Toʻgʻri javob · Toʻgʻrimi · Soniya |
-| 729 | `teacher.csvCode` | Код | Kod |
-| 730 | `teacher.yes` | да | ha |
-| 731 | `teacher.no` | нет | yoʻq |
-| 732 | `teacher.roleSaved` | Сохранено. | Saqlandi. |
-| 733 | `teacher.noUser` | Такого пользователя нет. Сначала создайте его в Supabase → Authentication → Users. | Bunday foydalanuvchi yoʻq. Avval uni Supabase → Authentication → Users boʻlimida yarating. |
-| 734 | `teacher.roleFail` | Не удалось сохранить. | Saqlab boʻlmadi. |
+| 512 | `teacher.title` | Панель учителя | Oʻqituvchi paneli |
+| 513 | `teacher.logout` | Выйти | Chiqish |
+| 514 | `teacher.classLabel` | Класс | Sinf |
+| 515 | `teacher.newClassBtn` | + Новый класс | + Yangi sinf |
+| 516 | `teacher.newClass` | Новый класс | Yangi sinf |
+| 517 | `teacher.ncName` | Название | Nomi |
+| 518 | `teacher.ncNamePh` | 2 курс ТГУВ, группа 1 | TDShU 2-kurs, 1-guruh |
+| 519 | `teacher.ncYear` | Учебный год | Oʻquv yili |
+| 520 | `teacher.ncYearPh` | 2026–2027 | 2026–2027 |
+| 521 | `teacher.ncCount` | Сколько учеников | Oʻquvchilar soni |
+| 522 | `teacher.ncNote` | Ученикам будут выданы коды 01, 02, … и случайные ПИН. ПИН показываются &lt;b&gt;один раз&lt;/b&gt; — сразу распечатайте лист с ПИН. | Oʻquvchilarga 01, 02, … kodlari va tasodifiy PIN beriladi. PIN &lt;b&gt;bir marta&lt;/b&gt; koʻrsatiladi — PIN varaqasini darhol chop eting. |
+| 523 | `teacher.ncCreate` | Создать класс | Sinf yaratish |
+| 524 | `teacher.tabs.stats` | Статистика | Statistika |
+| 525 | `teacher.tabs.quizzes` | Викторины | Viktorinalar |
+| 526 | `teacher.tabs.people` | Ученики и ПИН | Oʻquvchilar va PIN |
+| 527 | `teacher.tabs.admin` | Администратор | Administrator |
+| 528 | `teacher.period` | Период | Davr |
+| 529 | `teacher.periods.d7` | Последние 7 дней | Oxirgi 7 kun |
+| 530 | `teacher.periods.d30` | Последние 30 дней | Oxirgi 30 kun |
+| 531 | `teacher.periods.sem` | С 1 сентября | 1-sentabrdan |
+| 532 | `teacher.periods.all` | Всё время | Butun vaqt |
+| 533 | `teacher.reload` | Обновить | Yangilash |
+| 534 | `teacher.csv` | Скачать таблицу (CSV) | Jadvalni yuklab olish (CSV) |
+| 535 | `teacher.print` | Печать | Chop etish |
+| 536 | `teacher.pickClass` | Выберите класс. | Sinfni tanlang. |
+| 537 | `teacher.quiz` | Викторина | Viktorina |
+| 538 | `teacher.boardLink` | Табло для проектора ↗ | Proyektor uchun tablo ↗ |
+| 539 | `teacher.allAnswersCsv` | Все ответы (CSV) | Barcha javoblar (CSV) |
+| 540 | `teacher.quizNote` | Период — тот же, что во вкладке «Статистика». Табло показывает только псевдонимы и лучший результат каждого за 3 часа; откройте его на компьютере у проектора. | Davr «Statistika» boʻlimidagi bilan bir xil. Tabloda faqat taxalluslar va har kimning 3 soatdagi eng yaxshi natijasi koʻrsatiladi; uni proyektorga ulangan kompyuterda oching. |
+| 541 | `teacher.addN` | Сколько добавить | Nechta qoʻshish |
+| 542 | `teacher.addBtn` | Добавить учеников | Oʻquvchi qoʻshish |
+| 543 | `teacher.resetSel` | Новый ПИН отмеченным | Belgilanganlarga yangi PIN |
+| 544 | `teacher.namesBtn` | Настоящие имена… | Haqiqiy ismlar… |
+| 545 | `teacher.namesNote` | Настоящие имена хранятся только в этом браузере, не на сервере. Чтобы видеть их на другом компьютере или в другом браузере, сохраните их в файл и загрузите там. | Haqiqiy ismlar serverda emas, faqat shu brauzerda saqlanadi. Ularni boshqa kompyuter yoki brauzerda koʻrish uchun faylga saqlang va u yerda yuklang. |
+| 546 | `teacher.expBtn` | Сохранить имена в файл | Ismlarni faylga saqlash |
+| 547 | `teacher.impBtn` | Загрузить имена из файла | Ismlarni fayldan yuklash |
+| 548 | `teacher.expNone` | В этом браузере пока нет сохранённых имён. | Bu brauzerda hali saqlangan ismlar yoʻq. |
+| 549 | `teacher.impReadFail` | Не удалось прочитать файл. Нужен файл, сохранённый кнопкой «Сохранить имена в файл». | Faylni oʻqib boʻlmadi. «Ismlarni faylga saqlash» tugmasi bilan saqlangan fayl kerak. |
+| 550 | `teacher.impNoNames` | В файле нет имён учеников. | Faylda oʻquvchilar ismlari yoʻq. |
+| 551 | `teacher.impConfirm` | Загрузить имена: классов — {c}, учеников — {n}? | Ismlar yuklansinmi: sinflar — {c}, oʻquvchilar — {n}? |
+| 552 | `teacher.impClash` | Внимание: для классов ({n}) в этом браузере уже есть другие имена. Они будут заменены именами из файла. | Diqqat: {n} ta sinf uchun bu brauzerda boshqa ismlar bor. Ular fayldagi ismlar bilan almashtiriladi. |
+| 553 | `teacher.impStoreFail` | Браузер не дал сохранить данные. | Brauzer maʼlumotlarni saqlashga ruxsat bermadi. |
+| 554 | `teacher.impDone` | Готово: имена загружены. | Tayyor: ismlar yuklandi. |
+| 555 | `teacher.namesTitle` | Настоящие имена (только на этом компьютере) | Haqiqiy ismlar (faqat shu kompyuterda) |
+| 556 | `teacher.namesHelp` | По одной строке: код; имя и фамилия. Например: &lt;code&gt;07; Азиза Каримова&lt;/code&gt; | Har bir qatorda: kod; ism va familiya. Masalan: &lt;code&gt;07; Aziza Karimova&lt;/code&gt; |
+| 557 | `teacher.save` | Сохранить | Saqlash |
+| 558 | `teacher.roleTitle` | Сделать пользователя учителем | Foydalanuvchini oʻqituvchi qilish |
+| 559 | `teacher.roleNote` | Пользователь сначала должен быть создан в Supabase → Authentication → Users. | Avval foydalanuvchi Supabase → Authentication → Users boʻlimida yaratilishi kerak. |
+| 560 | `teacher.email` | Email | Email |
+| 561 | `teacher.role` | Роль | Rol |
+| 562 | `teacher.roles.teacher` | учитель | oʻqituvchi |
+| 563 | `teacher.roles.user` | обычный пользователь | oddiy foydalanuvchi |
+| 564 | `teacher.roles.admin` | администратор | administrator |
+| 565 | `teacher.close` | Закрыть | Yopish |
+| 566 | `teacher.pinsTitle` | ПИН учеников | Oʻquvchilarning PIN kodlari |
+| 567 | `teacher.pinsWarn` | &lt;b&gt;Распечатайте или перепишите сейчас:&lt;/b&gt; после закрытия окна ПИН больше не будет видно (в базе хранится только зашифрованный вариант). Если потеряете — выдайте новый ПИН. | &lt;b&gt;Hozir chop eting yoki koʻchirib oling:&lt;/b&gt; oyna yopilgach PIN boshqa koʻrinmaydi (bazada faqat shifrlangan varianti saqlanadi). Yoʻqotsangiz — yangi PIN bering. |
+| 568 | `teacher.pinsPrint` | Печать листа с ПИН | PIN varaqasini chop etish |
+| 569 | `teacher.gateLogin` | Войдите по email учителя. | Oʻqituvchi emaili orqali kiring. |
+| 570 | `teacher.login` | Войти | Kirish |
+| 571 | `teacher.noRights` | У аккаунта {email} нет прав учителя. Обратитесь к администратору сайта. | {email} hisobida oʻqituvchi huquqlari yoʻq. Sayt administratoriga murojaat qiling. |
+| 572 | `teacher.stale` | Вход устарел или нет связи. | Kirish muddati tugagan yoki aloqa yoʻq. |
+| 573 | `teacher.loginAgain` | Войти снова | Qaytadan kirish |
+| 574 | `teacher.archived` |  (архив) |  (arxiv) |
+| 575 | `teacher.noClasses` | — классов пока нет — | — hozircha sinflar yoʻq — |
+| 576 | `teacher.createFail` | Не удалось создать класс | Sinf yaratib boʻlmadi |
+| 577 | `teacher.joinInfo` | Код класса для учеников: &lt;b class="join"&gt;{join}&lt;/b&gt; · вход: &lt;a href="{url}"&gt;{url}&lt;/a&gt; | Oʻquvchilar uchun sinf kodi: &lt;b class="join"&gt;{join}&lt;/b&gt; · kirish: &lt;a href="{url}"&gt;{url}&lt;/a&gt; |
+| 578 | `teacher.th.all` | Отметить всех | Hammasini belgilash |
+| 579 | `teacher.th.code` | Код | Kod |
+| 580 | `teacher.th.nameLocal` | Имя (только у вас) | Ism (faqat sizda) |
+| 581 | `teacher.th.nick` | Псевдоним (видят другие) | Taxallus (boshqalar koʻradi) |
+| 582 | `teacher.th.sex` | Пол | Jins |
+| 583 | `teacher.th.active` | Активен | Faol |
+| 584 | `teacher.th.name` | Имя | Ism |
+| 585 | `teacher.th.pin` | ПИН | PIN |
+| 586 | `teacher.markOne` | Отметить {code} | Belgilash: {code} |
+| 587 | `teacher.nickOf` | Псевдоним {code} | Taxallus: {code} |
+| 588 | `teacher.sexOf` | Пол {code} | Jins: {code} |
+| 589 | `teacher.activeOf` | Активен {code} | Faol: {code} |
+| 590 | `teacher.sex.m` | м | yigit |
+| 591 | `teacher.sex.f` | ж | qiz |
+| 592 | `teacher.saved` | Сохранено ✓ | Saqlandi ✓ |
+| 593 | `teacher.error` | Ошибка | Xato |
+| 594 | `teacher.markFirst` | Отметьте учеников галочкой. | Oʻquvchilarni belgilang. |
+| 595 | `teacher.resetConfirm` | Выдать новый ПИН {n} ученикам? Старые ПИН перестанут работать. | {n} ta oʻquvchiga yangi PIN berilsinmi? Eski PIN kodlar ishlamay qoladi. |
+| 596 | `teacher.strip.classCode` | Код класса | Sinf kodi |
+| 597 | `teacher.strip.myCode` | Мой код | Mening kodim |
+| 598 | `teacher.strip.pin` | ПИН | PIN |
+| 599 | `teacher.closePinsConfirm` | Вы распечатали или записали ПИН? После закрытия их не будет видно. | PIN kodlarni chop etdingizmi yoki yozib oldingizmi? Oyna yopilgach ular koʻrinmaydi. |
+| 600 | `teacher.printTitle` | ПИН учеников — {name} | Oʻquvchilarning PIN kodlari — {name} |
+| 601 | `teacher.printHint` | Если печать не открылась сама — нажмите Ctrl+P (на телефоне: «Поделиться» → «Печать» или «Сохранить в Файлы»). | Chop etish oʻzi ochilmasa — Ctrl+P ni bosing (telefonda: «Ulashish» → «Chop etish» yoki «Fayllarga saqlash»). |
+| 602 | `teacher.popupBlocked` | Браузер заблокировал новое окно. Разрешите всплывающие окна для этого сайта и нажмите кнопку ещё раз. | Brauzer yangi oynani blokladi. Bu sayt uchun qalqib chiquvchi oynalarga ruxsat bering va tugmani yana bosing. |
+| 603 | `teacher.createClass` | Создайте класс. | Sinf yarating. |
+| 604 | `teacher.reportFail` | Не удалось загрузить отчёт. Проверьте интернет. | Hisobotni yuklab boʻlmadi. Internetni tekshiring. |
+| 605 | `teacher.cols.name` | Имя | Ism |
+| 606 | `teacher.cols.sex` | Пол | Jins |
+| 607 | `teacher.cols.sessions` | Входов | Kirishlar |
+| 608 | `teacher.cols.minutes` | Минут | Daqiqa |
+| 609 | `teacher.cols.days` | Дней | Kunlar |
+| 610 | `teacher.cols.known` | Знает слов | Biladigan soʻzlari |
+| 611 | `teacher.cols.answers` | Ответов | Javoblar |
+| 612 | `teacher.cols.acc` | Верно % | Toʻgʻri % |
+| 613 | `teacher.cols.bad` | Ошибок | Xatolar |
+| 614 | `teacher.cols.ct` | Тесты % | Testlar % |
+| 615 | `teacher.cols.qz` | Викторины % | Viktorinalar % |
+| 616 | `teacher.cols.qn` | Попыток викторин | Viktorina urinishlari |
+| 617 | `teacher.cols.last` | Последний вход | Oxirgi kirish |
+| 618 | `teacher.colTitle` | {l}: {v} мин. | {l}: {v} daq. |
+| 619 | `teacher.noData` | пока нет данных | hozircha maʼlumot yoʻq |
+| 620 | `teacher.units.min` | мин. | daq. |
+| 621 | `teacher.units.words` | сл. | soʻz |
+| 622 | `teacher.units.days` | дн. | kun |
+| 623 | `teacher.units.times` | раз | marta |
+| 624 | `teacher.units.errPct` | % ошибок | % xato |
+| 625 | `teacher.units.people` | чел. | kishi |
+| 626 | `teacher.noms.time` | ⏱ Больше всех времени | ⏱ Eng koʻp vaqt sarflagan |
+| 627 | `teacher.noms.words` | 📚 Выучил больше слов | 📚 Eng koʻp soʻz oʻrgangan |
+| 628 | `teacher.noms.acc` | 🎯 Самый точный (от 50 ответов) | 🎯 Eng aniq (50 ta javobdan) |
+| 629 | `teacher.noms.days` | 📅 Больше всех дней занятий | 📅 Eng koʻp kun shugʻullangan |
+| 630 | `teacher.noms.sessions` | 🔁 Чаще всех заходил | 🔁 Eng koʻp kirgan |
+| 631 | `teacher.noms.ct` | 🧪 Лучший в тестах по словам | 🧪 Soʻzlar testlarida eng yaxshi |
+| 632 | `teacher.noms.qz` | 🏆 Лучший в викторинах (средний %) | 🏆 Viktorinalarda eng yaxshi (oʻrtacha %) |
+| 633 | `teacher.noms.help` | ⚠ Нужна помощь: низкая точность | ⚠ Yordam kerak: aniqlik past |
+| 634 | `teacher.noms.idle` | 💤 Не занимались | 💤 Shugʻullanmaganlar |
+| 635 | `teacher.allActive` | все занимались | hamma shugʻullangan |
+| 636 | `teacher.kpi.active` | занимались | shugʻullangan |
+| 637 | `teacher.kpi.minutes` | минут всего | jami daqiqa |
+| 638 | `teacher.kpi.perLearner` | минут на ученика | bir oʻquvchiga daqiqa |
+| 639 | `teacher.kpi.answers` | ответов | javob |
+| 640 | `teacher.kpi.correct` | верных ответов | toʻgʻri javoblar |
+| 641 | `teacher.kpi.sessions` | входов | kirish |
+| 642 | `teacher.ofN` | {a} из {b} | {a}/{b} |
+| 643 | `teacher.nominations` | Номинации | Nominatsiyalar |
+| 644 | `teacher.nomsNote` | «Нужна помощь» и «Не занимались» видите только вы. Ученикам показываются только положительные номинации. | «Yordam kerak» va «Shugʻullanmaganlar»ni faqat siz koʻrasiz. Oʻquvchilarga faqat ijobiy nominatsiyalar koʻrsatiladi. |
+| 645 | `teacher.learners` | Ученики | Oʻquvchilar |
+| 646 | `teacher.learnersNote` | Нажмите на заголовок столбца, чтобы отсортировать, или на строку — чтобы открыть подробности. | Saralash uchun ustun sarlavhasini, batafsil maʼlumot uchun qatorni bosing. |
+| 647 | `teacher.hardWords` | Трудные слова класса | Sinf uchun qiyin soʻzlar |
+| 648 | `teacher.themes` | Темы: доля ошибок | Mavzular: xatolar ulushi |
+| 649 | `teacher.when` | Когда занимаются | Qachon shugʻullanishadi |
+| 650 | `teacher.byWeekday` | По дням недели, минуты | Hafta kunlari boʻyicha, daqiqa |
+| 651 | `teacher.weekdays` | пн · вт · ср · чт · пт · сб · вс | du · se · ch · pa · ju · sh · ya |
+| 652 | `teacher.byHour` | По часам, минуты | Soatlar boʻyicha, daqiqa |
+| 653 | `teacher.last30` | Последние 30 дней, минуты | Oxirgi 30 kun, daqiqa |
+| 654 | `teacher.sexTitle` | Юноши и девушки | Yigitlar va qizlar |
+| 655 | `teacher.sexCols.group` | Группа | Guruh |
+| 656 | `teacher.sexCols.n` | Чел. | Kishi |
+| 657 | `teacher.sexCols.minutes` | Минут | Daqiqa |
+| 658 | `teacher.sexCols.known` | Знает слов | Biladigan soʻzlari |
+| 659 | `teacher.sexCols.acc` | Точность % | Aniqlik % |
+| 660 | `teacher.sexCols.ct` | Тесты % | Testlar % |
+| 661 | `teacher.boys` | Юноши | Yigitlar |
+| 662 | `teacher.girls` | Девушки | Qizlar |
+| 663 | `teacher.sexMissing` | Не у всех указан пол: заполните его во вкладке «Ученики и ПИН». | Hammaning jinsi koʻrsatilmagan: uni «Oʻquvchilar va PIN» boʻlimida toʻldiring. |
+| 664 | `teacher.sexNote` | Группа небольшая (n = {n}), поэтому разница даже в 10–15% может быть случайной. Это описание группы, а не вывод о юношах и девушках. | Guruh kichik (n = {n}), shuning uchun hatto 10–15% farq ham tasodifiy boʻlishi mumkin. Bu guruhning tavsifi, yigitlar va qizlar haqidagi xulosa emas. |
+| 665 | `teacher.reportAt` | Отчёт на {t}. Подробно о викторинах — во вкладке «Викторины». | Hisobot vaqti: {t}. Viktorinalar haqida batafsil — «Viktorinalar» boʻlimida. |
+| 666 | `teacher.wcols.word` | Слово | Soʻz |
+| 667 | `teacher.wcols.tr` | Перевод | Tarjima |
+| 668 | `teacher.wcols.studs` | Ошиблись | Xato qilganlar |
+| 669 | `teacher.wcols.pct` | Ошибок % | Xato % |
+| 670 | `teacher.noErrors` | Пока ошибок нет. | Hozircha xatolar yoʻq. |
+| 671 | `teacher.noDataYet` | Пока нет данных. | Hozircha maʼlumot yoʻq. |
+| 672 | `teacher.detail.head` | {name} · код {code} | {name} · kod {code} |
+| 673 | `teacher.detail.boy` | юноша ·  | yigit ·  |
+| 674 | `teacher.detail.girl` | девушка ·  | qiz ·  |
+| 675 | `teacher.detail.line` | псевдоним «{nick}» · входов: &lt;b&gt;{s}&lt;/b&gt; · минут: &lt;b&gt;{m}&lt;/b&gt; · дней: &lt;b&gt;{d}&lt;/b&gt; · ответов: &lt;b&gt;{a}&lt;/b&gt; (верно {acc}%) · последний вход: {last} | taxallus «{nick}» · kirishlar: &lt;b&gt;{s}&lt;/b&gt; · daqiqa: &lt;b&gt;{m}&lt;/b&gt; · kunlar: &lt;b&gt;{d}&lt;/b&gt; · javoblar: &lt;b&gt;{a}&lt;/b&gt; (toʻgʻri {acc}%) · oxirgi kirish: {last} |
+| 676 | `teacher.detail.decks` | Слова по наборам | Toʻplamlar boʻyicha soʻzlar |
+| 677 | `teacher.detail.deckCols.deck` | Набор | Toʻplam |
+| 678 | `teacher.detail.deckCols.seen` | Видел | Koʻrgan |
+| 679 | `teacher.detail.deckCols.learn` | Учит | Oʻrganmoqda |
+| 680 | `teacher.detail.deckCols.good` | Знает | Biladi |
+| 681 | `teacher.detail.deckCols.done` | Выучил | Oʻrgangan |
+| 682 | `teacher.detail.tests` | Тесты по словам | Soʻzlar testlari |
+| 683 | `teacher.detail.testsLine` | {n} · средний {avg}% · лучший {best}% | {n} · oʻrtacha {avg}% · eng yaxshisi {best}% |
+| 684 | `teacher.detail.noTests` | Тестов нет. | Testlar yoʻq. |
+| 685 | `teacher.detail.themes` | Темы: доля ошибок | Mavzular: xatolar ulushi |
+| 686 | `teacher.detail.pctOf` | {p}% из {n} | {p}% ({n} tadan) |
+| 687 | `teacher.detail.noAnswers` | Нет ответов. | Javoblar yoʻq. |
+| 688 | `teacher.detail.hard` | Самые трудные слова | Eng qiyin soʻzlar |
+| 689 | `teacher.detail.errors` | ошибок: {n} | xatolar: {n} |
+| 690 | `teacher.detail.noErr` | Ошибок нет. | Xatolar yoʻq. |
+| 691 | `teacher.detail.daily` | Минуты по дням | Kunlar boʻyicha daqiqa |
+| 692 | `teacher.detail.noDays` | Нет занятий. | Mashgʻulotlar yoʻq. |
+| 693 | `teacher.detail.quizzes` | Викторины | Viktorinalar |
+| 694 | `teacher.att.none` | Попыток нет. | Urinishlar yoʻq. |
+| 695 | `teacher.att.when` | Когда | Qachon |
+| 696 | `teacher.att.learner` | Ученик | Oʻquvchi |
+| 697 | `teacher.att.quiz` | Викторина | Viktorina |
+| 698 | `teacher.att.correct` | Верно | Toʻgʻri |
+| 699 | `teacher.att.points` | Очки | Ball |
+| 700 | `teacher.att.time` | Время | Vaqt |
+| 701 | `teacher.att.level` | Уровень | Daraja |
+| 702 | `teacher.att.exits` | Выходы | Chiqishlar |
+| 703 | `teacher.att.review` | Разбор | Tahlil |
+| 704 | `teacher.att.reviewBest` | Разбор лучшей | Eng yaxshisi tahlili |
+| 705 | `teacher.reviewLine` | {at} · верно &lt;b&gt;{c} из {t}&lt;/b&gt; ({pct}%) · {p} очков · {time} · {lvl} | {at} · toʻgʻri: &lt;b&gt;{c}/{t}&lt;/b&gt; ({pct}%) · {p} ball · {time} · {lvl} |
+| 706 | `teacher.reviewLineMock` | {at} · верно &lt;b&gt;{c} из {t}&lt;/b&gt; ({pct}%) · {time} · выходов из окна: {x} | {at} · toʻgʻri: &lt;b&gt;{c}/{t}&lt;/b&gt; ({pct}%) · {time} · oynadan chiqishlar: {x} |
+| 707 | `teacher.reviewFail` | Не удалось загрузить разбор. | Tahlilni yuklab boʻlmadi. |
+| 708 | `teacher.noQData` | Нет данных. | Maʼlumot yoʻq. |
+| 709 | `teacher.testMark` |  (тест) |  (test) |
+| 710 | `teacher.mockMark` |  (пробный экзамен) |  (mock imtihon) |
+| 711 | `teacher.attemptsN` | {title}{test} — попыток: {n} | {title}{test} — urinishlar: {n} |
+| 712 | `teacher.qkpi.done` | прошли | topshirgan |
+| 713 | `teacher.qkpi.attempts` | попыток | urinish |
+| 714 | `teacher.qkpi.avgBest` | средний лучший результат | oʻrtacha eng yaxshi natija |
+| 715 | `teacher.qcols.name` | Имя | Ism |
+| 716 | `teacher.qcols.n` | Попыток | Urinishlar |
+| 717 | `teacher.qcols.best` | Лучший | Eng yaxshisi |
+| 718 | `teacher.qcols.points` | Очки | Ball |
+| 719 | `teacher.qcols.exits` | Выходы из окна | Oynadan chiqishlar |
+| 720 | `teacher.qcols.last` | Последняя | Oxirgisi |
+| 721 | `teacher.qParts` | Части викторины: доля верных | Viktorina qismlari: toʻgʻri javoblar ulushi |
+| 722 | `teacher.noAnswersYet` | Пока нет ответов. | Hozircha javoblar yoʻq. |
+| 723 | `teacher.allAttempts` | Все попытки | Barcha urinishlar |
+| 724 | `teacher.hardQ` | Трудные вопросы | Qiyin savollar |
+| 725 | `teacher.hardQNote` | Сверху — вопросы, в которых ошиблось больше всего учеников. | Yuqorida — eng koʻp oʻquvchi xato qilgan savollar. |
+| 726 | `teacher.hq.q` | Вопрос | Savol |
+| 727 | `teacher.hq.c` | Правильный ответ | Toʻgʻri javob |
+| 728 | `teacher.hq.studs` | Ошиблись | Xato qilganlar |
+| 729 | `teacher.hq.pct` | Ошибок % | Xato % |
+| 730 | `teacher.exportFail` | Не удалось выгрузить. | Yuklab boʻlmadi. |
+| 731 | `teacher.csvQ` | Код · Имя · Когда · Попытка · № · Часть · Вопрос · Ответ · Правильный · Верно · Секунд | Kod · Ism · Qachon · Urinish · № · Qism · Savol · Javob · Toʻgʻri javob · Toʻgʻrimi · Soniya |
+| 732 | `teacher.csvCode` | Код | Kod |
+| 733 | `teacher.yes` | да | ha |
+| 734 | `teacher.no` | нет | yoʻq |
+| 735 | `teacher.roleSaved` | Сохранено. | Saqlandi. |
+| 736 | `teacher.noUser` | Такого пользователя нет. Сначала создайте его в Supabase → Authentication → Users. | Bunday foydalanuvchi yoʻq. Avval uni Supabase → Authentication → Users boʻlimida yarating. |
+| 737 | `teacher.roleFail` | Не удалось сохранить. | Saqlab boʻlmadi. |
 
 ## Подвал
 
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
-| 735 | `footer.author` | Автор | Muallif |
-| 736 | `footer.authorRole` | преподаватель арабского языка | arab tili oʻqituvchisi |
-| 737 | `footer.contacts` | Связаться | Bogʻlanish |
-| 738 | `footer.about` | О сайте | Sayt haqida |
-| 739 | `footer.privacy` | Конфиденциальность | Maxfiylik |
+| 738 | `footer.author` | Автор | Muallif |
+| 739 | `footer.authorRole` | преподаватель арабского языка | arab tili oʻqituvchisi |
+| 740 | `footer.contacts` | Связаться | Bogʻlanish |
+| 741 | `footer.about` | О сайте | Sayt haqida |
+| 742 | `footer.privacy` | Конфиденциальность | Maxfiylik |

@@ -1,8 +1,8 @@
 // Викторина: подбор вопросов, очки, уровни, сводка по частям. Только чистые функции.
 // name — название на языке страницы (если нет перевода — русское, nru: true)
 export type Section = { ar?: string; ru: string; name?: string; nru?: boolean; icon: string; sec: number };
-// qr / er — вопрос / пояснение ещё по-русски (нет перевода на язык страницы)
-export type PoolItem = { id: number; s: string; q: string; o: string[]; e: string; qr?: boolean; er?: boolean };
+// qr / er — вопрос / пояснение ещё по-русски (нет перевода на язык страницы); qa — арабская формулировка вопроса (q_ar)
+export type PoolItem = { id: number; s: string; q: string; o: string[]; e: string; qr?: boolean; er?: boolean; qa?: string };
 export type QuizData = {
   key: string; title: string; title_ar?: string; kind: 'quiz' | 'test';
   plan: [string, number][]; sections: Record<string, Section>;

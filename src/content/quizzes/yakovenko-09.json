@@ -1,0 +1,264 @@
+{
+ "key": "yakovenko-09",
+ "title": "Яковенко, урок 9: тест по тексту",
+ "title_uz": "Yakovenko, 9-dars: matn boʻyicha test",
+ "title_en": "Yakovenko, Lesson 9: text quiz",
+ "description": "15 вопросов по тексту урока 9 (сообщение № 8): визит министра обороны США Д. Рамсфелда в Каир и его поездка по региону. Вопросы на узбекском и арабском. Составитель: Xikmatova Sevinch.",
+ "description_uz": "9-dars matni (8-xabar) boʻyicha 15 ta savol: AQSh mudofaa vaziri D. Ramsfeldning Qohiraga tashrifi va mintaqa boʻylab safari. Savollar oʻzbek va arab tillarida. Tuzuvchi: Xikmatova Sevinch.",
+ "description_en": "15 questions on the Lesson 9 text (news item No. 8): US Defense Secretary D. Rumsfeld's visit to Cairo and his tour of the region. Questions in Uzbek and Arabic. Compiled by: Xikmatova Sevinch.",
+ "level": "",
+ "topics": [
+  "текст"
+ ],
+ "added": "2026-12-12",
+ "kind": "test",
+ "lang": "uz",
+ "courses": [
+  "yakovenko"
+ ],
+ "plan": [
+  [
+   "A",
+   15
+  ]
+ ],
+ "sections": {
+  "A": {
+   "ar": "أَسْئِلَةٌ عَلَى النَّصِّ",
+   "ru": "вопросы по тексту",
+   "uz": "matn boʻyicha savollar",
+   "en": "questions on the text",
+   "icon": "📖",
+   "sec": 45
+  }
+ },
+ "levels": [
+  {
+   "min": 14,
+   "label": "Мастер 🏆",
+   "label_uz": "Usta 🏆",
+   "label_en": "Master 🏆"
+  },
+  {
+   "min": 12,
+   "label": "Отлично 🌟",
+   "label_uz": "Aʼlo 🌟",
+   "label_en": "Excellent 🌟"
+  },
+  {
+   "min": 9,
+   "label": "Хорошо 👍",
+   "label_uz": "Yaxshi 👍",
+   "label_en": "Good 👍"
+  },
+  {
+   "min": 6,
+   "label": "Базовый 🙂",
+   "label_uz": "Boshlangʻich 🙂",
+   "label_en": "Basic 🙂"
+  },
+  {
+   "min": 0,
+   "label": "Начинающий 🌱",
+   "label_uz": "Yangi boshlovchi 🌱",
+   "label_en": "Beginner 🌱"
+  }
+ ],
+ "pool": [
+  {
+   "id": 1,
+   "s": "A",
+   "q": "Matn mazmuniga koʻra, Ramsfeldning Ummon Sultonligiga tashrifi qanday maqsadni koʻzlagan safarning bir qismi edi?",
+   "q_ar": "وفقًا للنص، ما الهدف من زيارة رامسفيلد إلى سلطنة عُمان؟",
+   "o": [
+    "تعزيز الدعم الدبلوماسي والعسكري للحملة ضد الإرهاب",
+    "توقيع اتفاقية اقتصادية مع مصر",
+    "مناقشة العلاقات التجارية مع السعودية",
+    "إنهاء العمليات العسكرية في المنطقة"
+   ],
+   "e": ""
+  },
+  {
+   "id": 2,
+   "s": "A",
+   "q": "Matndagi «القضاء على الإرهاب» iborasining toʻgʻri tarjimasini toping.",
+   "q_ar": "اختر الترجمة الصحيحة لعبارة «القضاء على الإرهاب».",
+   "o": [
+    "Terrorizmni bartaraf etish",
+    "Terrorizmga qarshi kurashni boshlash",
+    "Terrorizmni qoʻllab-quvvatlash",
+    "Terrorizmni oʻrganish"
+   ],
+   "e": ""
+  },
+  {
+   "id": 3,
+   "s": "A",
+   "q": "Quyidagi soʻzlardan qaysi biri «عزم» soʻzining maʼnosiga eng yaqin?",
+   "q_ar": "أيّ الكلمات الآتية أقرب إلى معنى «عزم»؟",
+   "o": [
+    "تصميم",
+    "تردّد",
+    "خوف",
+    "ضعف"
+   ],
+   "e": ""
+  },
+  {
+   "id": 4,
+   "s": "A",
+   "q": "«التي أطلقتها واشنطن» birikmasida «التي» nisbiy olmoshi nimaga ishora qilmoqda?",
+   "q_ar": "إلى ماذا يعود اسم الموصول «التي» في العبارة؟",
+   "o": [
+    "الحملة",
+    "سلطنة عُمان",
+    "الزيارة",
+    "المحطة الثانية"
+   ],
+   "e": ""
+  },
+  {
+   "id": 5,
+   "s": "A",
+   "q": "Matndagi «جولة» soʻzining sinonimini aniqlang.",
+   "q_ar": "ما مرادف كلمة «جولة»؟",
+   "o": [
+    "رحلة",
+    "اتفاقية",
+    "محادثة",
+    "معركة"
+   ],
+   "e": ""
+  },
+  {
+   "id": 6,
+   "s": "A",
+   "q": "Quyidagi gaplardan qaysi biri matn mazmuniga MOS KELMAYDI?",
+   "q_ar": "أيّ الجمل الآتية لا تتفق مع مضمون النص؟",
+   "o": [
+    "كانت زيارة عُمان المحطة الأولى في جولته.",
+    "وصل رامسفيلد إلى القاهرة قادمًا من سلطنة عُمان.",
+    "وصل رامسفيلد إلى القاهرة لإجراء محادثات مع الرئيس المصري.",
+    "هدفت الجولة إلى تعزيز الدعم العسكري والدبلوماسي."
+   ],
+   "e": ""
+  },
+  {
+   "id": 7,
+   "s": "A",
+   "q": "«مكافحة الإرهاب» birikmasiga maʼno jihatidan qarama-qarshi boʻlgan iborani toping.",
+   "q_ar": "ما العبارة المضادة لمعنى «مكافحة الإرهاب»؟",
+   "o": [
+    "دعم الإرهاب",
+    "محاربة الإرهاب",
+    "مقاومة الإرهاب",
+    "القضاء على الإرهاب"
+   ],
+   "e": ""
+  },
+  {
+   "id": 8,
+   "s": "A",
+   "q": "Matnda ishlatilgan «جميع» soʻzining maʼnosini aniqlang.",
+   "q_ar": "ما معنى كلمة «جميع»؟",
+   "o": [
+    "Barcha, hamma maʼnosini bildiradi.",
+    "Ayrim, baʼzi maʼnosini bildiradi.",
+    "Faqat ikki narsani bildiradi.",
+    "Biror narsaning ozligini bildiradi."
+   ],
+   "e": ""
+  },
+  {
+   "id": 9,
+   "s": "A",
+   "q": "«على إثر اعتداءات 11 أيلول (سبتمبر) الماضي» iborasining toʻgʻri tarjimasini toping.",
+   "q_ar": "اختر الترجمة الصحيحة لعبارة «على إثر اعتداءات 11 أيلول (سبتمبر) الماضي».",
+   "o": [
+    "Oʻtgan sentabr oyining 11-kunidagi hujumlardan keyin.",
+    "Kelgusi 11-sentabr hujumlaridan oldin.",
+    "11-sentabr kuni boʻlib oʻtgan uchrashuvdan keyin.",
+    "Sentabr oyining oxiridagi hujumlardan oldin."
+   ],
+   "e": ""
+  },
+  {
+   "id": 10,
+   "s": "A",
+   "q": "«المحطة الثانية من جولة تهدف إلى تعزيز الدعم» birikmasida «تهدف» feʼlidagi yashirin olmosh qaysi soʻzga qaytadi?",
+   "q_ar": "إلى أيّ كلمة يعود الضمير المستتر في الفعل «تهدف»؟",
+   "o": [
+    "جولة",
+    "المحطة",
+    "الدعم",
+    "رامسفيلد"
+   ],
+   "e": ""
+  },
+  {
+   "id": 11,
+   "s": "A",
+   "q": "Quyidagi feʼllardan qaysi biri «وصل» feʼlining antonimi hisoblanadi?",
+   "q_ar": "ما مضاد الفعل «وصل»؟",
+   "o": [
+    "غادر",
+    "حضر",
+    "أقبل",
+    "قدم"
+   ],
+   "e": ""
+  },
+  {
+   "id": 12,
+   "s": "A",
+   "q": "Matnda «على جميع الجبهات» birikmasi qanday maʼnoni anglatadi?",
+   "q_ar": "ما المقصود بعبارة «على جميع الجبهات»؟",
+   "o": [
+    "Barcha yoʻnalishlarda.",
+    "Faqat bitta harbiy hududda.",
+    "Faqat siyosiy sohada.",
+    "Faqat xalqaro uchrashuvlarda."
+   ],
+   "e": ""
+  },
+  {
+   "id": 13,
+   "s": "A",
+   "q": "Quyidagi tarjimalardan qaysi biri «وكان رامسفيلد آتيًا من الرياض» jumlasiga mos?",
+   "q_ar": "اختر الترجمة الصحيحة لجملة «وكان رامسفيلد آتيًا من الرياض».",
+   "o": [
+    "Ramsfeld Ar-Riyoddan kelayotgan edi.",
+    "Ramsfeld Ar-Riyodga joʻnab ketayotgan edi.",
+    "Ramsfeld Ar-Riyodda uchrashuv oʻtkazdi.",
+    "Ramsfeld Ar-Riyodga tashrif buyurishni rejalashtirdi."
+   ],
+   "e": ""
+  },
+  {
+   "id": 14,
+   "s": "A",
+   "q": "«لإجراء محادثات مع الرئيس المصري حسني مبارك» birikmasidagi «لإجراء» soʻzidagi «لـ» qanday maʼnoni ifodalaydi?",
+   "q_ar": "ما الدلالة التي تفيدها اللام في كلمة «لإجراء»؟",
+   "o": [
+    "Sabab yoki maqsadni.",
+    "Oʻtmish zamonni.",
+    "Shartni.",
+    "Buyruqni."
+   ],
+   "e": ""
+  },
+  {
+   "id": 15,
+   "s": "A",
+   "q": "Matnga koʻra, Ramsfeld kimlar bilan uchrashdi?",
+   "q_ar": "من التقى رامسفيلد؟",
+   "o": [
+    "الملك فهد، والأمير عبدالله، والأمير سلطان بن عبدالعزيز.",
+    "الملك فهد فقط.",
+    "الملك فهد، والأمير عبدالله، والأمير نايف بن عبدالعزيز.",
+    "الملك عبدالله، وحسني مبارك، والأمير سلطان."
+   ],
+   "e": ""
+  }
+ ]
+}
