@@ -1,0 +1,24 @@
+{
+ "key": "yakovenko",
+ "title": "Яковенко",
+ "title_uz": "Yakovenko",
+ "title_en": "Yakovenko",
+ "description": "Тексты и тесты по учебнику Э. Яковенко: уроки 8, 9, 11.",
+ "description_uz": "E. Yakovenko darsligi boʻyicha matnlar va testlar: 8, 9, 11-darslar.",
+ "description_en": "Texts and quizzes based on E. Yakovenko's textbook: Lessons 8, 9, 11.",
+ "added": "2026-12-12",
+ "items": [
+  {
+   "kind": "quiz",
+   "key": "yakovenko-08"
+  },
+  {
+   "kind": "quiz",
+   "key": "yakovenko-09"
+  },
+  {
+   "kind": "quiz",
+   "key": "yakovenko-11"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "key": "yakovenko-08",
+ "title": "Яковенко, урок 8: тест по тексту",
+ "title_uz": "Yakovenko, 8-dars: matn boʻyicha test",
+ "title_en": "Yakovenko, Lesson 8: text quiz",
+ "description": "15 вопросов по тексту урока 8 (сообщение № 7): телефонный разговор наследного принца Саудовской Аравии с президентом Ирана. Вопросы на узбекском и арабском. Составитель: Xikmatova Sevinch.",
+ "description_uz": "8-dars matni (7-xabar) boʻyicha 15 ta savol: Saudiya Arabistoni valiahd shahzodasi va Eron prezidentining telefon suhbati. Savollar oʻzbek va arab tillarida. Tuzuvchi: Xikmatova Sevinch.",
+ "description_en": "15 questions on the Lesson 8 text (news item No. 7): a phone call between the Crown Prince of Saudi Arabia and the President of Iran. Questions in Uzbek and Arabic. Compiled by: Xikmatova Sevinch.",
+ "level": "",
+ "topics": [
+  "текст"
+ ],
+ "added": "2026-12-12",
+ "kind": "quiz",
+ "lang": "uz",
+ "courses": [
+  "yakovenko"
+ ],
+ "plan": [
+  [
+   "A",
+   15
+  ]
+ ],
+ "sections": {
+  "A": {
+   "ar": "أَسْئِلَةٌ عَلَى النَّصِّ",
+   "ru": "вопросы по тексту",
+   "uz": "matn boʻyicha savollar",
+   "en": "questions on the text",
+   "icon": "📖",
+   "sec": 45
+  }
+ },
+ "levels": [
+  {
+   "min": 14,
+   "label": "Мастер 🏆",
+   "label_uz": "Usta 🏆",
+   "label_en": "Master 🏆"
+  },
+  {
+   "min": 12,
+   "label": "Отлично 🌟",
+   "label_uz": "Aʼlo 🌟",
+   "label_en": "Excellent 🌟"
+  },
+  {
+   "min": 9,
+   "label": "Хорошо 👍",
+   "label_uz": "Yaxshi 👍",
+   "label_en": "Good 👍"
+  },
+  {
+   "min": 6,
+   "label": "Базовый 🙂",
+   "label_uz": "Boshlangʻich 🙂",
+   "label_en": "Basic 🙂"
+  },
+  {
+   "min": 0,
+   "label": "Начинающий 🌱",
+   "label_uz": "Yangi boshlovchi 🌱",
+   "label_en": "Beginner 🌱"
+  }
+ ],
+ "pool": [
+  {
+   "id": 1,
+   "s": "A",
+   "q": "«تَعْزِيزُ الْعَلَاقَاتِ» iborasiga maʼnodosh boʻlgan variantni toping.",
+   "q_ar": "اختر العبارة التي تؤدي معنى «تعزيز العلاقات».",
+   "o": [
+    "تَقْوِيَةُ الْعَلَاقَاتِ",
+    "إِضْعَافُ الْعَلَاقَاتِ",
+    "قَطْعُ الْعَلَاقَاتِ",
+    "تَجَاهُلُ الْعَلَاقَاتِ"
+   ],
+   "e": ""
+  },
+  {
+   "id": 2,
+   "s": "A",
+   "q": "Telefon suhbati qaysi bayram munosabati bilan amalga oshirilgan?",
+   "q_ar": "بمناسبة أي عيد أُجْرِيَتِ الْمُكَالَمَةُ الْهَاتِفِيَّةُ؟",
+   "o": [
+    "عيد الأضحى المبارك",
+    "عيد الفطر المبارك",
+    "عيد الاستقلال",
+    "رأس السنة الهجرية"
+   ],
+   "e": ""
+  },
+  {
+   "id": 3,
+   "s": "A",
+   "q": "«تَبَادُلُ التَّهَانِي» iborasining toʻgʻri tarjimasini aniqlang.",
+   "q_ar": "ما الترجمة الصحيحة لعبارة «تبادل التهاني»؟",
+   "o": [
+    "Oʻzaro tabrik almashish",
+    "Oʻzaro kelishmovchilik",
+    "Rasmiy muzokara",
+    "Hamkorlikni toʻxtatish"
+   ],
+   "e": ""
+  },
+  {
+   "id": 4,
+   "s": "A",
+   "q": "Matnga koʻra, telefon suhbati davomida nimalar muhokama qilingan?",
+   "q_ar": "ما الموضوعات التي تناولتها المكالمة الهاتفية؟",
+   "o": [
+    "Ikki mamlakat oʻrtasidagi birodarlik munosabatlari va ularni rivojlantirish yoʻllari",
+    "Iqtisodiy inqiroz va savdo muammolari",
+    "Harbiy hamkorlik va xavfsizlik masalalari",
+    "Yangi xalqaro tashkilot tuzish"
+   ],
+   "e": ""
+  },
+  {
+   "id": 5,
+   "s": "A",
+   "q": "«سُبُلُ تَطْوِيرِهَا» iborasidagi «هَا» olmoshi nimaga ishora qilmoqda?",
+   "q_ar": "إلى ماذا يعود الضمير «ها» في عبارة «سبل تطويرها»؟",
+   "o": [
+    "العلاقات الأخوية",
+    "المكالمة الهاتفية",
+    "وكالة الأنباء السعودية",
+    "الأمة الإسلامية"
+   ],
+   "e": ""
+  },
+  {
+   "id": 6,
+   "s": "A",
+   "q": "«تَضَمَّنَتْ» soʻzining tarjimasini toping.",
+   "q_ar": "ما ترجمة كلمة «تضمّنت»؟",
+   "o": [
+    "Oʻz ichiga oldi",
+    "Yakunlandi",
+    "Bekor qildi",
+    "Yashirdi"
+   ],
+   "e": ""
+  },
+  {
+   "id": 7,
+   "s": "A",
+   "q": "Quyidagi gaplardan qaysi biri matn mazmuniga zid?",
+   "q_ar": "أيّ الجمل الآتية تخالف مضمون النص؟",
+   "o": [
+    "تم الإعلان عن موعد زيارة الأمير نايف لطهران.",
+    "تم الاتصال بين ولي العهد السعودي والرئيس الإيراني هاتفيًا.",
+    "جرت المكالمة بمناسبة عيد الأضحى المبارك.",
+    "تناولت المكالمة سبل تطوير العلاقات بين البلدين."
+   ],
+   "e": ""
+  },
+  {
+   "id": 8,
+   "s": "A",
+   "q": "«لِمَا فِيهِ مَصْلَحَةُ الْأُمَّةِ الْإِسْلَامِيَّةِ» iborasining mazmunini aniqlang.",
+   "q_ar": "ما المقصود بعبارة «لما فيه مصلحة الأمة الإسلامية»؟",
+   "o": [
+    "Bu islom ummatining manfaatiga xizmat qiladi.",
+    "Bu faqat ikki davlatning iqtisodiy foydasiga xizmat qiladi.",
+    "Bu boshqa davlatlar bilan aloqalarni cheklash uchun.",
+    "Bu diniy bayramlarni nishonlash maqsadida."
+   ],
+   "e": ""
+  },
+  {
+   "id": 9,
+   "s": "A",
+   "q": "«الْمُنْتَظَرُ» soʻzining tarjimasini toping.",
+   "q_ar": "ما ترجمة كلمة «المنتظر»؟",
+   "o": [
+    "Kutilayotgan",
+    "Rad etilgan",
+    "Unutilgan",
+    "Qoldirilgan"
+   ],
+   "e": ""
+  },
+  {
+   "id": 10,
+   "s": "A",
+   "q": "Matnda qaysi axborot agentligi tilga olingan?",
+   "q_ar": "ما اسم الوكالة التي ورد ذكرها في النص؟",
+   "o": [
+    "وكالة الأنباء السعودية",
+    "وكالة الأنباء الإيرانية",
+    "وكالة الأنباء العربية",
+    "وكالة الأنباء الإسلامية"
+   ],
+   "e": ""
+  },
+  {
+   "id": 11,
+   "s": "A",
+   "q": "«لَمْ يَتِمَّ الْإِعْلَانُ عَنْ مَوْعِدٍ مُحَدَّدٍ لَهَا» jumlasining toʻgʻri tarjimasini toping.",
+   "q_ar": "اختر الترجمة الصحيحة لجملة «لَمْ يَتِمَّ الْإِعْلَانُ عَنْ مَوْعِدٍ مُحَدَّدٍ لَهَا».",
+   "o": [
+    "Uning tashrifi uchun aniq sana eʼlon qilinmadi.",
+    "Uning tashrifi uchun aniq sana belgilandi.",
+    "Uning tashrifi bekor qilindi.",
+    "Uning tashrifi haqida avvaldan xabar berildi."
+   ],
+   "e": ""
+  },
+  {
+   "id": 12,
+   "s": "A",
+   "q": "«بَيْنَ الْبَلَدَيْنِ» birikmasidagi «الْبَلَدَيْنِ» soʻzi qaysi grammatik shaklda kelgan?",
+   "q_ar": "ما نوع صيغة كلمة «البلدين» في هذه العبارة؟",
+   "o": [
+    "المثنى",
+    "المفرد",
+    "جمع المذكر السالم",
+    "جمع المؤنث السالم"
+   ],
+   "e": ""
+  },
+  {
+   "id": 13,
+   "s": "A",
+   "q": "Matnda tilga olingan Saudiya ichki ishlar vaziri kim?",
+   "q_ar": "من هو وزير الداخلية السعودي المذكور في النص؟",
+   "o": [
+    "الأمير نايف بن عبد العزيز",
+    "الأمير عبد الله بن عبد العزيز",
+    "محمد خاتمي",
+    "عبد العزيز آل سعود"
+   ],
+   "e": ""
+  },
+  {
+   "id": 14,
+   "s": "A",
+   "q": "«أُجْرِيَتِ الْمُكَالَمَةُ الْهَاتِفِيَّةُ» birikmasida qanday feʼl ishlatilgan?",
+   "q_ar": "ما نوع الفعل المستخدم في عبارة «أُجْرِيَتِ المكالمة الهاتفية»؟",
+   "o": [
+    "فعل ماضٍ مبني للمجهول",
+    "فعل ماضٍ مبني للمعلوم",
+    "فعل مضارع مبني للمعلوم",
+    "فعل أمر"
+   ],
+   "e": ""
+  },
+  {
+   "id": 15,
+   "s": "A",
+   "q": "«تَبَاحَثَا» feʼli qaysi maʼnoni ifodalaydi?",
+   "q_ar": "ماذا يفيد الفعل «تباحثا» في سياق النص؟",
+   "o": [
+    "Ikki kishi oʻzaro muhokama qildi.",
+    "Bir kishi boshqasiga xabar yubordi.",
+    "Ikki kishi bir-birini tabrikladi.",
+    "Bir kishi uchrashuvni bekor qildi."
+   ],
+   "e": ""
+  }
+ ]
+}
