@@ -9,15 +9,15 @@
  "added": "2026-12-12",
  "items": [
   {
-   "kind": "quiz",
+   "kind": "test",
    "key": "yakovenko-08"
   },
   {
-   "kind": "quiz",
+   "kind": "test",
    "key": "yakovenko-09"
   },
   {
-   "kind": "quiz",
+   "kind": "test",
    "key": "yakovenko-11"
   }
  ]
