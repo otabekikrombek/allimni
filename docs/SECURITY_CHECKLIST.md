@@ -26,6 +26,7 @@
 - [ ] **Supabase → Authentication → Users:** нет незнакомых аккаунтов. Если открытая регистрация выключена, их и не должно быть.
 - [ ] **Supabase → Authentication → Sign In / Providers:** «Allow new users to sign up» выключено. Включать, только когда откроем регистрацию для всех.
 - [ ] **GitHub → Security:** нет открытых предупреждений Dependabot и Secret scanning.
+  - *2026-12-12 — не отмечено:* открыт PR Dependabot №32 (astro 7.3.5 → 7.4.7). `npm audit` (2026-12-12) — 4 пакета средней степени: **astro** — два уведомления: XSS в динамических именах тегов, ≤ 7.4.4 (GHSA-mh32-jxcr-mh9f), и эндпоинт изображений адаптера `@astrojs/node`, ≤ 7.4.6 (GHSA-r3h5-4585-7x3w) — адаптера в проекте нет; **svgo → css-select → css-what** < 8.1.0 — три уведомления (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff), PR №32 их не исправляет (css-what остаётся 7.0.0). С порогами CI (`npm audit --omit=dev --audit-level=high` и `--audit-level=critical`) audit проходит. Список предупреждений на GitHub Claude не видел (API отвечает 403). Решение по PR №32 — за заказчиком.
 - [ ] **GitHub → Actions:** «Будильник базы данных» и «Проверки» зелёные.
 - [ ] **Сайт → F12 → Console** на главной, в карточках, викторине и панели учителя: нет строк `[Report Only] Refused…`. Это нарушения CSP, пока они только записываются.
 
@@ -54,7 +55,7 @@
 - [ ] **Settings → Code security:**
   - [x] **Secret Protection** (сканирование секретов) и **Push protection** — включены заказчиком 2026-10-17;
   - [x] **Dependabot alerts** — включены 2026-10-17;
-  - [ ] **Dependabot security updates** — не подтверждено, включить.
+  - [x] **Dependabot security updates** — включены заказчиком 2026-11-01 (вместе с malware alerts); **со слов заказчика, Claude настройки не видел**. AI-сканирование, автоисправления, CodeQL и прочие дополнительные функции не включать (D44).
 - [x] **Settings → Rules → Rulesets** — ruleset `protect-main` включён заказчиком 2026-10-19. **Состав — со слов заказчика, 2026-10-19; Claude настройки на GitHub не видел и не проверял:**
   - цель — ветка `main`;
   - запрещены удаление ветки и force push;
