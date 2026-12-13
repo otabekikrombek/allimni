@@ -1,0 +1,81 @@
+{
+ "key": "yakovenko-8-9-11",
+ "title": "Яковенко, уроки 8, 9, 11: общий тест",
+ "title_uz": "Yakovenko, 8, 9, 11-darslar: umumiy test",
+ "title_en": "Yakovenko, Lessons 8, 9, 11: combined test",
+ "description": "44 вопроса по трём текстам уроков 8, 9 и 11 (сообщения № 7, 8, 9) в одном тесте. Вопросы на узбекском и арабском. Составитель: Xikmatova Sevinch.",
+ "description_uz": "8, 9 va 11-darslarning uchta matni (7, 8, 9-xabarlar) boʻyicha bitta testda 44 ta savol. Savollar oʻzbek va arab tillarida. Tuzuvchi: Xikmatova Sevinch.",
+ "description_en": "44 questions on the three texts of Lessons 8, 9 and 11 (news items No. 7, 8, 9) in one test. Questions in Uzbek and Arabic. Compiled by: Xikmatova Sevinch.",
+ "level": "",
+ "topics": [
+  "текст"
+ ],
+ "added": "2026-12-13",
+ "kind": "test",
+ "lang": "uz",
+ "courses": [
+  "yakovenko"
+ ],
+ "from": [
+  {
+   "key": "yakovenko-08",
+   "base": 800
+  },
+  {
+   "key": "yakovenko-09",
+   "base": 900
+  },
+  {
+   "key": "yakovenko-11",
+   "base": 1100
+  }
+ ],
+ "plan": [
+  [
+   "A",
+   44
+  ]
+ ],
+ "sections": {
+  "A": {
+   "ar": "أَسْئِلَةٌ عَلَى النَّصِّ",
+   "ru": "вопросы по тексту",
+   "uz": "matn boʻyicha savollar",
+   "en": "questions on the text",
+   "icon": "📖",
+   "sec": 45
+  }
+ },
+ "levels": [
+  {
+   "min": 41,
+   "label": "Мастер 🏆",
+   "label_uz": "Usta 🏆",
+   "label_en": "Master 🏆"
+  },
+  {
+   "min": 35,
+   "label": "Отлично 🌟",
+   "label_uz": "Aʼlo 🌟",
+   "label_en": "Excellent 🌟"
+  },
+  {
+   "min": 26,
+   "label": "Хорошо 👍",
+   "label_uz": "Yaxshi 👍",
+   "label_en": "Good 👍"
+  },
+  {
+   "min": 18,
+   "label": "Базовый 🙂",
+   "label_uz": "Boshlangʻich 🙂",
+   "label_en": "Basic 🙂"
+  },
+  {
+   "min": 0,
+   "label": "Начинающий 🌱",
+   "label_uz": "Yangi boshlovchi 🌱",
+   "label_en": "Beginner 🌱"
+  }
+ ]
+}

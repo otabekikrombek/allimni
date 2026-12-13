@@ -58,6 +58,8 @@ const quizzes = defineCollection({
       para: z.array(z.object({ label: z.string(), sentences: z.array(z.string()) })).optional(),
       lis: z.array(z.object({ who: z.string(), text: z.string() })).optional(),
       audio: z.string().optional(), // файл записи диалога в public/ (если есть)
+      // сборный тест (D47): вопросы берутся при сборке из тестов from (src/lib/quizFrom.ts), номер = base + id; своих вопросов (pool) нет
+      from: z.array(z.object({ key: z.string(), base: z.number().int().positive() })).min(1).optional(),
       levels: z.array(z.object({ min: z.number().int(), label: z.string(), label_uz: opt, label_en: opt })).default([]), // у mock не используются
       pool: z.array(z.object({
         id: z.number().int(), s: z.string(), q: z.string(), o: z.array(z.string()).min(2), e: z.string().default(''),
@@ -66,7 +68,7 @@ const quizzes = defineCollection({
         q_uz: opt, q_en: opt, o_uz: z.array(z.string()).optional(), o_en: z.array(z.string()).optional(), e_uz: opt, e_en: opt,
         // арабская формулировка вопроса: на странице переключатель «Oʻzbekcha / العربية», ссылка ?q=ar (D42)
         q_ar: opt,
-      })),
+      })).default([]),
     })
     .superRefine((q, ctx) => {
       const ids = new Set<number>();
@@ -80,7 +82,16 @@ const quizzes = defineCollection({
           if (o && new Set(o).size !== o.length) ctx.addIssue({ code: 'custom', message: `вопрос ${p.id}: одинаковые варианты ответа в переводе` });
         }
       }
-      for (const [s, n] of q.plan) {
+      if (q.from) {
+        if (q.pool.length) ctx.addIssue({ code: 'custom', message: 'сборный тест (from): своих вопросов в pool быть не должно' });
+        if (q.kind === 'mock') ctx.addIssue({ code: 'custom', message: 'пробный экзамен не может быть сборным (from)' });
+        if (q.lang !== 'uz') ctx.addIssue({ code: 'custom', message: 'сборный тест (from) должен быть lang "uz"' });
+        const bases = q.from.map(f => f.base), keys = q.from.map(f => f.key);
+        if (new Set(keys).size !== keys.length) ctx.addIssue({ code: 'custom', message: 'from: один и тот же тест указан дважды' });
+        if (new Set(bases).size !== bases.length) ctx.addIssue({ code: 'custom', message: 'from: одинаковые base' });
+        if (keys.includes(q.key)) ctx.addIssue({ code: 'custom', message: 'from: тест ссылается сам на себя' });
+      }
+      for (const [s, n] of q.from ? [] : q.plan) {
         const have = q.pool.filter(p => p.s === s).length;
         if (have < n) ctx.addIssue({ code: 'custom', message: `часть ${s}: в плане ${n} вопросов, а в pool только ${have}` });
       }

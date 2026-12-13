@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import PageHead from '../../../components/PageHead.astro';
 import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { useI18n, withLocales, tf } from '../../../i18n';
 import { mockHref } from '../../../lib/mock';
 export async function getStaticPaths() {
@@ -10,7 +11,7 @@ export async function getStaticPaths() {
 const { c } = Astro.props;
 const { locale, t, l } = useI18n(Astro.url);
 const decks = Object.fromEntries((await getCollection('decks')).map(d => [d.data.key, d.data]));
-const quizzes = Object.fromEntries((await getCollection('quizzes')).map(d => [d.data.key, d.data]));
+const quizzes = Object.fromEntries((await getQuizzes()).map(d => [d.data.key, d.data]));
 const exercises = Object.fromEntries((await getCollection('exercises')).map(d => [d.data.key, d.data]));
 const steps = c.items.map(it => {
   const d = it.kind === 'deck' ? decks[it.key] : it.kind === 'exercise' ? exercises[it.key] : quizzes[it.key];

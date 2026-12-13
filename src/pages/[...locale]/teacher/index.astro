@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { SITE } from '../../../config/site';
 import { useI18n, localeParams, tf } from '../../../i18n';
 import { localizeQuiz, explainOf } from '../../../lib/quizLocale';
@@ -8,7 +9,7 @@ export const getStaticPaths = localeParams;
 const { locale, t, l, intl } = useI18n(Astro.url);
 const T = t.teacher;
 const decks = await getCollection('decks');
-const quizzes = (await getCollection('quizzes')).map(q => q.data).sort((a, b) => b.added.localeCompare(a.added));
+const quizzes = (await getQuizzes()).map(q => q.data).sort((a, b) => b.added.localeCompare(a.added));
 // данные викторин для разбора: названия частей и пояснения к вопросам (на языке страницы, если есть перевод)
 const quizMeta = Object.fromEntries(quizzes.map(q => { const L = localizeQuiz(q, locale);
   return [q.key, { title: L.title.text, kind: q.kind, plan: q.plan, sections: L.sections, explain: explainOf(q, locale) }]; }));

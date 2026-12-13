@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../lib/quizzes';
 import { SITE } from '../../config/site';
 import { SECTION_AR } from '../../config/nav';
 import { useI18n, localeParams, tf, plural } from '../../i18n';
@@ -11,7 +12,7 @@ export const getStaticPaths = localeParams;
 const { locale, t, l, intl } = useI18n(Astro.url);
 
 const decks = await getCollection('decks');
-const quizzes = await getCollection('quizzes');
+const quizzes = await getQuizzes();
 const exercises = await getCollection('exercises');
 const courses = await getCollection('courses');
 const nWords = decks.reduce((a, d) => a + d.data.items.length, 0);

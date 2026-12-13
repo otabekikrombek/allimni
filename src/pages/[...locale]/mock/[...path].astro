@@ -3,11 +3,11 @@
 // Логика — src/lib/mock.ts; состояние экзамена хранится в localStorage, перезагрузка его не сбрасывает.
 import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { useI18n, withLocales, tf, plural, fmt } from '../../../i18n';
 import { total, mockHref } from '../../../lib/mock';
 export async function getStaticPaths() {
-  return withLocales((await getCollection('quizzes')).filter(q => q.data.kind === 'mock').map(q => ({ params: { path: q.data.path ?? q.data.key }, props: { q: q.data } })));
+  return withLocales((await getQuizzes()).filter(q => q.data.kind === 'mock').map(q => ({ params: { path: q.data.path ?? q.data.key }, props: { q: q.data } })));
 }
 const { q } = Astro.props;
 const { locale, t, l, intl } = useI18n(Astro.url);
