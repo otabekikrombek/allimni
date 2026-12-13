@@ -41,7 +41,7 @@ const nq = fmt(t.quiz.questions, { n: N });
       </div>
 
       <div id="sStart" class="card">
-        <h1><span lang={L.title.ru ? 'ru' : undefined}>{L.title.text}</span>{L.title.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</h1>
+        <h1><span lang={L.title.ru ? 'ru' : undefined}>{L.title.text}</span>{L.title.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h1>
         {q.title_ar && <p class="har" lang="ar" dir="rtl">{q.title_ar}</p>}
         <p class="sub"><span lang={L.description.ru ? 'ru' : undefined}>{L.description.text}</span> {nq}.</p>
         {L.anyRu && t.quiz.contentRu && <p class="sub ru-note">{t.quiz.contentRu}</p>}

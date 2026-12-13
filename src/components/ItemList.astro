@@ -9,6 +9,6 @@ const { t, l } = useI18n(Astro.url);
 ---
 <ul class="list">
   {items.map(i => (
-    <li><a class="row" href={l(i.href)}><span class="row-title"><span lang={i.ru ? 'ru' : undefined}>{i.title}</span>{i.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</span>{i.side && <span class="row-side">{i.side}</span>}{i.meta && <span class="row-meta" lang={i.ru ? 'ru' : undefined}>{i.meta}</span>}</a></li>
+    <li><a class="row" href={l(i.href)}><span class="row-title"><span lang={i.ru ? 'ru' : undefined}>{i.title}</span>{i.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</span>{i.side && <span class="row-side">{i.side}</span>}{i.meta && <span class="row-meta" lang={i.ru ? 'ru' : undefined}>{i.meta}</span>}</a></li>
   ))}
 </ul>

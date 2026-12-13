@@ -26,7 +26,7 @@ const ti = tf(c, 'title', locale), de = tf(c, 'description', locale), au = tf(c,
   <div class="wrap narrow">
     <ol class="steps">
       {steps.map(s => (
-        <li><a href={l(s.href)}><span class="k">{s.kind}</span><span class="t"><span lang={s.ru ? 'ru' : undefined}>{s.title}</span>{s.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</span><span class="d" lang={s.ru ? 'ru' : undefined}>{s.desc}</span></a></li>
+        <li><a href={l(s.href)}><span class="k">{s.kind}</span><span class="t"><span lang={s.ru ? 'ru' : undefined}>{s.title}</span>{s.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</span><span class="d" lang={s.ru ? 'ru' : undefined}>{s.desc}</span></a></li>
       ))}
     </ol>
   </div>

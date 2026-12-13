@@ -97,7 +97,7 @@ const mark = t.meta.inRussian;
       <h2 class="sec-h">{t.home.fresh}</h2>
       <ul class="list">
         {fresh.map(f => (
-          <li><a class="row" href={l(f.href)}><span class="row-title"><span lang={f.ru ? 'ru' : undefined}>{f.text}</span>{f.ru && <small class="ru-mark">{mark}</small>}</span><span class="row-side">{fmt(f.added)}</span><span class="row-meta">{f.kind}</span></a></li>
+          <li><a class="row" href={l(f.href)}><span class="row-title"><span lang={f.ru ? 'ru' : undefined}>{f.text}</span>{f.ru && <>{' '}<small class="ru-mark">{mark}</small></>}</span><span class="row-side">{fmt(f.added)}</span><span class="row-meta">{f.kind}</span></a></li>
         ))}
       </ul>
       <p class="muted small" style="margin-top:10px">{t.common.gradually}</p>
@@ -107,7 +107,7 @@ const mark = t.meta.inRussian;
       <ul class="list">
         {courses.map(c => (
           <li>{(() => { const ti = tf(c.data, 'title', locale), de = tf(c.data, 'description', locale); return (
-            <a class="row" href={l(`courses/${c.data.key}/`)}><span class="row-title"><span lang={ti.ru ? 'ru' : undefined}>{ti.text}</span>{(ti.ru || de.ru) && <small class="ru-mark">{mark}</small>}</span><span class="row-side">{plural(locale, t.common.tasks, c.data.items.length)}</span><span class="row-meta" lang={de.ru ? 'ru' : undefined}>{de.text}</span></a>
+            <a class="row" href={l(`courses/${c.data.key}/`)}><span class="row-title"><span lang={ti.ru ? 'ru' : undefined}>{ti.text}</span>{(ti.ru || de.ru) && <>{' '}<small class="ru-mark">{mark}</small></>}</span><span class="row-side">{plural(locale, t.common.tasks, c.data.items.length)}</span><span class="row-meta" lang={de.ru ? 'ru' : undefined}>{de.text}</span></a>
           ); })()}</li>
         ))}
       </ul>
@@ -120,7 +120,7 @@ const mark = t.meta.inRussian;
     function show() {
       const w = sample[i], tr = document.createElement('span');
       ar.textContent = w.a; tr.textContent = w.r; ru.replaceChildren(tr);
-      if (w.f) { tr.lang = 'ru'; const m = document.createElement('small'); m.className = 'ru-mark'; m.textContent = mark; ru.append(m); } // перевод ещё по-русски
+      if (w.f) { tr.lang = 'ru'; const m = document.createElement('small'); m.className = 'ru-mark'; m.textContent = mark; ru.append(' ', m); } // перевод ещё по-русски
       card.classList.toggle('open', open); hint.hidden = open;
     }
     card.addEventListener('click', () => { open = !open; show(); });

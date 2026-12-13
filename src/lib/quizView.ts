@@ -20,7 +20,7 @@ export const secName = (sec: Section | undefined) =>
 
 /** текст материала, который ещё не переведён на язык страницы: lang="ru" и пометка «(rus tilida)» */
 export const ruText = (html: string, ru: unknown, mark = '') =>
-  ru ? `<span lang="ru">${html}</span>${mark ? `<small class="ru-mark">${esc(mark)}</small>` : ''}` : html;
+  ru ? `<span lang="ru">${html}</span>${mark ? ` <small class="ru-mark">${esc(mark)}</small>` : ''}` : html;
 
 /** полосы «верно/всего» по частям */
 export function secBars(sections: Record<string, Section>, rows: { s: string; ok: number; n: number }[]): string {

@@ -41,7 +41,7 @@ const ld = {
       <div class="mk-top no-print" data-pagefind-ignore><Breadcrumbs title={title.text} titleRu={title.ru} /></div>
 
       <div id="sStart" class="card">
-        <h1><span lang={title.ru ? 'ru' : undefined}>{title.text}</span>{title.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</h1>
+        <h1><span lang={title.ru ? 'ru' : undefined}>{title.text}</span>{title.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h1>
         {q.title_ar && <p class="har" lang="ar" dir="rtl">{q.title_ar}</p>}
         <p class="facts"><b>{nq}</b> · <b>{nm}</b></p>
         <p class="muted"><span lang={description.ru ? 'ru' : undefined}>{description.text}</span></p>
