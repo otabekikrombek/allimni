@@ -1,17 +1,62 @@
-# «Будильник» для бесплатного Supabase: проект засыпает после 7 дней без запросов.
+# «Будильник» для бесплатного Supabase: проект ставится на паузу, если за неделю в базе мало активности.
+# Два раза в день читает базу (ничего не записывает). Адрес и публичный ключ anon — в секретах репозитория:
+#   SUPABASE_URL       — https://<проект>.supabase.co
+#   SUPABASE_ANON_KEY  — публичный ключ anon (НЕ service_role)
+# Если запрос не прошёл, задание красное, и причина видна в журнале шага.
 name: Будильник базы данных
 
 on:
   schedule:
-    - cron: '17 4 */3 * *'   # раз в 3 дня
+    - cron: '17 4 * * *'    # каждый день 04:17 UTC (09:17 Ташкент)
+    - cron: '47 16 * * *'   # каждый день 16:47 UTC (21:47 Ташкент)
   workflow_dispatch:
+
+permissions: {}   # заданию не нужен доступ к репозиторию
 
 jobs:
   ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Запрос к базе
+      - name: Запрос к базе (только чтение)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
-          KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9yY2xxYXF2eHpjemh4ZnpmbGF1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4MjA0NTgsImV4cCI6MjEwNzM5NjQ1OH0.XySFR25iMGAi2ufcZ4YHbEVrlPTLlo6qDcDxAx_awfc'
-          curl -fsS -X POST "https://orclqaqvxzczhxfzflau.supabase.co/rest/v1/rpc/ping" \
-            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" -d '{}'
+          set -euo pipefail
+          fail() { echo "::error title=Будильник базы::$1"; exit 1; }
+
+          [ -n "${SUPABASE_URL:-}" ]      || fail "Нет секрета SUPABASE_URL (Settings → Secrets and variables → Actions)."
+          [ -n "${SUPABASE_ANON_KEY:-}" ] || fail "Нет секрета SUPABASE_ANON_KEY (Settings → Secrets and variables → Actions)."
+          URL="${SUPABASE_URL%/}"
+
+          # call <функция> <тело JSON> — POST к /rest/v1/rpc/<функция>; ответ в $BODY, код в $CODE
+          call() {
+            CODE=$(curl -sS --max-time 30 --retry 3 --retry-delay 10 --retry-all-errors \
+                    -o "$RUNNER_TEMP/body" -w '%{http_code}' -X POST "$URL/rest/v1/rpc/$1" \
+                    -H "apikey: $SUPABASE_ANON_KEY" -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+                    -H "Content-Type: application/json" -d "$2") \
+              || fail "Не удалось связаться с $URL (сеть или неверный адрес в SUPABASE_URL)."
+            BODY=$(cat "$RUNNER_TEMP/body")
+            echo "rpc/$1 → HTTP $CODE: $BODY"
+            case "$CODE" in
+              2??) ;;
+              401|403) fail "rpc/$1: доступ запрещён (HTTP $CODE). Проверьте SUPABASE_ANON_KEY. Ответ: $BODY" ;;
+              404) fail "rpc/$1: функция не найдена (HTTP 404). Проверьте SUPABASE_URL. Ответ: $BODY" ;;
+              5??|540) fail "rpc/$1: сервер базы не отвечает (HTTP $CODE) — возможно, проект уже на паузе. Ответ: $BODY" ;;
+              *) fail "rpc/$1: неожиданный ответ HTTP $CODE. Ответ: $BODY" ;;
+            esac
+          }
+
+          # 1) Проверка связи: функция ping() возвращает 1.
+          call ping '{}'
+          [ "$BODY" = "1" ] || fail "rpc/ping вернул «$BODY» вместо 1."
+
+          # 2) Настоящее чтение таблицы classes: quiz_board ищет класс по коду.
+          #    Код заведомо несуществующий → ответ {"ok":false,"err":"class"}; ничего не записывается,
+          #    настоящие коды классов в публичный репозиторий не попадают.
+          call quiz_board '{"p_join":"KEEPALIVE-NOT-A-CLASS","p_quiz":"keepalive","p_hours":1}'
+          echo "$BODY" | jq -e '.ok == false and .err == "class"' >/dev/null \
+            || fail "rpc/quiz_board вернул неожиданный ответ: $BODY"
+
+          echo "База ответила, чтение прошло."
