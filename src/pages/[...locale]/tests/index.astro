@@ -3,12 +3,13 @@ import Base from '../../../layouts/Base.astro';
 import PageHead from '../../../components/PageHead.astro';
 import ItemList from '../../../components/ItemList.astro';
 import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { SECTION_AR } from '../../../config/nav';
 import { useI18n, localeParams, tf, fmt } from '../../../i18n';
 export const getStaticPaths = localeParams;
 const { locale, t } = useI18n(Astro.url);
 const T = t.pages.tests;
-const q = (await getCollection('quizzes')).filter(x => x.data.kind === 'test');
+const q = (await getQuizzes()).filter(x => x.data.kind === 'test');
 const decks = await getCollection('decks');
 ---
 <Base title={t.nav.tests} description={T.desc}>

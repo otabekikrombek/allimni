@@ -11,8 +11,8 @@ const { t } = useI18n(Astro.url);
   <div class="wrap">
     {crumbs && <Breadcrumbs title={title} parent={parent} titleRu={titleRu} />}
     {ar && <span class="ar ph-ar" lang="ar" dir="rtl">{ar}</span>}
-    <h1><span lang={titleRu ? 'ru' : undefined}>{title}</span>{titleRu && <small class="ru-mark">{t.meta.inRussian}</small>}</h1>
-    {lead && <p class="muted lead"><span lang={leadRu ? 'ru' : undefined}>{lead}</span>{leadRu && !titleRu && <small class="ru-mark">{t.meta.inRussian}</small>}</p>}
+    <h1><span lang={titleRu ? 'ru' : undefined}>{title}</span>{titleRu && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h1>
+    {lead && <p class="muted lead"><span lang={leadRu ? 'ru' : undefined}>{lead}</span>{leadRu && !titleRu && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</p>}
     <slot />
   </div>
 </div>

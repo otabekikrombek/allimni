@@ -3,14 +3,14 @@ import Base from '../../../layouts/Base.astro';
 import PageHead from '../../../components/PageHead.astro';
 import ItemList from '../../../components/ItemList.astro';
 import Soon from '../../../components/Soon.astro';
-import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { SECTION_AR } from '../../../config/nav';
 import { useI18n, localeParams, tf, fmt, plural } from '../../../i18n';
 import { total, mockHref } from '../../../lib/mock';
 export const getStaticPaths = localeParams;
 const { locale, t } = useI18n(Astro.url);
 const T = t.mock;
-const q = (await getCollection('quizzes')).filter(x => x.data.kind === 'mock').sort((a, b) => b.data.added.localeCompare(a.data.added));
+const q = (await getQuizzes()).filter(x => x.data.kind === 'mock').sort((a, b) => b.data.added.localeCompare(a.data.added));
 ---
 <Base title={t.nav.mock} description={t.pages.mock.desc}>
   <PageHead title={t.nav.mock} ar={SECTION_AR.mock} lead={t.pages.mock.lead} />

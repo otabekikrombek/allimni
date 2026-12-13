@@ -30,7 +30,7 @@ const ld = {
   <div class="page-head">
     <div class="wrap">
       <Breadcrumbs title={v.verb} />
-      <h1 class="vh"><span class="vh-ar" lang="ar" dir="rtl">{v.verb} – {v.present}</span><span class="vh-ru"><span lang={tr.ru ? 'ru' : undefined} set:html={mixed(tr.text)} />{tr.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</span></h1>
+      <h1 class="vh"><span class="vh-ar" lang="ar" dir="rtl">{v.verb} – {v.present}</span><span class="vh-ru"><span lang={tr.ru ? 'ru' : undefined} set:html={mixed(tr.text)} />{tr.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</span></h1>
       <ul class="vtags">
         <li><span class="muted">{C.type}:</span> {v.types.map(x => C.typesOne[x]).join(', ')} <span class="nb">(<span lang="ar" dir="rtl">{v.types.map(x => CONJ_AR.types[x]).join('، ')}</span>)</span></li>
         <li><span class="muted">{C.root}:</span> <span lang="ar" dir="rtl">{rootSpaced}</span></li>

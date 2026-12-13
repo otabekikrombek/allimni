@@ -3,11 +3,11 @@
 // Логика — src/lib/mock.ts; состояние экзамена хранится в localStorage, перезагрузка его не сбрасывает.
 import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { getCollection } from 'astro:content';
+import { getQuizzes } from '../../../lib/quizzes';
 import { useI18n, withLocales, tf, plural, fmt } from '../../../i18n';
 import { total, mockHref } from '../../../lib/mock';
 export async function getStaticPaths() {
-  return withLocales((await getCollection('quizzes')).filter(q => q.data.kind === 'mock').map(q => ({ params: { path: q.data.path ?? q.data.key }, props: { q: q.data } })));
+  return withLocales((await getQuizzes()).filter(q => q.data.kind === 'mock').map(q => ({ params: { path: q.data.path ?? q.data.key }, props: { q: q.data } })));
 }
 const { q } = Astro.props;
 const { locale, t, l, intl } = useI18n(Astro.url);
@@ -41,7 +41,7 @@ const ld = {
       <div class="mk-top no-print" data-pagefind-ignore><Breadcrumbs title={title.text} titleRu={title.ru} /></div>
 
       <div id="sStart" class="card">
-        <h1><span lang={title.ru ? 'ru' : undefined}>{title.text}</span>{title.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</h1>
+        <h1><span lang={title.ru ? 'ru' : undefined}>{title.text}</span>{title.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h1>
         {q.title_ar && <p class="har" lang="ar" dir="rtl">{q.title_ar}</p>}
         <p class="facts"><b>{nq}</b> · <b>{nm}</b></p>
         <p class="muted"><span lang={description.ru ? 'ru' : undefined}>{description.text}</span></p>

@@ -26,7 +26,7 @@ const groups = themes.map(x => ({ t: x, rows: rows.filter(w => w.t === x) }));
       <div class="top">
         <div>
           <Breadcrumbs title={ti.text} titleRu={ti.ru} tone="study" />
-          <h1><span lang={ti.ru ? 'ru' : undefined}>{ti.text}</span>{ti.ru && <small class="ru-mark">{t.meta.inRussian}</small>}</h1>
+          <h1><span lang={ti.ru ? 'ru' : undefined}>{ti.text}</span>{ti.ru && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h1>
           <p class="print-date" id="wlDate"></p>
         </div>
         <p class="who" id="who" aria-live="polite" data-pagefind-ignore></p>
@@ -55,12 +55,12 @@ const groups = themes.map(x => ({ t: x, rows: rows.filter(w => w.t === x) }));
         {hasAll && <div class="wl-head" aria-hidden="true"><span></span><span lang="ar" dir="rtl">العربية</span><span lang="uz">Oʻzbekcha</span><span lang="ru">Русский</span><span lang="en">English</span></div>}
         {groups.map(g => (
           <section>
-            {themes.length > 1 && <h3 lang={topicsRu ? 'ru' : undefined}>{g.t}{topicsRu && t.meta.inRussian && <small class="ru-mark">{t.meta.inRussian}</small>}</h3>}
+            {themes.length > 1 && <h3 lang={topicsRu ? 'ru' : undefined}>{g.t}{topicsRu && t.meta.inRussian && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</h3>}
             <ol role="list">
               {g.rows.map(w => (
                 <li>
                   <span class="ar" lang="ar" dir="rtl">{w.a}</span>
-                  <span class="tr" lang={w.f ? 'ru' : undefined}>{w.r}{w.f && t.meta.inRussian && <small class="ru-mark">{t.meta.inRussian}</small>}</span>
+                  <span class="tr" lang={w.f ? 'ru' : undefined}>{w.r}{w.f && t.meta.inRussian && <>{' '}<small class="ru-mark">{t.meta.inRussian}</small></>}</span>
                   {hasAll && <>
                     <span class="px" lang="uz">{w.uz || '—'}</span>
                     <span class="px" lang="ru">{w.ru}</span>
@@ -114,7 +114,7 @@ const groups = themes.map(x => ({ t: x, rows: rows.filter(w => w.t === x) }));
     const W: WF[] = D.items, T = D.t;
     const f = (s: string, v: Record<string, unknown> = {}) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
     // перевод слова; если он ещё по-русски — lang="ru" и пометка «(rus tilida)»
-    const ruW = (w: WF) => `<span class="ru"${w.f ? ' lang="ru"' : ''}>${esc(w.r)}${w.f && D.mark ? `<small class="ru-mark">${esc(D.mark)}</small>` : ''}</span>`;
+    const ruW = (w: WF) => `<span class="ru"${w.f ? ' lang="ru"' : ''}>${esc(w.r)}${w.f && D.mark ? ` <small class="ru-mark">${esc(D.mark)}</small>` : ''}</span>`;
     const trW = (w: WF) => `<span${w.f ? ' lang="ru"' : ''}>${esc(w.r)}</span>`;
     const $ = (id: string) => document.getElementById(id)!;
     const esc = (s: unknown) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
