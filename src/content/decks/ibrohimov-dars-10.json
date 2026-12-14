@@ -1,0 +1,452 @@
+{
+ "key": "ibrohimov-dars-10",
+ "title": "Урок 10",
+ "title_uz": "10-dars",
+ "title_en": "Lesson 10",
+ "description": "Слова урока 10.",
+ "description_uz": "10-dars soʻzlari.",
+ "description_en": "Lesson 10 vocabulary.",
+ "topics": [
+  "Ibrohimov"
+ ],
+ "added": "2026-12-14",
+ "courses": [
+  "ibrohimov"
+ ],
+ "items": [
+  {
+   "a": "اِحْتِيَاجٌ",
+   "r": "потребность, нужда",
+   "r_uz": "ehtiyoj",
+   "r_en": "need",
+   "t": "Урок 10"
+  },
+  {
+   "a": "اِسْتِبْدَالٌ",
+   "r": "замена, обмен",
+   "r_uz": "almashtirish",
+   "r_en": "exchange; replacement",
+   "t": "Урок 10"
+  },
+  {
+   "a": "اِسْتِخْدَامٌ",
+   "r": "использование, применение",
+   "r_uz": "ishlatish, foydalanish",
+   "r_en": "use; application",
+   "t": "Урок 10"
+  },
+  {
+   "a": "أَلْفٌ – آلَافٌ",
+   "r": "тысяча",
+   "r_uz": "ming",
+   "r_en": "thousand",
+   "t": "Урок 10"
+  },
+  {
+   "a": "إِنْتَاجٌ",
+   "r": "производство, продукция",
+   "r_uz": "mahsulot",
+   "r_en": "production; output",
+   "t": "Урок 10"
+  },
+  {
+   "a": "بَدَلٌ",
+   "r": "замена, то, чем заменяют",
+   "r_uz": "almashtiriladigan narsa",
+   "r_en": "substitute; replacement",
+   "t": "Урок 10"
+  },
+  {
+   "a": "بَدَلًا مِنْ",
+   "r": "вместо, взамен (чего-л.)",
+   "r_uz": "...ning oʻrniga, evaziga",
+   "r_en": "instead of",
+   "t": "Урок 10"
+  },
+  {
+   "a": "بَعْدَ حِينٍ مِنَ الزَّمَانِ",
+   "r": "спустя некоторое время",
+   "r_uz": "maʼlum muddat oʻtgandan keyin",
+   "r_en": "after some time",
+   "t": "Урок 10"
+  },
+  {
+   "a": "بَقَرَةٌ",
+   "r": "корова",
+   "r_uz": "sigir",
+   "r_en": "cow",
+   "t": "Урок 10"
+  },
+  {
+   "a": "بَيْعٌ",
+   "r": "продажа",
+   "r_uz": "sotish",
+   "r_en": "sale; selling",
+   "t": "Урок 10"
+  },
+  {
+   "a": "تِجَارَةٌ",
+   "r": "торговля",
+   "r_uz": "savdo-sotiq, savdo",
+   "r_en": "trade",
+   "t": "Урок 10"
+  },
+  {
+   "a": "تِجَارَةٌ بِهَذَا الشَّكْلِ",
+   "r": "такая торговля",
+   "r_uz": "bunday savdo-sotiq",
+   "r_en": "trade of this kind",
+   "t": "Урок 10"
+  },
+  {
+   "a": "تَرَكَ",
+   "r": "оставлять, бросать (I, u)",
+   "r_uz": "tashlamoq, tark etmoq",
+   "r_en": "to leave; to abandon (I, u)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "تَقْسِيمٌ",
+   "r": "деление, распределение",
+   "r_uz": "boʻlish, taqsimlash",
+   "r_en": "division; distribution",
+   "t": "Урок 10"
+  },
+  {
+   "a": "جَمَعَ",
+   "r": "собирать (I, a)",
+   "r_uz": "toʻplamoq, yigʻmoq",
+   "r_en": "to collect; to gather (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "حَاجَةٌ",
+   "r": "нужда, потребность",
+   "r_uz": "hojat, ehtiyoj",
+   "r_en": "need",
+   "t": "Урок 10"
+  },
+  {
+   "a": "حَادِثَةٌ – حَوَادِثُ",
+   "r": "событие, происшествие",
+   "r_uz": "voqea, hodisa",
+   "r_en": "event; incident",
+   "t": "Урок 10"
+  },
+  {
+   "a": "حَبٌّ – حُبُوبٌ",
+   "r": "зерно, злаки",
+   "r_uz": "don, gʻalla",
+   "r_en": "grain; cereals",
+   "t": "Урок 10"
+  },
+  {
+   "a": "حَضَرَ",
+   "r": "приходить, присутствовать (I, i)",
+   "r_uz": "kelmoq, hozir boʻlmoq",
+   "r_en": "to come; to attend (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "حِينٌ – أَحْيَانٌ",
+   "r": "время",
+   "r_uz": "vaqt",
+   "r_en": "time; while",
+   "t": "Урок 10"
+  },
+  {
+   "a": "دَارَ",
+   "r": "вращаться, кружиться (I, u)",
+   "r_uz": "aylanmoq",
+   "r_en": "to turn; to revolve (I, u)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "دَفَعَ",
+   "r": "платить (I, a)",
+   "r_uz": "toʻlamoq",
+   "r_en": "to pay (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "دَوْرٌ – أَدْوَارٌ",
+   "r": "роль",
+   "r_uz": "rol",
+   "r_en": "role",
+   "t": "Урок 10"
+  },
+  {
+   "a": "رَغِبَ",
+   "r": "желать, хотеть (I, a)",
+   "r_uz": "xohlamoq",
+   "r_en": "to wish; to want (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "زَادَ",
+   "r": "увеличиваться, становиться больше (I, i)",
+   "r_uz": "koʻp boʻlmoq, ziyoda boʻlmoq",
+   "r_en": "to increase; to grow (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "زِرَاعَةٌ",
+   "r": "сельское хозяйство",
+   "r_uz": "qishloq xoʻjaligi",
+   "r_en": "agriculture",
+   "t": "Урок 10"
+  },
+  {
+   "a": "زِرَاعِيٌّ",
+   "r": "сельскохозяйственный",
+   "r_uz": "qishloq xoʻjaligiga tegishli",
+   "r_en": "agricultural",
+   "t": "Урок 10"
+  },
+  {
+   "a": "سَكٌّ",
+   "r": "чеканка (монет)",
+   "r_uz": "zarb qilish (tangani)",
+   "r_en": "minting (of coins)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "سَكَتَ",
+   "r": "молчать (I, u)",
+   "r_uz": "jim turmoq, gapirmay turmoq",
+   "r_en": "to be silent (I, u)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "سَهِرَ",
+   "r": "бодрствовать, не спать (I, a)",
+   "r_uz": "bedor boʻlmoq",
+   "r_en": "to stay awake (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "شِرَاءٌ",
+   "r": "покупка",
+   "r_uz": "sotib olish",
+   "r_en": "purchase; buying",
+   "t": "Урок 10"
+  },
+  {
+   "a": "ضَرُورَةٌ",
+   "r": "необходимость",
+   "r_uz": "zarurat",
+   "r_en": "necessity",
+   "t": "Урок 10"
+  },
+  {
+   "a": "طَابَ",
+   "r": "быть хорошим (I, i)",
+   "r_uz": "yaxshi boʻlmoq",
+   "r_en": "to be good (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "طَرِيفٌ",
+   "r": "интересный, забавный, удивительный",
+   "r_uz": "ajib, qiziqarli, qiziq",
+   "r_en": "interesting; amusing; curious",
+   "t": "Урок 10"
+  },
+  {
+   "a": "عَاشَ",
+   "r": "жить (о времени) (I, i)",
+   "r_uz": "yashamoq (vaqtga nisbatan)",
+   "r_en": "to live (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "عَسِيرٌ",
+   "r": "трудный, тяжёлый",
+   "r_uz": "qiyin, mashaqqatli",
+   "r_en": "difficult; hard",
+   "t": "Урок 10"
+  },
+  {
+   "a": "عِنْدَئِذٍ",
+   "r": "тогда, в то время",
+   "r_uz": "oʻsha paytda",
+   "r_en": "then; at that time",
+   "t": "Урок 10"
+  },
+  {
+   "a": "عَنِيَ",
+   "r": "мучиться, испытывать трудности (I, a)",
+   "r_uz": "qiynalmoq, qiyinlik sezmoq",
+   "r_en": "to suffer; to struggle (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "فِضَّةٌ",
+   "r": "серебро",
+   "r_uz": "kumush",
+   "r_en": "silver",
+   "t": "Урок 10"
+  },
+  {
+   "a": "فَعَلَ",
+   "r": "делать, выполнять (I, a)",
+   "r_uz": "qilmoq, bajarmoq",
+   "r_en": "to do; to perform (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "قَايَضَ",
+   "r": "обменивать (на что-л.) (III)",
+   "r_uz": "(biror narsaga) almashtirmoq",
+   "r_en": "to barter; to exchange (for sth) (III)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "قَبِيلَةٌ",
+   "r": "племя",
+   "r_uz": "qabila",
+   "r_en": "tribe",
+   "t": "Урок 10"
+  },
+  {
+   "a": "قِيمَةٌ",
+   "r": "стоимость, ценность",
+   "r_uz": "qiymat",
+   "r_en": "value; worth",
+   "t": "Урок 10"
+  },
+  {
+   "a": "كَشَفَ",
+   "r": "открывать, изобретать (I, i)",
+   "r_uz": "kashf etmoq, ixtiro etmoq",
+   "r_en": "to discover; to uncover (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "كِيسٌ – أَكْيَاسٌ",
+   "r": "мешок, сумка",
+   "r_uz": "qop, xalta",
+   "r_en": "sack; bag",
+   "t": "Урок 10"
+  },
+  {
+   "a": "لَجَأَ (إِلَى)",
+   "r": "прибегать, переходить (к чему-л.) (I, a)",
+   "r_uz": "oʻtmoq",
+   "r_en": "to resort (to); to turn (to) (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "لَجَأَ إِلَى الِاسْتِبْدَالِ",
+   "r": "перейти к обмену",
+   "r_uz": "almashtirishga oʻtmoq",
+   "r_en": "to resort to barter",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَا",
+   "r": "что бы ни; то, что",
+   "r_uz": "nima boʻlsa, oʻsha",
+   "r_en": "whatever; what",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَا قَرَأْتُ",
+   "r": "то, что я прочитал; что бы я ни прочитал",
+   "r_uz": "nimani oʻqigan boʻlsam, oʻsha; men oʻqigan narsa",
+   "r_en": "what I read; whatever I read",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَاتَ",
+   "r": "умирать (I, u)",
+   "r_uz": "oʻlmoq",
+   "r_en": "to die (I, u)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَحْدُودٌ",
+   "r": "определённый, ограниченный",
+   "r_uz": "maʼlum, cheklangan",
+   "r_en": "limited; fixed",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَضَى",
+   "r": "проходить, миновать (I, i)",
+   "r_uz": "oʻtmoq, oʻtib ketmoq",
+   "r_en": "to pass; to go by (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مُقَابِلٌ؛ فِي مُقَابِلِهِ",
+   "r": "возмещение, эквивалент; взамен этого",
+   "r_uz": "evaz; uning evaziga",
+   "r_en": "equivalent; in return for it",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مَلَكَ",
+   "r": "владеть, обладать (I, i)",
+   "r_uz": "ega boʻlmoq",
+   "r_en": "to own; to possess (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "مُنْتَجَاتٌ",
+   "r": "продукция, продукты",
+   "r_uz": "mahsulotlar",
+   "r_en": "products",
+   "t": "Урок 10"
+  },
+  {
+   "a": "نَقْدٌ – نُقُودٌ",
+   "r": "деньги",
+   "r_uz": "pul",
+   "r_en": "money",
+   "t": "Урок 10"
+  },
+  {
+   "a": "نَقْلٌ",
+   "r": "перевозка, транспортировка",
+   "r_uz": "tashish, eltish",
+   "r_en": "transport",
+   "t": "Урок 10"
+  },
+  {
+   "a": "وَأَخِيرًا",
+   "r": "и наконец",
+   "r_uz": "va nihoyat",
+   "r_en": "and finally",
+   "t": "Урок 10"
+  },
+  {
+   "a": "وَثِقَ",
+   "r": "доверять, верить (I, i)",
+   "r_uz": "ishonmoq",
+   "r_en": "to trust (I, i)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "وَدَّ",
+   "r": "хотеть, желать (I, a)",
+   "r_uz": "xohlamoq, istamoq",
+   "r_en": "to want; to wish (I, a)",
+   "t": "Урок 10"
+  },
+  {
+   "a": "وَزْنٌ",
+   "r": "взвешивание; вес",
+   "r_uz": "tortish (tarozida); ogʻirlik, vazn",
+   "r_en": "weighing; weight",
+   "t": "Урок 10"
+  },
+  {
+   "a": "وَزْنٌ مِنَ الذَّهَبِ وَالْفِضَّةِ",
+   "r": "определённый вес золота и серебра",
+   "r_uz": "maʼlum ogʻirlikdagi oltin va kumush",
+   "r_en": "a set weight of gold and silver",
+   "t": "Урок 10"
+  }
+ ]
+}

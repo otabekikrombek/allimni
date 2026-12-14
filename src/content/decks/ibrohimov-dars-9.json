@@ -1,0 +1,445 @@
+{
+ "key": "ibrohimov-dars-9",
+ "title": "Урок 9",
+ "title_uz": "9-dars",
+ "title_en": "Lesson 9",
+ "description": "Слова урока 9.",
+ "description_uz": "9-dars soʻzlari.",
+ "description_en": "Lesson 9 vocabulary.",
+ "topics": [
+  "Ibrohimov"
+ ],
+ "added": "2026-12-14",
+ "courses": [
+  "ibrohimov"
+ ],
+ "items": [
+  {
+   "a": "اِتَّفَقْنَا",
+   "r": "мы договорились",
+   "r_uz": "kelishdik",
+   "r_en": "we agreed",
+   "t": "Урок 9"
+  },
+  {
+   "a": "إِجَازَةٌ",
+   "r": "каникулы, отпуск",
+   "r_uz": "kanikul, taʼtil",
+   "r_en": "holidays; leave",
+   "t": "Урок 9"
+  },
+  {
+   "a": "أَذِنَ",
+   "r": "разрешать (I, a)",
+   "r_uz": "ruxsat bermoq",
+   "r_en": "to permit; to allow (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "اِسْتِقْلَالٌ",
+   "r": "независимость",
+   "r_uz": "istiqlol",
+   "r_en": "independence",
+   "t": "Урок 9"
+  },
+  {
+   "a": "أَمَلَ",
+   "r": "надеяться (I, u)",
+   "r_uz": "umid qilmoq",
+   "r_en": "to hope (I, u)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "بَاصٌ",
+   "r": "автобус",
+   "r_uz": "avtobus",
+   "r_en": "bus",
+   "t": "Урок 9"
+  },
+  {
+   "a": "بَدَأَ",
+   "r": "начинать (I, a)",
+   "r_uz": "boshlamoq",
+   "r_en": "to begin; to start (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "بِالضَّبْطِ",
+   "r": "точно, ровно",
+   "r_uz": "aniq ravishda",
+   "r_en": "exactly; precisely",
+   "t": "Урок 9"
+  },
+  {
+   "a": "بِكُلِّ سُرُورٍ",
+   "r": "с большой радостью, с удовольствием",
+   "r_uz": "katta xursandlik bilan",
+   "r_en": "with great pleasure",
+   "t": "Урок 9"
+  },
+  {
+   "a": "بَنَى",
+   "r": "строить (I, i)",
+   "r_uz": "qurmoq",
+   "r_en": "to build (I, i)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "تِرَامٌ",
+   "r": "трамвай",
+   "r_uz": "tramvay",
+   "r_en": "tram",
+   "t": "Урок 9"
+  },
+  {
+   "a": "جَزِيلٌ",
+   "r": "обильный, большой",
+   "r_uz": "koʻp, katta",
+   "r_en": "abundant; great",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حَبِيبٌ",
+   "r": "любимый",
+   "r_uz": "sevimli, sevilgan",
+   "r_en": "beloved; dear",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حَدِيدِيٌّ",
+   "r": "железный",
+   "r_uz": "temirdan ishlangan",
+   "r_en": "iron (adj.)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حَزَمَ",
+   "r": "завязывать, упаковывать (I, i)",
+   "r_uz": "tugmoq, boylamoq",
+   "r_en": "to tie up; to pack (I, i)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حِكَايَةٌ",
+   "r": "рассказ, история",
+   "r_uz": "hikoya",
+   "r_en": "story; tale",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حِوَارٌ",
+   "r": "беседа, диалог",
+   "r_uz": "suhbat, dialog",
+   "r_en": "conversation; dialogue",
+   "t": "Урок 9"
+  },
+  {
+   "a": "حَيٌّ – أَحْيَاءٌ",
+   "r": "живой",
+   "r_uz": "tirik",
+   "r_en": "alive; living",
+   "t": "Урок 9"
+  },
+  {
+   "a": "خَصِبٌ",
+   "r": "плодородный, урожайный",
+   "r_uz": "unumdor, serhosil",
+   "r_en": "fertile",
+   "t": "Урок 9"
+  },
+  {
+   "a": "دَرَى",
+   "r": "знать (I, i)",
+   "r_uz": "bilmoq",
+   "r_en": "to know (I, i)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "رَأَسَ",
+   "r": "руководить, возглавлять (I, a)",
+   "r_uz": "boshqarmoq",
+   "r_en": "to lead; to head (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "رَاكِبٌ – رُكَّابٌ",
+   "r": "пассажир",
+   "r_uz": "yoʻlovchi, passajir",
+   "r_en": "passenger",
+   "t": "Урок 9"
+  },
+  {
+   "a": "رَأْيٌ",
+   "r": "мнение, отношение",
+   "r_uz": "fikr, munosabat",
+   "r_en": "opinion; view",
+   "t": "Урок 9"
+  },
+  {
+   "a": "رَوْنَقٌ",
+   "r": "великолепие, блеск",
+   "r_uz": "ulugʻvorlik",
+   "r_en": "splendour; brilliance",
+   "t": "Урок 9"
+  },
+  {
+   "a": "رُؤْيَةٌ",
+   "r": "видение, смотрение",
+   "r_uz": "koʻrish",
+   "r_en": "seeing; sight",
+   "t": "Урок 9"
+  },
+  {
+   "a": "زَالَ؛ مَا زَالَ",
+   "r": "прекращаться; всё ещё, продолжать (I, a)",
+   "r_uz": "toʻxtamoq; hali ham, davom etmoq",
+   "r_en": "to cease; still, to go on (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سِتٌّ",
+   "r": "шесть",
+   "r_uz": "olti",
+   "r_en": "six",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سِرٌّ – أَسْرَارٌ",
+   "r": "тайна, секрет",
+   "r_uz": "sir, yashirin narsa",
+   "r_en": "secret",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سُرُورٌ",
+   "r": "радость",
+   "r_uz": "xursandlik",
+   "r_en": "joy",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سِكَّةٌ – سِكَكٌ",
+   "r": "дорога, путь",
+   "r_uz": "yoʻl",
+   "r_en": "road; way",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سَمَحَ",
+   "r": "разрешать, давать возможность (I, a)",
+   "r_uz": "ruxsat bermoq, imkon bermoq",
+   "r_en": "to allow; to permit (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سَهْلٌ – سُهُولٌ",
+   "r": "равнина, степь",
+   "r_uz": "choʻl",
+   "r_en": "plain; steppe",
+   "t": "Урок 9"
+  },
+  {
+   "a": "سَيَّارَةُ الرُّكَّابِ",
+   "r": "легковой автомобиль",
+   "r_uz": "yengil avtomobil",
+   "r_en": "passenger car",
+   "t": "Урок 9"
+  },
+  {
+   "a": "شَاءَ",
+   "r": "хотеть (I, a)",
+   "r_uz": "xohlamoq",
+   "r_en": "to want; to wish (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "شُبَّاكٌ – شَبَابِيكُ",
+   "r": "окно",
+   "r_uz": "deraza",
+   "r_en": "window",
+   "t": "Урок 9"
+  },
+  {
+   "a": "شُكْرًا جَزِيلًا",
+   "r": "большое спасибо",
+   "r_uz": "katta rahmat",
+   "r_en": "thank you very much",
+   "t": "Урок 9"
+  },
+  {
+   "a": "صَحِيحٌ – أَصِحَّاءُ",
+   "r": "здоровый",
+   "r_uz": "sogʻ, sogʻlom",
+   "r_en": "healthy",
+   "t": "Урок 9"
+  },
+  {
+   "a": "صُعُوبَةٌ",
+   "r": "трудность",
+   "r_uz": "qiyinlik, qiyinchilik",
+   "r_en": "difficulty",
+   "t": "Урок 9"
+  },
+  {
+   "a": "ضَبْطٌ",
+   "r": "точность",
+   "r_uz": "aniqlik",
+   "r_en": "precision; accuracy",
+   "t": "Урок 9"
+  },
+  {
+   "a": "ضَرَبَ",
+   "r": "бить (I, i)",
+   "r_uz": "urmoq",
+   "r_en": "to hit; to beat (I, i)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "ضَرِيحٌ",
+   "r": "мавзолей, гробница",
+   "r_uz": "mavzoley, maqbara",
+   "r_en": "mausoleum; tomb",
+   "t": "Урок 9"
+  },
+  {
+   "a": "الطَّابِقُ الْأَرْضِيُّ",
+   "r": "первый этаж",
+   "r_uz": "birinchi qavat",
+   "r_en": "ground floor",
+   "t": "Урок 9"
+  },
+  {
+   "a": "طَائِرَةٌ",
+   "r": "самолёт",
+   "r_uz": "samolyot",
+   "r_en": "aeroplane",
+   "t": "Урок 9"
+  },
+  {
+   "a": "طُولٌ",
+   "r": "длина",
+   "r_uz": "uzunlik",
+   "r_en": "length",
+   "t": "Урок 9"
+  },
+  {
+   "a": "طُولَ النَّهَارِ",
+   "r": "весь день",
+   "r_uz": "kun boʻyi",
+   "r_en": "all day long",
+   "t": "Урок 9"
+  },
+  {
+   "a": "ظَرْفٌ – ظُرُوفٌ",
+   "r": "обстоятельство, ситуация",
+   "r_uz": "vaziyat",
+   "r_en": "circumstance; situation",
+   "t": "Урок 9"
+  },
+  {
+   "a": "ظُهْرٌ",
+   "r": "полдень",
+   "r_uz": "tush payti, peshin",
+   "r_en": "noon",
+   "t": "Урок 9"
+  },
+  {
+   "a": "عَجِيبٌ – عَجَائِبُ",
+   "r": "удивительный, чудесный",
+   "r_uz": "ajoyib",
+   "r_en": "amazing; wonderful",
+   "t": "Урок 9"
+  },
+  {
+   "a": "عَرَبَةٌ",
+   "r": "вагон",
+   "r_uz": "vagon",
+   "r_en": "carriage (of a train)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "عَصْرٌ – عُصُورٌ",
+   "r": "век, эпоха",
+   "r_uz": "asr, davr",
+   "r_en": "age; era",
+   "t": "Урок 9"
+  },
+  {
+   "a": "الْعُصُورُ الْوُسْطَى",
+   "r": "Средние века",
+   "r_uz": "oʻrta asrlar",
+   "r_en": "the Middle Ages",
+   "t": "Урок 9"
+  },
+  {
+   "a": "عِمْلَاقٌ",
+   "r": "огромный; гигант",
+   "r_uz": "ulkan, gigant",
+   "r_en": "huge; giant",
+   "t": "Урок 9"
+  },
+  {
+   "a": "غَضِبَ",
+   "r": "сердиться, гневаться (I, a)",
+   "r_uz": "gʻazablanmoq",
+   "r_en": "to get angry (I, a)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "فِعْلٌ؛ فِعْلًا",
+   "r": "глагол; действительно, на самом деле",
+   "r_uz": "feʼl; haqiqatda",
+   "r_en": "verb; indeed, in fact",
+   "t": "Урок 9"
+  },
+  {
+   "a": "فِي نَفْسِ الْوَقْتِ",
+   "r": "в то же время, одновременно",
+   "r_uz": "shu bilan birga (soʻzma-soʻz: shu vaqtning oʻzida)",
+   "r_en": "at the same time",
+   "t": "Урок 9"
+  },
+  {
+   "a": "قِبَلٌ",
+   "r": "сторона",
+   "r_uz": "tomon, taraf",
+   "r_en": "side; direction",
+   "t": "Урок 9"
+  },
+  {
+   "a": "قَرْنٌ – قُرُونٌ",
+   "r": "век, столетие",
+   "r_uz": "asr",
+   "r_en": "century",
+   "t": "Урок 9"
+  },
+  {
+   "a": "قَصَدَ",
+   "r": "намереваться, иметь в виду (I, u)",
+   "r_uz": "koʻzda tutmoq, niyat qilmoq",
+   "r_en": "to intend; to mean (I, u)",
+   "t": "Урок 9"
+  },
+  {
+   "a": "قِطَارٌ – قُطُرٌ",
+   "r": "поезд",
+   "r_uz": "poezd",
+   "r_en": "train",
+   "t": "Урок 9"
+  },
+  {
+   "a": "لَحْمٌ – لِحْمَانٌ",
+   "r": "мясо",
+   "r_uz": "goʻsht",
+   "r_en": "meat",
+   "t": "Урок 9"
+  },
+  {
+   "a": "لَذَّةٌ – لَذَّاتٌ",
+   "r": "наслаждение, удовольствие",
+   "r_uz": "lazzat",
+   "r_en": "pleasure; delight",
+   "t": "Урок 9"
+  }
+ ]
+}

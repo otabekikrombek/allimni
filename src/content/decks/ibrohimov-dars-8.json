@@ -1,0 +1,403 @@
+{
+ "key": "ibrohimov-dars-8",
+ "title": "Урок 8",
+ "title_uz": "8-dars",
+ "title_en": "Lesson 8",
+ "description": "Слова урока 8.",
+ "description_uz": "8-dars soʻzlari.",
+ "description_en": "Lesson 8 vocabulary.",
+ "topics": [
+  "Ibrohimov"
+ ],
+ "added": "2026-12-14",
+ "courses": [
+  "ibrohimov"
+ ],
+ "items": [
+  {
+   "a": "أَخَذَ",
+   "r": "брать; начинать (I, u)",
+   "r_uz": "olmoq; boshlamoq",
+   "r_en": "to take; to begin (I, u)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "اِهْتِمَامٌ",
+   "r": "внимание, интерес",
+   "r_uz": "diqqat, eʼtibor",
+   "r_en": "attention; interest",
+   "t": "Урок 8"
+  },
+  {
+   "a": "بَاخِرَةٌ – بَوَاخِرُ",
+   "r": "пароход, большой корабль",
+   "r_uz": "paroxod, katta kema",
+   "r_en": "steamship; large ship",
+   "t": "Урок 8"
+  },
+  {
+   "a": "الْبَارِحَةَ",
+   "r": "вчера",
+   "r_uz": "kecha, kechagi kunda",
+   "r_en": "yesterday",
+   "t": "Урок 8"
+  },
+  {
+   "a": "بَهِيجٌ",
+   "r": "радостный, весёлый",
+   "r_uz": "maroqli, shod",
+   "r_en": "joyful; cheerful",
+   "t": "Урок 8"
+  },
+  {
+   "a": "تَارِيخِيٌّ",
+   "r": "исторический",
+   "r_uz": "tarixiy",
+   "r_en": "historical",
+   "t": "Урок 8"
+  },
+  {
+   "a": "ثَلَاثٌ",
+   "r": "три (цифра)",
+   "r_uz": "uch (raqam)",
+   "r_en": "three",
+   "t": "Урок 8"
+  },
+  {
+   "a": "ثَلْجٌ – ثُلُوجٌ",
+   "r": "снег",
+   "r_uz": "qor",
+   "r_en": "snow",
+   "t": "Урок 8"
+  },
+  {
+   "a": "جُمْلَةٌ – جُمَلٌ",
+   "r": "предложение, фраза",
+   "r_uz": "gap, jumla",
+   "r_en": "sentence; phrase",
+   "t": "Урок 8"
+  },
+  {
+   "a": "جَوَابٌ – أَجْوِبَةٌ",
+   "r": "ответ",
+   "r_uz": "javob",
+   "r_en": "answer",
+   "t": "Урок 8"
+  },
+  {
+   "a": "رَصِيفٌ",
+   "r": "причал, перрон (место остановки поезда или корабля)",
+   "r_uz": "poezd yoki kema kelib toʻxtaydigan joy",
+   "r_en": "pier; platform",
+   "t": "Урок 8"
+  },
+  {
+   "a": "رَكِبَ",
+   "r": "садиться (напр. в машину), ехать (I, a)",
+   "r_uz": "oʻtirmoq (mas. avtomobilga)",
+   "r_en": "to get into (e.g. a car); to ride (I, a)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "رَئِيسِيٌّ",
+   "r": "главный, основной, центральный",
+   "r_uz": "asosiy, markaziy",
+   "r_en": "main; central",
+   "t": "Урок 8"
+  },
+  {
+   "a": "زَارَ",
+   "r": "посещать, навещать (I, a)",
+   "r_uz": "bormoq, ziyorat qilmoq",
+   "r_en": "to visit (I, a)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "زُجَاجٌ",
+   "r": "стекло",
+   "r_uz": "oyna, shisha",
+   "r_en": "glass",
+   "t": "Урок 8"
+  },
+  {
+   "a": "زِرٌّ – أَزْرَارٌ",
+   "r": "пуговица",
+   "r_uz": "tugma",
+   "r_en": "button",
+   "t": "Урок 8"
+  },
+  {
+   "a": "سَارَ",
+   "r": "идти, двигаться (I, i)",
+   "r_uz": "bormoq, kezmoq",
+   "r_en": "to walk; to move (I, i)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "سَارٌّ",
+   "r": "радующий, приятный",
+   "r_uz": "xursand qiluvchi",
+   "r_en": "pleasant; gladdening",
+   "t": "Урок 8"
+  },
+  {
+   "a": "سَرَّ",
+   "r": "радовать (I, u)",
+   "r_uz": "xursand qilmoq",
+   "r_en": "to please; to gladden (I, u)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "سَمَكَةٌ",
+   "r": "рыба (одна рыбина)",
+   "r_uz": "bir dona baliq",
+   "r_en": "fish (one)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "السُّوَيْسُ",
+   "r": "Суэц",
+   "r_uz": "Suvaysh",
+   "r_en": "Suez",
+   "t": "Урок 8"
+  },
+  {
+   "a": "شَاطِئٌ – شَوَاطِئُ",
+   "r": "берег, побережье",
+   "r_uz": "sohil, qirgʻoq",
+   "r_en": "shore; coast",
+   "t": "Урок 8"
+  },
+  {
+   "a": "شِتَاءٌ",
+   "r": "зима",
+   "r_uz": "qish",
+   "r_en": "winter",
+   "t": "Урок 8"
+  },
+  {
+   "a": "صَحْرَاءُ",
+   "r": "пустыня",
+   "r_uz": "sahro",
+   "r_en": "desert",
+   "t": "Урок 8"
+  },
+  {
+   "a": "صَخْرِيٌّ",
+   "r": "каменистый, скалистый",
+   "r_uz": "toshdan iborat, toshloq",
+   "r_en": "rocky",
+   "t": "Урок 8"
+  },
+  {
+   "a": "صَفٌّ – صُفُوفٌ",
+   "r": "курс, класс; ряд",
+   "r_uz": "kurs, saf",
+   "r_en": "class; year (of study); row",
+   "t": "Урок 8"
+  },
+  {
+   "a": "صَيْفِيٌّ",
+   "r": "летний",
+   "r_uz": "yozgi",
+   "r_en": "summer (adj.)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "عَالِمٌ – عُلَمَاءُ",
+   "r": "учёный, знающий",
+   "r_uz": "olim, biluvchi",
+   "r_en": "scholar; scientist",
+   "t": "Урок 8"
+  },
+  {
+   "a": "فَتَاةٌ – فَتَيَاتٌ",
+   "r": "девушка, девочка",
+   "r_uz": "qiz, qiz bola",
+   "r_en": "girl; young woman",
+   "t": "Урок 8"
+  },
+  {
+   "a": "فِي ثَلَاثِ سَاعَاتٍ",
+   "r": "за три часа",
+   "r_uz": "uch soatda",
+   "r_en": "in three hours",
+   "t": "Урок 8"
+  },
+  {
+   "a": "فِي قَلْبِ الْمَدِينَةِ",
+   "r": "в центре города",
+   "r_uz": "shahar markazida",
+   "r_en": "in the city centre",
+   "t": "Урок 8"
+  },
+  {
+   "a": "قَصَدَ",
+   "r": "направляться (I, u)",
+   "r_uz": "yoʻl olmoq, yoʻnalmoq",
+   "r_en": "to head for (I, u)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "قَطَعَ",
+   "r": "резать; пересекать, преодолевать (I, a)",
+   "r_uz": "kesmoq, kesib oʻtmoq",
+   "r_en": "to cut; to cross (I, a)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "قَنَاةٌ",
+   "r": "канал",
+   "r_uz": "kanal",
+   "r_en": "canal",
+   "t": "Урок 8"
+  },
+  {
+   "a": "كَلَامٌ",
+   "r": "речь, слова",
+   "r_uz": "gap, kalom",
+   "r_en": "speech; words",
+   "t": "Урок 8"
+  },
+  {
+   "a": "الْمَاضِي – مَاضٍ",
+   "r": "прошлый, прошедший",
+   "r_uz": "oʻtgan, oʻtib ketgan",
+   "r_en": "past; former",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَخْزَنٌ – مَخَازِنُ",
+   "r": "склад, хранилище",
+   "r_uz": "ombor, xazina",
+   "r_en": "storehouse; warehouse",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَدْخَلٌ",
+   "r": "вход",
+   "r_uz": "kirish joyi, kiraverish joy",
+   "r_en": "entrance",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَرَّ؛ مَرَّ بِـ…",
+   "r": "проходить; проходить мимо (чего-л.) (I, u)",
+   "r_uz": "oʻtmoq; oldidan oʻtmoq",
+   "r_en": "to pass; to pass by (sth) (I, u)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَرْصُوفٌ",
+   "r": "асфальтированный, мощёный",
+   "r_uz": "asfaltlangan",
+   "r_en": "paved",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَسْرَحٌ – مَسَارِحُ",
+   "r": "театр",
+   "r_uz": "teatr",
+   "r_en": "theatre",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مِصْرُ الْجَدِيدَةُ",
+   "r": "Миср аль-Джадида (Гелиополис, район Каира)",
+   "r_uz": "Misru-l-jadida (Qohira mavzelaridan biri)",
+   "r_en": "Heliopolis (district of Cairo)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مِعْطَفٌ – مَعَاطِفُ",
+   "r": "пальто",
+   "r_uz": "palto",
+   "r_en": "coat",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَعْمَلٌ – مَعَامِلُ",
+   "r": "фабрика",
+   "r_uz": "fabrika",
+   "r_en": "factory",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَعْمَلُ تَكْرِيرِ النَّفْطِ",
+   "r": "нефтеперерабатывающий завод",
+   "r_uz": "neftni qayta ishlash zavodi",
+   "r_en": "oil refinery",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَكَانٌ – أَمَاكِنُ",
+   "r": "место",
+   "r_uz": "joy",
+   "r_en": "place",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مُمَهَّدٌ",
+   "r": "ровный, гладкий",
+   "r_uz": "tekis, silliq",
+   "r_en": "smooth; level",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَنْظَرٌ – مَنَاظِرُ",
+   "r": "вид, пейзаж",
+   "r_uz": "manzara",
+   "r_en": "view; landscape",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مَوْضُوعٌ",
+   "r": "тема",
+   "r_uz": "mavzu",
+   "r_en": "topic; subject",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مِينَاءٌ",
+   "r": "порт, морской порт",
+   "r_uz": "port, dengiz porti",
+   "r_en": "port; seaport",
+   "t": "Урок 8"
+  },
+  {
+   "a": "مِينَاءُ بُور تَوْفِيق",
+   "r": "порт Порт-Тауфик",
+   "r_uz": "Port Tavfiq porti",
+   "r_en": "Port Tawfiq",
+   "t": "Урок 8"
+  },
+  {
+   "a": "نُزْهَةٌ",
+   "r": "прогулка, экскурсия",
+   "r_uz": "sayr, ekskursiya",
+   "r_en": "walk; outing",
+   "t": "Урок 8"
+  },
+  {
+   "a": "وَجَدَ",
+   "r": "находить (I, i)",
+   "r_uz": "topmoq",
+   "r_en": "to find (I, i)",
+   "t": "Урок 8"
+  },
+  {
+   "a": "وَجَدُوهَا جَمِيلَةً",
+   "r": "они нашли её красивой; увидели, что она красива",
+   "r_uz": "uni chiroyli holatda koʻrishdi; koʻrdilarki, u chiroyli ekan",
+   "r_en": "they found it beautiful",
+   "t": "Урок 8"
+  },
+  {
+   "a": "يَوْمُ الْجُمُعَةِ",
+   "r": "пятница, в пятницу",
+   "r_uz": "juma kuni",
+   "r_en": "Friday; on Friday",
+   "t": "Урок 8"
+  }
+ ]
+}
