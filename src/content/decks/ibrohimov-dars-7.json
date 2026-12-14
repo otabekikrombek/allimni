@@ -1,0 +1,802 @@
+{
+ "key": "ibrohimov-dars-7",
+ "title": "Урок 7",
+ "title_uz": "7-dars",
+ "title_en": "Lesson 7",
+ "description": "Слова урока 7.",
+ "description_uz": "7-dars soʻzlari.",
+ "description_en": "Lesson 7 vocabulary.",
+ "topics": [
+  "Ibrohimov"
+ ],
+ "added": "2026-12-14",
+ "courses": [
+  "ibrohimov"
+ ],
+ "items": [
+  {
+   "a": "آبَ",
+   "r": "возвращаться (I, u)",
+   "r_uz": "qaytmoq",
+   "r_en": "to return (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَتَى",
+   "r": "приходить (I, i)",
+   "r_uz": "kelmoq",
+   "r_en": "to come (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَخَذَ",
+   "r": "брать (I, u)",
+   "r_uz": "olmoq",
+   "r_en": "to take (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "آدَ",
+   "r": "быть крепким, прочным (I, i)",
+   "r_uz": "pishiq boʻlmoq",
+   "r_en": "to be strong, firm (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أُسْبُوعٌ – أَسَابِيعُ",
+   "r": "неделя",
+   "r_uz": "hafta",
+   "r_en": "week",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أُسْرَةٌ",
+   "r": "семья",
+   "r_uz": "oila",
+   "r_en": "family",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَسِفَ",
+   "r": "сожалеть (I, a)",
+   "r_uz": "afsuslanmoq",
+   "r_en": "to regret (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَكْلٌ",
+   "r": "еда, приём пищи",
+   "r_uz": "yeyish, ovqatlanish",
+   "r_en": "food; eating",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَكَلَ",
+   "r": "есть, кушать (I, u)",
+   "r_uz": "yemoq, ovqatlanmoq",
+   "r_en": "to eat (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَمَرَ",
+   "r": "приказывать (I, u)",
+   "r_uz": "buyurmoq",
+   "r_en": "to order; to command (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَمْسِ",
+   "r": "вчера",
+   "r_uz": "kecha, kechagi kunda",
+   "r_en": "yesterday",
+   "t": "Урок 7"
+  },
+  {
+   "a": "اِنْتِهَاءٌ",
+   "r": "окончание, конец",
+   "r_uz": "tugash",
+   "r_en": "end; ending",
+   "t": "Урок 7"
+  },
+  {
+   "a": "أَوَى",
+   "r": "искать убежище (I, i)",
+   "r_uz": "panoh izlamoq",
+   "r_en": "to seek shelter (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "البَاقِي – بَاقٍ",
+   "r": "оставшийся",
+   "r_uz": "qolgan",
+   "r_en": "remaining",
+   "t": "Урок 7"
+  },
+  {
+   "a": "بَعُدَ",
+   "r": "отдаляться, быть далёким (I, u)",
+   "r_uz": "uzoqlashmoq",
+   "r_en": "to move away; to be far (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "بَقِيَ",
+   "r": "оставаться (I, a)",
+   "r_uz": "qolmoq",
+   "r_en": "to stay; to remain (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "بَكَى",
+   "r": "плакать (I, i)",
+   "r_uz": "yigʻlamoq",
+   "r_en": "to cry; to weep (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "بَيْضَةٌ",
+   "r": "яйцо",
+   "r_uz": "tuxum",
+   "r_en": "egg",
+   "t": "Урок 7"
+  },
+  {
+   "a": "ثَأَرَ",
+   "r": "мстить (I, a)",
+   "r_uz": "qasos olmoq",
+   "r_en": "to take revenge (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "ثُمَّ",
+   "r": "затем, потом",
+   "r_uz": "soʻng, keyin",
+   "r_en": "then; afterwards",
+   "t": "Урок 7"
+  },
+  {
+   "a": "جَاءَ",
+   "r": "приходить (I, i)",
+   "r_uz": "kelmoq",
+   "r_en": "to come (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "جَرُؤَ",
+   "r": "быть смелым, осмеливаться (I, u)",
+   "r_uz": "jurʼatli boʻlmoq",
+   "r_en": "to be brave; to dare (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "جَلَسَ",
+   "r": "садиться, сидеть (I, i)",
+   "r_uz": "oʻtirmoq",
+   "r_en": "to sit down; to sit (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "جَمِيعٌ",
+   "r": "все, весь",
+   "r_uz": "barcha, hamma",
+   "r_en": "all; whole",
+   "t": "Урок 7"
+  },
+  {
+   "a": "حَبَّ",
+   "r": "любить (I, i)",
+   "r_uz": "sevmoq",
+   "r_en": "to love (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "حَسُنَ",
+   "r": "быть хорошим (I, u)",
+   "r_uz": "yaxshi boʻlmoq",
+   "r_en": "to be good (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "حَقْلٌ – حُقُولٌ",
+   "r": "поле",
+   "r_uz": "dala",
+   "r_en": "field",
+   "t": "Урок 7"
+  },
+  {
+   "a": "حَقِيبَةٌ – حَقَائِبُ",
+   "r": "чемодан",
+   "r_uz": "chamadon",
+   "r_en": "suitcase",
+   "t": "Урок 7"
+  },
+  {
+   "a": "حَقِيبَةٌ مَدْرَسِيَّةٌ",
+   "r": "школьная сумка, портфель",
+   "r_uz": "maktab sumkasi",
+   "r_en": "school bag",
+   "t": "Урок 7"
+  },
+  {
+   "a": "خَافَ",
+   "r": "бояться (I, a)",
+   "r_uz": "qoʻrqmoq",
+   "r_en": "to be afraid (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "خَرَجَ",
+   "r": "выходить (I, u)",
+   "r_uz": "chiqmoq",
+   "r_en": "to go out (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَبَّ",
+   "r": "ползать (I, u)",
+   "r_uz": "sudralmoq",
+   "r_en": "to crawl (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَخَلَ",
+   "r": "входить (I, u)",
+   "r_uz": "kirmoq",
+   "r_en": "to enter (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَرْسٌ – دُرُوسٌ",
+   "r": "урок",
+   "r_uz": "dars",
+   "r_en": "lesson",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَقَّ",
+   "r": "стучать (I, u)",
+   "r_uz": "taqillatmoq",
+   "r_en": "to knock (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَقَّ بِالتِّلِيفُونِ",
+   "r": "звонить по телефону",
+   "r_uz": "telefon qilmoq",
+   "r_en": "to phone; to call",
+   "t": "Урок 7"
+  },
+  {
+   "a": "دَنَا",
+   "r": "приближаться (I, u)",
+   "r_uz": "yaqinlashmoq",
+   "r_en": "to approach; to come near (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "ذَهَابٌ",
+   "r": "уход, отъезд",
+   "r_uz": "ketish",
+   "r_en": "going; departure",
+   "t": "Урок 7"
+  },
+  {
+   "a": "ذَهَبَ",
+   "r": "уходить, идти, ехать (I, a)",
+   "r_uz": "ketmoq, bormoq",
+   "r_en": "to go; to leave (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "رَأَى",
+   "r": "видеть (I, a)",
+   "r_uz": "koʻrmoq",
+   "r_en": "to see (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "رَاحَةٌ",
+   "r": "покой, отдых",
+   "r_uz": "rohat, dam",
+   "r_en": "rest; peace",
+   "t": "Урок 7"
+  },
+  {
+   "a": "رَجَعَ",
+   "r": "возвращаться (I, i)",
+   "r_uz": "qaytmoq",
+   "r_en": "to return (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "رَقْمٌ – أَرْقَامٌ",
+   "r": "цифра, номер",
+   "r_uz": "raqam",
+   "r_en": "digit; number",
+   "t": "Урок 7"
+  },
+  {
+   "a": "رَمَى",
+   "r": "бросать, кидать (I, i)",
+   "r_uz": "otmoq, irgʻitmoq",
+   "r_en": "to throw (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "زُبْدَةٌ",
+   "r": "сливочное масло",
+   "r_uz": "saryogʻ",
+   "r_en": "butter",
+   "t": "Урок 7"
+  },
+  {
+   "a": "سَاءَ",
+   "r": "быть плохим (I, u)",
+   "r_uz": "yomon boʻlmoq",
+   "r_en": "to be bad (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "سَأَلَ",
+   "r": "спрашивать (I, a)",
+   "r_uz": "soʻramoq",
+   "r_en": "to ask (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "سَرِيعًا",
+   "r": "быстро, срочно",
+   "r_uz": "tezda, zudlik bilan",
+   "r_en": "quickly; urgently",
+   "t": "Урок 7"
+  },
+  {
+   "a": "سَمِعَ",
+   "r": "слышать, слушать (I, a)",
+   "r_uz": "eshitmoq, quloq solmoq",
+   "r_en": "to hear; to listen (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "سَوِيَ",
+   "r": "быть равным, выравниваться (I, a)",
+   "r_uz": "tenglashmoq",
+   "r_en": "to be equal; to become even (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "شَايٌ",
+   "r": "чай",
+   "r_uz": "choy",
+   "r_en": "tea",
+   "t": "Урок 7"
+  },
+  {
+   "a": "شَرِبَ",
+   "r": "пить (I, a)",
+   "r_uz": "ichmoq",
+   "r_en": "to drink (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "شَطْرَنْجٌ",
+   "r": "шахматы",
+   "r_uz": "shaxmat",
+   "r_en": "chess",
+   "t": "Урок 7"
+  },
+  {
+   "a": "شَوَى",
+   "r": "жарить (I, i)",
+   "r_uz": "qovurmoq",
+   "r_en": "to roast; to grill (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "صَابُونٌ",
+   "r": "мыло",
+   "r_uz": "sovun",
+   "r_en": "soap",
+   "t": "Урок 7"
+  },
+  {
+   "a": "طَلَبَ",
+   "r": "просить, требовать (I, u)",
+   "r_uz": "iltimos qilmoq, talab qilmoq",
+   "r_en": "to ask for; to demand (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عَادَةً",
+   "r": "привычка; обычно",
+   "r_uz": "odat, odatda",
+   "r_en": "habit; usually",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عَرَفَ",
+   "r": "знать, узнавать (I, i)",
+   "r_uz": "bilmoq, tanimoq",
+   "r_en": "to know; to learn (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عَشَاءٌ",
+   "r": "ужин; вечер",
+   "r_uz": "kechki ovqat, kechlik",
+   "r_en": "dinner; evening",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عُضْوٌ – أَعْضَاءٌ",
+   "r": "член (организации)",
+   "r_uz": "aʼzo",
+   "r_en": "member (of an organisation)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عُطْلَةٌ",
+   "r": "выходной день, каникулы",
+   "r_uz": "hordiq kuni, kanikul",
+   "r_en": "day off; holidays",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عَلِمَ",
+   "r": "знать (I, a)",
+   "r_uz": "bilmoq",
+   "r_en": "to know (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عَوْدَةٌ",
+   "r": "возвращение",
+   "r_uz": "qaytish",
+   "r_en": "return",
+   "t": "Урок 7"
+  },
+  {
+   "a": "عِيدٌ – أَعْيَادٌ",
+   "r": "праздник",
+   "r_uz": "bayram, hayit",
+   "r_en": "holiday; feast",
+   "t": "Урок 7"
+  },
+  {
+   "a": "غَدًا",
+   "r": "завтра",
+   "r_uz": "ertaga",
+   "r_en": "tomorrow",
+   "t": "Урок 7"
+  },
+  {
+   "a": "غَدَاءٌ",
+   "r": "обед",
+   "r_uz": "tushlik",
+   "r_en": "lunch",
+   "t": "Урок 7"
+  },
+  {
+   "a": "غُرْفَةُ الْأَكْلِ",
+   "r": "столовая (комната)",
+   "r_uz": "yemakxona",
+   "r_en": "dining room",
+   "t": "Урок 7"
+  },
+  {
+   "a": "غَسَلَ",
+   "r": "мыть, стирать (I, i)",
+   "r_uz": "yuvmoq",
+   "r_en": "to wash (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "فَتَحَ",
+   "r": "открывать (I, a)",
+   "r_uz": "ochmoq",
+   "r_en": "to open (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "فَرَّ",
+   "r": "убегать (I, i)",
+   "r_uz": "qochmoq",
+   "r_en": "to run away; to flee (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "فُطُورٌ",
+   "r": "завтрак",
+   "r_uz": "nonushta",
+   "r_en": "breakfast",
+   "t": "Урок 7"
+  },
+  {
+   "a": "فِنْجَانٌ – فَنَاجِينُ",
+   "r": "чашка, пиала",
+   "r_uz": "piyola",
+   "r_en": "cup",
+   "t": "Урок 7"
+  },
+  {
+   "a": "فَهِمَ",
+   "r": "понимать (I, a)",
+   "r_uz": "tushunmoq",
+   "r_en": "to understand (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَالَ",
+   "r": "говорить, сказать (I, u)",
+   "r_uz": "aytmoq, demoq",
+   "r_en": "to say (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَامَ؛ قَامَ بِـ…",
+   "r": "вставать; выполнять (что-л.) (I, u)",
+   "r_uz": "turmoq; bajarmoq",
+   "r_en": "to stand up; to carry out (sth) (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَرَأَ",
+   "r": "читать (книгу) (I, a)",
+   "r_uz": "oʻqimoq (kitobni)",
+   "r_en": "to read (a book) (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَرُبَ",
+   "r": "приближаться (I, u)",
+   "r_uz": "yaqinlashmoq",
+   "r_en": "to come near (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَضَى",
+   "r": "проводить (время) (I, i)",
+   "r_uz": "oʻtkazmoq (vaqtni)",
+   "r_en": "to spend (time) (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قِطْعَةٌ – قِطَعٌ",
+   "r": "кусок, часть",
+   "r_uz": "boʻlak, parcha",
+   "r_en": "piece; part",
+   "t": "Урок 7"
+  },
+  {
+   "a": "قَلَّ",
+   "r": "уменьшаться (I, i)",
+   "r_uz": "ozaymoq",
+   "r_en": "to decrease (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "كَانَ",
+   "r": "быть (I, u)",
+   "r_uz": "boʻlmoq",
+   "r_en": "to be (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "كَتَبَ",
+   "r": "писать (I, u)",
+   "r_uz": "yozmoq",
+   "r_en": "to write (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "كَالْعَادَةِ",
+   "r": "как обычно",
+   "r_uz": "odatdagidek",
+   "r_en": "as usual",
+   "t": "Урок 7"
+  },
+  {
+   "a": "لَبِسَ",
+   "r": "надевать, носить (одежду) (I, a)",
+   "r_uz": "kiymoq",
+   "r_en": "to put on; to wear (clothes) (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "لَبَنٌ – أَلْبَانٌ",
+   "r": "молоко",
+   "r_uz": "sut",
+   "r_en": "milk",
+   "t": "Урок 7"
+  },
+  {
+   "a": "لَعِبَ",
+   "r": "играть (I, a)",
+   "r_uz": "oʻynamoq",
+   "r_en": "to play (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "لَقِيَ",
+   "r": "встречать (I, a)",
+   "r_uz": "uchratmoq",
+   "r_en": "to meet (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مُتَأَخِّرًا",
+   "r": "поздно, с опозданием",
+   "r_uz": "kech, kechikib",
+   "r_en": "late",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَتْحَفُ الْفُنُونِ",
+   "r": "художественный музей",
+   "r_uz": "sanʼat muzeyi",
+   "r_en": "art museum",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَدَّ",
+   "r": "протягивать, растягивать (I, u)",
+   "r_uz": "choʻzmoq",
+   "r_en": "to stretch out; to extend (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَسَّ",
+   "r": "касаться, задевать (I, a)",
+   "r_uz": "tegib ketmoq",
+   "r_en": "to touch (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَسْلُوقٌ",
+   "r": "варёный (в воде)",
+   "r_uz": "suvda qaynatilgan",
+   "r_en": "boiled",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مُطَالَعَةٌ",
+   "r": "чтение",
+   "r_uz": "mutolaa, oʻqish",
+   "r_en": "reading",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مُفْرَدٌ؛ بِالْمُفْرَدِ",
+   "r": "одиночный; в одиночку",
+   "r_uz": "yolgʻiz; yolgʻiz holda",
+   "r_en": "single; alone",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَقَالَةٌ",
+   "r": "статья",
+   "r_uz": "maqola",
+   "r_en": "article",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مَنْزِلِيٌّ",
+   "r": "домашний",
+   "r_uz": "uyga tegishli",
+   "r_en": "domestic; home (adj.)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "مُنْفَرِدٌ؛ مُنْفَرِدًا",
+   "r": "одинокий; в одиночку",
+   "r_uz": "yolgʻiz; yolgʻiz holda",
+   "r_en": "lonely; alone",
+   "t": "Урок 7"
+  },
+  {
+   "a": "نَزَلَ",
+   "r": "спускаться, сходить (I, i)",
+   "r_uz": "tushmoq",
+   "r_en": "to go down; to get off (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "نَظُفَ",
+   "r": "быть чистым (I, u)",
+   "r_uz": "ozoda boʻlmoq",
+   "r_en": "to be clean (I, u)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "نَهَضَ",
+   "r": "вставать, подниматься (I, a)",
+   "r_uz": "uygʻonmoq",
+   "r_en": "to get up; to rise (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَاجِبٌ – وَاجِبَاتٌ",
+   "r": "задание, обязанность",
+   "r_uz": "vazifa",
+   "r_en": "task; duty",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَاقِعٌ قَرِيبًا مِنْ مَعْهَدِنَا",
+   "r": "расположенный недалеко от нашего института",
+   "r_uz": "institutimiz yaqiniga joylashgan",
+   "r_en": "located near our institute",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وِزَارَةُ الْخَارِجِيَّةِ",
+   "r": "Министерство иностранных дел",
+   "r_uz": "Tashqi Ishlar Vazirligi",
+   "r_en": "Ministry of Foreign Affairs",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَصَلَ",
+   "r": "прибывать, доходить (I, i)",
+   "r_uz": "yetib kelmoq",
+   "r_en": "to arrive; to reach (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَضَعَ",
+   "r": "класть, ставить (I, a)",
+   "r_uz": "qoʻymoq",
+   "r_en": "to put; to place (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَطِئَ",
+   "r": "топтать, ступать (I, a)",
+   "r_uz": "toptamoq",
+   "r_en": "to tread; to step on (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَعَدَ",
+   "r": "обещать (I, i)",
+   "r_uz": "vaʼda bermoq",
+   "r_en": "to promise (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "وَهَبَ",
+   "r": "дарить, давать (I, a)",
+   "r_uz": "bermoq",
+   "r_en": "to give; to grant (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "يَتِمَ",
+   "r": "осиротеть (I, i)",
+   "r_uz": "yetim boʻlmoq",
+   "r_en": "to become an orphan (I, i)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "يَسَرَ",
+   "r": "быть лёгким, удобным (I, a)",
+   "r_uz": "qulay boʻlmoq",
+   "r_en": "to be easy (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "يَقِظَ",
+   "r": "быть бдительным, бодрствовать (I, a)",
+   "r_uz": "uygʻoq boʻlmoq",
+   "r_en": "to be alert; to be awake (I, a)",
+   "t": "Урок 7"
+  },
+  {
+   "a": "يَئِسَ",
+   "r": "отчаиваться (I, a)",
+   "r_uz": "umidsizlanmoq",
+   "r_en": "to despair (I, a)",
+   "t": "Урок 7"
+  }
+ ]
+}

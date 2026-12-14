@@ -3,9 +3,9 @@
  "title": "Ibrohimov",
  "title_uz": "Ibrohimov",
  "title_en": "Ibrohimov",
- "description": "Слова по урокам: уроки 1–4 и прилагательные.",
- "description_uz": "Darslar boʻyicha soʻzlar: 1–4-darslar va sifatlar.",
- "description_en": "Vocabulary by lesson: lessons 1–4 and adjectives.",
+ "description": "Слова по урокам: уроки 1–11 и прилагательные.",
+ "description_uz": "Darslar boʻyicha soʻzlar: 1–11-darslar va sifatlar.",
+ "description_en": "Vocabulary by lesson: lessons 1–11 and adjectives.",
  "added": "2026-10-20",
  "items": [
   {
@@ -23,6 +23,34 @@
   {
    "kind": "deck",
    "key": "ibrohimov-dars-4"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-5"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-6"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-7"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-8"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-9"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-10"
+  },
+  {
+   "kind": "deck",
+   "key": "ibrohimov-dars-11"
   },
   {
    "kind": "deck",
