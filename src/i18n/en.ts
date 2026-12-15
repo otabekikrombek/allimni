@@ -104,7 +104,7 @@ export const en: Dict = {
   kinds: { deck: 'Words', quiz: 'Quiz', test: 'Test', mock: 'Mock exam', exercise: 'Exercise', grammar: 'Grammar', text: 'Text' },
   home: {
     lead: 'A site for learning Arabic: words, quizzes, exercises and grammar. Start without signing up.',
-    gloss: '<i>allimni</i> — “teach me”. Learning begins with this request.',
+    gloss: '<i>Allimni</i> — “teach me”.',
     h1: 'Arabic — from the very first word',
     startWords: 'Learn words',
     iAmInClass: 'I’m in a class',
