@@ -33,7 +33,7 @@ export class DeckStore {
   constructor(public deck: string) {
     this.visit = this.newVisit();
   }
-  private k(x: string) { return `unmuzaj:${x}:${this.deck}:${this.owner}`; }
+  private k(x: string) { return `allimni:${x}:${this.deck}:${this.owner}`; }
   private newVisit(): Visit { return { id: uid(), activity: this.deck, start: Date.now(), active: 0, items: 0, ok: 0, bad: 0, dev: device() }; }
   get loggedIn() { return this.owner !== 'guest'; }
 
@@ -42,7 +42,7 @@ export class DeckStore {
     this.S = lsGet(this.k('state'), { step: 0, words: {} });
     this.q = lsGet(this.k('queue'), { dirty: [], events: [], tests: [] });
     if (!this.loggedIn) { this.setNet('guest'); return; }
-    const guestKey = `unmuzaj:state:${this.deck}:guest`;
+    const guestKey = `allimni:state:${this.deck}:guest`;
     const guest = lsGet<DeckState | null>(guestKey, null);
     if (guest && Object.keys(guest.words).length) {
       this.S = merge(this.S, guest);

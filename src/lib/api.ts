@@ -6,11 +6,11 @@ export type Who =
   | { kind: 'pin'; token: string; nickname: string; code: string; className: string; join: string; remember: boolean }
   | { kind: 'email'; email: string; nickname: string; role: string };
 
-const WHO_KEY = 'unmuzaj:who';
+const WHO_KEY = 'allimni:who';
 let client: SupabaseClient | null = null;
 
 export function sb(): SupabaseClient {
-  if (!client) client = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'unmuzaj:auth' } });
+  if (!client) client = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'allimni:auth' } });
   return client;
 }
 

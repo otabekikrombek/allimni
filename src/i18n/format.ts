@@ -1,7 +1,7 @@
 // Подстановки и множественное число. Без зависимостей: работает и при сборке, и в браузере, и в Node (скрипты проверки).
 
 /** ключ в localStorage: язык, выбранный в переключателе (читает скрипт в <head> Base.astro) */
-export const LANG_KEY = 'unmuzaj:lang';
+export const LANG_KEY = 'allimni:lang';
 
 /** формы слова после числа: ru — one/few/many, uz — одна форма other, en — one/other ({n} — само число) */
 export type Plural = { one?: string; few?: string; many?: string; other: string };

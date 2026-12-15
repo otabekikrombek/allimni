@@ -154,7 +154,6 @@ export const en: Dict = {
     intro: '<b>{name}</b> is a site for everyone learning Arabic: words with flashcards, quizzes, tests, exercises and, in time, grammar notes and reading texts. Everything can be used without signing up.',
     whyH: 'Why “{nameAr}”',
     why: '“Allimni” means “teach me”: the imperative of the verb “allama” (to teach) with the attached pronoun “-ni” (“me”). It is the request of everyone who comes to learn.',
-    former: 'The site used to be called {formerName} ({formerNameAr}), after al-Zamakhshari’s short grammar for beginners, “al-Unmudhaj fi al-nahw”.',
     forWhomH: 'Who it is for',
     forWhom: 'For students of Oriental studies and anyone learning Arabic on their own. Teachers can run their classes on the site: students log in with a code and a PIN, and the teacher sees their progress.',
     authorH: 'Author',

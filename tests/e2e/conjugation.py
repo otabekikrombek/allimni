@@ -1,5 +1,5 @@
 # Раздел «Спряжение» (CLAUDE.md §13.2): страницы глаголов, список, поиск, ссылки из словаря, «Любой глагол».
-# Подготовка: npm run build; раздать dist как /unmuzaj/ на :4322 (см. tests/README.md).
+# Подготовка: npm run build; раздать dist в корне на :4322 (см. tests/README.md).
 # «Любой глагол» (Pyodide) проверяется, только если задан PYODIDE_DIR — папка с файлами Pyodide 314.0.7
 # (npm-пакет pyodide + колёса micropip и six): тогда запросы к cdn.jsdelivr.net отдаются из неё,
 # а пакеты Qutrub скачиваются с PyPI. Запуск: python3 tests/e2e/conjugation.py
@@ -60,7 +60,7 @@ with sync_playwright() as p:
     check('спорный глагол: блок «что проверить»', pg.locator('details.doubt').count() == 1)
 
     # 3. крупный шрифт
-    ctx.add_init_script("localStorage.setItem('unmuzaj:look', JSON.stringify({mode:'light', palette:'turquoise', fs:2, ar:2}))")
+    ctx.add_init_script("localStorage.setItem('allimni:look', JSON.stringify({mode:'light', palette:'turquoise', fs:2, ar:2}))")
     for path in ['conjugation/kataba/', 'conjugation/', 'conjugation/madda/']:
         pg.goto(B + path); pg.wait_for_load_state('networkidle')
         check(f'А++ без горизонтальной прокрутки: {path}', noscroll(pg))

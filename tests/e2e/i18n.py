@@ -94,7 +94,7 @@ with sync_playwright() as p:
     pg.keyboard.press('Escape'); check('Esc закрывает меню языков', not pg.locator('#langMenu').is_visible())
     pg.click('.lang-btn'); pg.click('#langMenu a[data-set-lang=uz]'); pg.wait_for_load_state('networkidle')
     check('переключено на uz', pg.url == B + 'uz/' and pg.evaluate('document.documentElement.lang') == 'uz', pg.url)
-    check('выбор сохранён', pg.evaluate("localStorage.getItem('unmuzaj:lang')") == 'uz')
+    check('выбор сохранён', pg.evaluate("localStorage.getItem('allimni:lang')") == 'uz')
     check('шапка по-узбекски', pg.locator('.nav-login').inner_text().strip() == 'Kirish')
     nav(pg, B + 'words/w100/')
     check('русская ссылка открывается по-узбекски', pg.url == B + 'uz/words/w100/', pg.url)
@@ -104,7 +104,7 @@ with sync_playwright() as p:
     # переключатель в подвале
     pg.click('footer a[data-set-lang=en]'); pg.wait_for_load_state('networkidle')
     check('подвал: переход на en с параметрами', pg.url == B + 'en/dictionary/?q=%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0', pg.url)
-    check('en сохранён', pg.evaluate("localStorage.getItem('unmuzaj:lang')") == 'en')
+    check('en сохранён', pg.evaluate("localStorage.getItem('allimni:lang')") == 'en')
     pg.click('footer a[data-set-lang=ru]'); pg.wait_for_load_state('networkidle')
     check('назад на русский', pg.url.startswith(B + 'dictionary/') and pg.evaluate('document.documentElement.lang') == 'ru', pg.url)
     nav(pg, B + 'uz/')
@@ -151,7 +151,7 @@ with sync_playwright() as p:
     for pal in ['turquoise', 'lapis', 'parchment', 'contrast']:
         for mode in ['light', 'dark']:
             ctx = b.new_context(viewport={'width': 360, 'height': 800}, reduced_motion='reduce')
-            ctx.add_init_script(f"try{{localStorage.setItem('unmuzaj:look', JSON.stringify({{mode:'{mode}', palette:'{pal}'}}))}}catch(e){{}}")
+            ctx.add_init_script(f"try{{localStorage.setItem('allimni:look', JSON.stringify({{mode:'{mode}', palette:'{pal}'}}))}}catch(e){{}}")
             pg = page(ctx)
             for path, act in [('uz/words/w100/', "document.querySelector('[data-tab=cards]').click(); document.querySelector('[data-dir=\"2\"]').click()"), ('uz/', "document.querySelector('.lang-btn').click()"), ('en/quizzes/izafa/', None)]:
                 nav(pg, B + path)

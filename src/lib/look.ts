@@ -7,7 +7,7 @@ export type Look = { mode: Mode; palette: Palette; fs: number; ar: number };
 export const PALETTES: Palette[] = ['turquoise', 'lapis', 'parchment', 'contrast'];
 export const MODES: Mode[] = ['light', 'dark', 'auto'];
 export const SIZES = [-1, 0, 1, 2];
-export const KEY = 'unmuzaj:look';
+export const KEY = 'allimni:look';
 export const DEFAULT: Look = { mode: 'auto', palette: 'turquoise', fs: 0, ar: 0 };
 
 export function getLook(): Look {
@@ -33,7 +33,7 @@ export function applyLook(l: Look) {
   // цвет строки браузера на телефоне — как шапка сайта
   const bg = getComputedStyle(h).getPropertyValue('--head-bg').trim();
   if (bg) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bg);
-  window.dispatchEvent(new CustomEvent('unmuzaj:look', { detail: l }));
+  window.dispatchEvent(new CustomEvent('allimni:look', { detail: l }));
 }
 
 export function setLook(patch: Partial<Look>): Look {

@@ -33,7 +33,7 @@ const ld = {
 <Base title={title.text} description={`${description.text} ${nq} · ${nm}.`} group="tasks">
   <!-- экзамен уже идёт (перезагрузка) — шапка и подвал скрываются сразу, до отрисовки -->
   <script is:inline define:vars={{ KEY: q.key }}>
-    try { if (localStorage.getItem('unmuzaj:mock-active') === KEY) document.documentElement.classList.add('exam-on'); } catch (e) {}
+    try { if (localStorage.getItem('allimni:mock-active') === KEY) document.documentElement.classList.add('exam-on'); } catch (e) {}
   </script>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="mkx">
@@ -128,7 +128,7 @@ const ld = {
     // ---------- кто сдаёт: у каждого свой экзамен на этом устройстве ----------
     const who = getWho();
     const owner = who?.kind === 'pin' ? `pin:${who.join}:${who.code}` : who?.kind === 'email' ? `email:${who.email}` : 'guest';
-    const KEY = `unmuzaj:mock:${X.key}:${owner}`, ACTIVE = 'unmuzaj:mock-active';
+    const KEY = `allimni:mock:${X.key}:${owner}`, ACTIVE = 'allimni:mock-active';
     type St = M.MockState & { guest?: boolean };
     let st: St | null = null;
     const parse = (v: string | null) => { try { const s = JSON.parse(v || 'null'); return M.valid(s, X) ? (s as St) : null; } catch { return null; } };

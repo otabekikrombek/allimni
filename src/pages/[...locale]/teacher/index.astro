@@ -127,6 +127,7 @@ const siteUrl = new URL(l(''), Astro.site).href;
   <script>
     import { getWho, rpc, logout, sb } from '../../../lib/api';
     import { secBars, reviewHTML, wrapAr, fmtTime } from '../../../lib/quizView';
+    import { renameLegacyKey } from '../../../lib/legacyKeys';
     const D = JSON.parse(document.getElementById('tp-data')!.textContent!), T = D.t;
     const f = (s: string, v: Record<string, unknown> = {}) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
     const SEX: Record<string, string> = { 'м': T.sex.m, 'ж': T.sex.f }; // в базе — «м»/«ж», на экране — подпись на языке страницы
@@ -177,7 +178,7 @@ const siteUrl = new URL(l(''), Astro.site).href;
     });
 
     // ---------- имена (только локально) ----------
-    const namesKey = () => `unmuzaj:names:${cur?.id}`;
+    const namesKey = () => `allimni:names:${cur?.id}`;
     function names(): Record<string, string> { try { return JSON.parse(localStorage.getItem(namesKey()) || '{}'); } catch { return {}; } }
     const label = (l: { code: string; nickname: string }) => names()[l.code] || l.nickname;
     $('namesBtn').addEventListener('click', () => {
@@ -193,12 +194,12 @@ const siteUrl = new URL(l(''), Astro.site).href;
     });
 
     // ---------- экспорт / импорт имён (только локально, без сервера) ----------
-    // Ключи localStorage с префиксом unmuzaj: оставлены намеренно (см. CLAUDE.md §0.1).
-    const LOCAL_KEY = /^unmuzaj:(names:\d+|look)$/;
+    // Файлы, сохранённые до переименования (ключи со старым префиксом), загружаются тоже: renameLegacyKey (D49).
+    const LOCAL_KEY = /^allimni:(names:\d+|look)$/;
     $('expBtn').addEventListener('click', () => {
       const d: Record<string, string> = {};
       try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i) || ''; if (LOCAL_KEY.test(k)) d[k] = localStorage.getItem(k) || ''; } } catch {}
-      const classesWithNames = Object.keys(d).filter(k => k.startsWith('unmuzaj:names:')).length;
+      const classesWithNames = Object.keys(d).filter(k => k.startsWith('allimni:names:')).length;
       if (!classesWithNames) return alert(T.expNone);
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'allimni', saved: new Date().toISOString(), data: d }, null, 1)], { type: 'application/json' }));
@@ -211,15 +212,15 @@ const siteUrl = new URL(l(''), Astro.site).href;
       if (!file) return;
       let raw: any; try { raw = JSON.parse(await file.text()); } catch { return alert(T.impReadFail); }
       const src: Record<string, unknown> = raw && typeof raw === 'object' ? (raw.data && typeof raw.data === 'object' ? raw.data : raw) : {};
-      const items = Object.entries(src).filter(([k, v]) => LOCAL_KEY.test(k) && typeof v === 'string') as [string, string][];
-      const nameItems = items.filter(([k]) => k.startsWith('unmuzaj:names:'));
+      const items = Object.entries(src).map(([k, v]) => [renameLegacyKey(k), v]).filter(([k, v]) => LOCAL_KEY.test(k as string) && typeof v === 'string') as [string, string][];
+      const nameItems = items.filter(([k]) => k.startsWith('allimni:names:'));
       if (!nameItems.length) return alert(T.impNoNames);
       let people_n = 0; nameItems.forEach(([, v]) => { try { people_n += Object.keys(JSON.parse(v)).length; } catch {} });
       const clash = nameItems.filter(([k, v]) => { const old = localStorage.getItem(k); return old && old !== v && old !== '{}'; }).length;
       let msg = f(T.impConfirm, { c: nameItems.length, n: people_n });
       if (clash) msg += '\n\n' + f(T.impClash, { n: clash });
       if (!confirm(msg)) return;
-      try { items.forEach(([k, v]) => { if (k === 'unmuzaj:look' && localStorage.getItem(k)) return; localStorage.setItem(k, v); }); } catch { return alert(T.impStoreFail); }
+      try { items.forEach(([k, v]) => { if (k === 'allimni:look' && localStorage.getItem(k)) return; localStorage.setItem(k, v); }); } catch { return alert(T.impStoreFail); }
       people(); if (R) { renderReport(); quizPart(); }
       alert(T.impDone);
     });
