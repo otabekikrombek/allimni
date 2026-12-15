@@ -3,7 +3,7 @@
 #  - нет горизонтальной прокрутки, нет ошибок в консоли;
 #  - тема ставится до отрисовки, «как в системе» следует за системой, выбор сохраняется;
 #  - размер текста, меню «Оформление», поиск (лупа, / и Ctrl+K, русский и арабский), меню и «хлебные крошки».
-# Подготовка: npm run build; раздать dist как /unmuzaj/ на :4322 (см. tests/README.md); npm i --no-save axe-core.
+# Подготовка: npm run build; раздать dist в корне на :4322 (см. tests/README.md); npm i --no-save axe-core.
 # Скриншоты: test-results/design/. Запуск: python3 tests/e2e/design.py [--quick]
 import os, sys, json, time
 from playwright.sync_api import sync_playwright
@@ -25,7 +25,7 @@ def check(name, cond, info=''):
     if not cond:
         print('FAIL', name, info); fails.append(name)
 def look(ctx, palette, mode, fs=0, ar=0):
-    ctx.add_init_script(f"try{{localStorage.setItem('unmuzaj:look', JSON.stringify({{mode:'{mode}', palette:'{palette}', fs:{fs}, ar:{ar}}}))}}catch(e){{}}")
+    ctx.add_init_script(f"try{{localStorage.setItem('allimni:look', JSON.stringify({{mode:'{mode}', palette:'{palette}', fs:{fs}, ar:{ar}}}))}}catch(e){{}}")
 def page(ctx):
     pg = ctx.new_page()
     pg.on('pageerror', lambda e: errs.append(f'{pg.url}: {e}'))
@@ -90,7 +90,7 @@ with sync_playwright() as p:
     check('выбор сохраняется после перезагрузки', pg.evaluate("[document.documentElement.dataset.theme, document.documentElement.dataset.palette].join('/')") == 'dark/parchment')
     # до загрузки стилей: скрипт темы — в <head> раньше подключения CSS
     html = pg.content()
-    check('скрипт темы стоит в <head> до стилей', html.find('unmuzaj:look') < html.find('rel="stylesheet"') or html.find('rel="stylesheet"') < 0)
+    check('скрипт темы стоит в <head> до стилей', html.find('allimni:look') < html.find('rel="stylesheet"') or html.find('rel="stylesheet"') < 0)
     pg.emulate_media(color_scheme='light'); pg.wait_for_timeout(100)
     check('выбранная тёмная тема не меняется вслед за системой', pg.evaluate('document.documentElement.dataset.theme') == 'dark')
     pg.click('[data-open-look]'); pg.click('#lookReset'); pg.keyboard.press('Escape')

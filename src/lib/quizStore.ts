@@ -10,17 +10,17 @@ function owner(): string | null {
   if (!w) return null;
   return w.kind === 'pin' ? `pin:${w.join}:${w.code}` : `email:${w.email}`;
 }
-const qKey = (o: string) => `unmuzaj:quizq:${o}`;
+const qKey = (o: string) => `allimni:quizq:${o}`;
 const read = (o: string): Attempt[] => { try { return JSON.parse(localStorage.getItem(qKey(o)) || '[]'); } catch { return []; } };
 const write = (o: string, q: Attempt[]) => { try { localStorage.setItem(qKey(o), JSON.stringify(q)); } catch {} };
 
 /** лучший результат гостя (только на этом устройстве) */
 export function guestBest(quiz: string): { points: number; correct: number; total: number } | null {
-  try { return JSON.parse(localStorage.getItem(`unmuzaj:quizbest:${quiz}`) || 'null'); } catch { return null; }
+  try { return JSON.parse(localStorage.getItem(`allimni:quizbest:${quiz}`) || 'null'); } catch { return null; }
 }
 export function saveGuestBest(a: Attempt) {
   const b = guestBest(a.quiz);
-  if (!b || a.points > b.points) try { localStorage.setItem(`unmuzaj:quizbest:${a.quiz}`, JSON.stringify({ points: a.points, correct: a.correct, total: a.total })); } catch {}
+  if (!b || a.points > b.points) try { localStorage.setItem(`allimni:quizbest:${a.quiz}`, JSON.stringify({ points: a.points, correct: a.correct, total: a.total })); } catch {}
 }
 
 let busy = false;

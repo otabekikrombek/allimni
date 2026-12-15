@@ -6,7 +6,7 @@ import { useI18n, localeParams, fmt } from '../../../i18n';
 export const getStaticPaths = localeParams;
 const { locale, t } = useI18n(Astro.url);
 const A = t.about;
-const names = { name: SITE.name, nameAr: SITE.nameAr, formerName: SITE.formerName, formerNameAr: SITE.formerNameAr };
+const names = { name: SITE.name, nameAr: SITE.nameAr };
 const arSpan = (s: string) => `<span lang="ar" dir="rtl">${s}</span>`; // арабские названия внутри текста
 ---
 <Base title={A.title} description={fmt(A.desc, { ...names, author: SITE.author[locale] })}>
@@ -16,7 +16,6 @@ const arSpan = (s: string) => `<span lang="ar" dir="rtl">${s}</span>`; // ара
     <p set:html={fmt(A.intro, names)} />
     <h2 set:html={fmt(A.whyH, { nameAr: arSpan(SITE.nameAr) })} />
     <p set:html={A.why} />
-    <p class="muted" set:html={fmt(A.former, { formerName: SITE.formerName, formerNameAr: arSpan(SITE.formerNameAr) })} />
     <h2>{A.forWhomH}</h2>
     <p>{A.forWhom}</p>
     <h2>{A.authorH}</h2>

@@ -1,5 +1,5 @@
 {
-  "name": "unmuzaj",
+  "name": "allimni",
   "version": "1.0.0",
   "description": "",
   "scripts": {
@@ -11,6 +11,7 @@
     "make-quiz": "node scripts/make-quiz.mjs",
     "test:i18n": "node tests/i18n.mjs",
     "test:mock": "node tests/mock.mjs",
+    "test:storage": "node tests/storage.mjs",
     "uz-review": "node scripts/uz-review.mjs",
     "conjugate": "python3 scripts/conjugate/build.py",
     "conjugate:lookup": "python3 scripts/conjugate/lookup.py",

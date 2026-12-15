@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { SITE } from '../config/site';
 import { NAV, sectionOf } from '../config/nav';
 import { u } from '../lib/url';
+import { MIGRATE_JS } from '../lib/legacyKeys';
 import { useI18n, splitPath, lu, LOCALES, LANG_NAMES, LANG_SHORT, LANG_KEY, fmt } from '../i18n';
 import LookPanel from '../components/LookPanel.astro';
 import SearchPanel from '../components/SearchPanel.astro';
@@ -28,11 +29,13 @@ const OG: Record<string, string> = { ru: 'ru_RU', uz: 'uz_UZ', en: 'en_US' };
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Перенос ключей браузера со старым префиксом (src/lib/legacyKeys.ts) — первым, до любого чтения хранилища. -->
+  <script is:inline set:html={MIGRATE_JS} />
   <!-- Оформление до отрисовки, чтобы не мигала светлая тема. Значения — как в src/lib/look.ts. -->
   <script is:inline>
     (function () {
       var d = document.documentElement, l = {};
-      try { l = JSON.parse(localStorage.getItem('unmuzaj:look') || '{}') || {}; } catch (e) {}
+      try { l = JSON.parse(localStorage.getItem('allimni:look') || '{}') || {}; } catch (e) {}
       var P = ['turquoise', 'lapis', 'parchment', 'contrast'], M = ['light', 'dark', 'auto'], S = [-1, 0, 1, 2];
       var mode = M.indexOf(l.mode) >= 0 ? l.mode : 'auto';
       var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -196,7 +199,7 @@ const OG: Record<string, string> = { ru: 'ru_RU', uz: 'uz_UZ', en: 'en_US' };
     }));
     // «Войти» → «Мой прогресс», если пользователь уже вошёл
     try {
-      if (localStorage.getItem('unmuzaj:who') || sessionStorage.getItem('unmuzaj:who')) {
+      if (localStorage.getItem('allimni:who') || sessionStorage.getItem('allimni:who')) {
         const a = document.querySelector<HTMLElement>('[data-auth-link]');
         if (a) { a.textContent = a.dataset.me!; a.setAttribute('href', a.getAttribute('href')!.replace(/login\/$/, 'me/')); }
       }

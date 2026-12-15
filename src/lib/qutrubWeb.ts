@@ -14,10 +14,10 @@ from libqutrub import triverbtable as _tv
 _H = re.compile('[\\u064b-\\u0652\\u0670]')
 def _bare(s):
     return _H.sub('', unicodedata.normalize('NFC', s)).replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا')
-def unmuzaj_conjugate(verb, future_type, transitive):
+def allimni_conjugate(verb, future_type, transitive):
     r = _conj(verb, future_type, alltense=True, transitive=bool(transitive), display_format='DICT')
     return json.dumps(r, ensure_ascii=False) if r else 'null'
-def unmuzaj_lookup(word):
+def allimni_lookup(word):
     b = _bare(word)
     out = sorted({(unicodedata.normalize('NFC', e['verb']), e['haraka'], e['transitive']) for e in _tv.TriVerbTable.values() if _bare(e['verb']) == b})
     return json.dumps([{'verb': v, 'future_type': h, 'transitive': t} for v, h, t in out], ensure_ascii=False)
@@ -44,8 +44,8 @@ export function loadEngine(onStep?: (i: number) => void): Promise<Engine> {
     await py.loadPackage('micropip', { messageCallback: quiet, errorCallback: quiet });
     await py.pyimport('micropip').install(PACKAGES);
     await py.runPythonAsync(HELPER);
-    const conj = py.globals.get('unmuzaj_conjugate');
-    const look = py.globals.get('unmuzaj_lookup');
+    const conj = py.globals.get('allimni_conjugate');
+    const look = py.globals.get('allimni_lookup');
     onStep?.(2);
     return {
       conjugate(verb, futureType, transitive) {

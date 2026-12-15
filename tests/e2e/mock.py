@@ -8,7 +8,7 @@ B = 'http://localhost:4322/'
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KEY = 'tanal-nahw'
 PATH = 'tanal/nahw'  # адрес «книга/предмет»: /mock/tanal/nahw/
-SKEY = f'unmuzaj:mock:{KEY}:guest'
+SKEY = f'allimni:mock:{KEY}:guest'
 DATA = json.load(open(os.path.join(ROOT, 'src/content/quizzes', KEY + '.json'), encoding='utf-8'))
 POOL = {p['id']: p for p in DATA['pool']}
 LETTERS = ['أ', 'ب', 'ج', 'د']
@@ -24,7 +24,7 @@ def page(ctx):
     return pg
 def noscroll(pg): return pg.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
 # состояние экзамена: у гостя — ключ …:guest, у ученика класса — …:pin:<класс>:<код>
-FIND = f"Object.keys(localStorage).find(k => k.startsWith('unmuzaj:mock:{KEY}:'))"
+FIND = f"Object.keys(localStorage).find(k => k.startsWith('allimni:mock:{KEY}:'))"
 def state(pg): return pg.evaluate(f"JSON.parse(localStorage.getItem({FIND}) || 'null')")
 def set_state(pg, st): pg.evaluate(f"v => localStorage.setItem({FIND} || '{SKEY}', JSON.stringify(v))", st)
 def visible(pg, sel): return pg.locator(sel).first.is_visible()
