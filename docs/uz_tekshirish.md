@@ -25,7 +25,7 @@
 11. Спряжение: «спряжение» → **tuslanish**, «порода» → **bob** (I bob), «залог» → **nisbat** (maʼlum / majhul), «переходный» → **oʻtimli**.
 12. Спряжение: наклонения → **marfuʼ / mansub / majzum**; типы глаголов → **salim, mahmuz, misol, ajvaf, noqis, muzoaf, lafif**; огласовки → **fatha / zamma / kasra**.
 13. Спряжение: род в подписях лиц → **(muz.)** и **(muan.)** (muzakkar / muannas): «sen (muz.)», «ular ikkovi (muan.)». Или лучше другие сокращения?
-14. Подпись к названию на главной: «allimniy — menga oʻrgat». Как лучше передать عَلِّمْنِي латиницей?
+14. Подпись к названию на главной: «Allimni — menga oʻrgat». Решено владельцем 2026-12-15: название всегда латиницей, «Allimni».
 15. Пробные экзамены: раздел → **Mock imtihonlar** (так в задании), а в описании «Тестов» и в названии At-Tanal — **sinov imtihoni**. Оставить оба или выбрать одно?
 16. Пробные экзамены: «выход из окна» → **oynadan chiqish**, «вкладка» → **varaq**, «отметить вопрос» → **belgilash**, «сдать экзамен» → **imtihonni topshirish**.
 
@@ -182,7 +182,7 @@
 | № | Ключ | Русский | Oʻzbekcha |
 |---|---|---|---|
 | 104 | `home.lead` | Сайт для изучения арабского языка: слова, викторины, упражнения и грамматика. Начинайте без регистрации. | Arab tilini oʻrganish uchun sayt: soʻzlar, viktorinalar, mashqlar va grammatika. Roʻyxatdan oʻtmasdan boshlang. |
-| 105 | `home.gloss` | &lt;i&gt;аллимни&lt;/i&gt; — «научи меня». С этой просьбы начинается учёба. | &lt;i&gt;allimniy&lt;/i&gt; — «menga oʻrgat». Oʻqish shu iltimosdan boshlanadi. |
+| 105 | `home.gloss` | &lt;i&gt;Allimni&lt;/i&gt; — «научи меня». | &lt;i&gt;Allimni&lt;/i&gt; — «menga oʻrgat». |
 | 106 | `home.h1` | Арабский язык — с первого слова | Arab tili — birinchi soʻzdan |
 | 107 | `home.startWords` | Учить слова | Soʻz oʻrganish |
 | 108 | `home.iAmInClass` | Я из класса | Men sinfdanman |
@@ -228,7 +228,7 @@
 | 138 | `about.desc` | {name} ({nameAr}) — сайт для изучения арабского языка. Автор — {author}. | {name} ({nameAr}) — arab tilini oʻrganish uchun sayt. Muallif — {author}. |
 | 139 | `about.intro` | &lt;b&gt;{name}&lt;/b&gt; — сайт для всех, кто учит арабский язык: слова с карточками, викторины, тесты, упражнения, а со временем — грамматика и тексты для чтения. Всем можно пользоваться без регистрации. | &lt;b&gt;{name}&lt;/b&gt; — arab tilini oʻrganayotgan barcha uchun sayt: kartochkali soʻzlar, viktorinalar, testlar, mashqlar, keyinchalik esa grammatika va oʻqish uchun matnlar. Saytdan roʻyxatdan oʻtmasdan foydalanish mumkin. |
 | 140 | `about.whyH` | Почему «{nameAr}» | Nega «{nameAr}» |
-| 141 | `about.why` | «Аллимни» значит «научи меня»: повелительная форма глагола «аллама» (учить, обучать) со слитным местоимением «-ни» («меня»). Это просьба каждого, кто приходит учиться. | «Allimniy» — «menga oʻrgat» degani: «allama» (oʻrgatmoq, taʼlim bermoq) feʼlining buyruq shakli va «-niy» («meni», «menga») qoʻshilgan olmoshi. Bu — oʻqishga kelgan har bir kishining iltimosi. |
+| 141 | `about.why` | «Allimni» значит «научи меня»: повелительная форма глагола «аллама» (учить, обучать) со слитным местоимением «-ни» («меня»). Это просьба каждого, кто приходит учиться. | «Allimni» — «menga oʻrgat» degani: «allama» (oʻrgatmoq, taʼlim bermoq) feʼlining buyruq shakli va «-ni» («meni», «menga») qoʻshilgan olmoshi. Bu — oʻqishga kelgan har bir kishining iltimosi. |
 | 142 | `about.forWhomH` | Для кого | Kim uchun |
 | 143 | `about.forWhom` | Для студентов-востоковедов и всех, кто изучает арабский самостоятельно. Преподаватели могут вести на сайте свои классы: ученики входят по коду и ПИН, а преподаватель видит их прогресс. | Sharqshunos talabalar va arab tilini mustaqil oʻrganayotgan barcha uchun. Oʻqituvchilar saytda oʻz sinflarini yuritishi mumkin: oʻquvchilar kod va PIN orqali kiradi, oʻqituvchi esa ularning natijalarini koʻradi. |
 | 144 | `about.authorH` | Автор | Muallif |
